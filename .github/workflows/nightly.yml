@@ -26,7 +26,7 @@ jobs:
         env:
           DMT_LIMIT: ${{ github.event.inputs.limit || '250' }}
         run: |
-          EXTRA='{"torrent":{"download_dir":"out","sources":{"yts":{"enabled":true,"base":"https://yts.mx","mode":"api"},"eztv":{"enabled":true,"base":"https://eztvx.to"},"l337x":{"enabled":true,"base":"https://1337x.to"},"piratebay":{"enabled":false}}}}'
+          EXTRA='{"torrent":{"download_dir":"out","sources":{"yts":{"enabled":true,"base":"https://yts.rs","mode":"ajax"},"eztv":{"enabled":false},"l337x":{"enabled":false},"piratebay":{"enabled":false}}}}'
           DMT_CONFIG_EXTRA="$EXTRA" python -m douban_tracker gh-resolve --limit "$DMT_LIMIT" --out out
       - name: Publish torrents branch
         run: |
