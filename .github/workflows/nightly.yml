@@ -37,7 +37,7 @@ jobs:
           rm -rf torrents
           mkdir -p torrents
           cp -r out/. torrents/ 2>/dev/null || true
-          git add -A
+          git add torrents
           if git diff --cached --quiet; then
             echo "no new torrent artifacts; skip push"
           else
