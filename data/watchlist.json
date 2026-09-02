@@ -1,0 +1,5062 @@
+{
+ "updated_at": "2026-09-02T16:38:15+00:00",
+ "count": 174,
+ "movies": [
+  {
+   "douban_id": "1292052",
+   "zh_title": "肖申克的救赎",
+   "en_title": "The Shawshank Redemption",
+   "original_script": "The Shawshank Redemption",
+   "year": 1994,
+   "rating": 9.7,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "弗兰克·德拉邦特"
+   ],
+   "types": [
+    "犯罪",
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1292052/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:32:20+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:32:20+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "30322776",
+   "zh_title": "人生七年",
+   "en_title": "9 63 Up",
+   "original_script": "9 63 Up",
+   "year": 2019,
+   "rating": 9.5,
+   "region": "英国",
+   "regions": [
+    "英国"
+   ],
+   "directors": [
+    "迈克尔·艾普特"
+   ],
+   "types": [
+    "纪录片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/30322776/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:32:23+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:32:23+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1292722",
+   "zh_title": "泰坦尼克号",
+   "en_title": "Titanic",
+   "original_script": "Titanic",
+   "year": 1997,
+   "rating": 9.5,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "詹姆斯·卡梅隆"
+   ],
+   "types": [
+    "剧情",
+    "爱情",
+    "灾难"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1292722/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:32:31+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:32:31+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1292063",
+   "zh_title": "美丽人生",
+   "en_title": "La vita è bella",
+   "original_script": "La vita è bella",
+   "year": 1997,
+   "rating": 9.5,
+   "region": "意大利",
+   "regions": [
+    "意大利"
+   ],
+   "directors": [
+    "罗伯托·贝尼尼"
+   ],
+   "types": [
+    "剧情",
+    "喜剧",
+    "爱情",
+    "战争"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1292063/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:32:32+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:32:32+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1292720",
+   "zh_title": "阿甘正传",
+   "en_title": "Forrest Gump",
+   "original_script": "Forrest Gump",
+   "year": 1994,
+   "rating": 9.5,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "罗伯特·泽米吉斯"
+   ],
+   "types": [
+    "剧情",
+    "爱情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1292720/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:32:33+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:32:33+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1295124",
+   "zh_title": "辛德勒的名单",
+   "en_title": "Schindler's List",
+   "original_script": "Schindler's List",
+   "year": 1993,
+   "rating": 9.5,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "史蒂文·斯皮尔伯格"
+   ],
+   "types": [
+    "剧情",
+    "历史",
+    "战争"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1295124/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:32:35+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:32:35+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1889243",
+   "zh_title": "星际穿越",
+   "en_title": "Interstellar",
+   "original_script": "Interstellar",
+   "year": 2014,
+   "rating": 9.4,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "克里斯托弗·诺兰"
+   ],
+   "types": [
+    "剧情",
+    "科幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1889243/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:32:42+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:32:42+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3541415",
+   "zh_title": "盗梦空间",
+   "en_title": "Inception",
+   "original_script": "Inception",
+   "year": 2010,
+   "rating": 9.4,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "克里斯托弗·诺兰"
+   ],
+   "types": [
+    "剧情",
+    "科幻",
+    "悬疑",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3541415/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:32:44+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:32:44+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3011091",
+   "zh_title": "忠犬八公的故事",
+   "en_title": "Hachi: A Dog's Tale",
+   "original_script": "Hachi: A Dog's Tale",
+   "year": 2009,
+   "rating": 9.4,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "拉斯·霍尔斯道姆"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3011091/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:32:45+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:32:45+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1292064",
+   "zh_title": "楚门的世界",
+   "en_title": "The Truman Show",
+   "original_script": "The Truman Show",
+   "year": 1998,
+   "rating": 9.4,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "彼得·威尔"
+   ],
+   "types": [
+    "剧情",
+    "科幻"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1292064/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:32:50+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:32:50+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1295644",
+   "zh_title": "这个杀手不太冷",
+   "en_title": "Léon",
+   "original_script": "Léon",
+   "year": 1994,
+   "rating": 9.4,
+   "region": "法国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "吕克·贝松"
+   ],
+   "types": [
+    "剧情",
+    "动作",
+    "犯罪"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1295644/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:32:52+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:32:52+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "2283680",
+   "zh_title": "人生七年",
+   "en_title": "3 21 Up",
+   "original_script": "3 21 Up",
+   "year": 1977,
+   "rating": 9.4,
+   "region": "英国",
+   "regions": [
+    "英国"
+   ],
+   "directors": [
+    "迈克尔·艾普特"
+   ],
+   "types": [
+    "传记",
+    "纪录片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2283680/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:32:56+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:32:56+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "2123440",
+   "zh_title": "人生七年",
+   "en_title": "2 7 Plus Seven",
+   "original_script": "2 7 Plus Seven",
+   "year": 1970,
+   "rating": 9.4,
+   "region": "英国",
+   "regions": [
+    "英国"
+   ],
+   "directors": [
+    "迈克尔·艾普特"
+   ],
+   "types": [
+    "传记",
+    "纪录片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2123440/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:32:57+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:32:57+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "25662329",
+   "zh_title": "疯狂动物城",
+   "en_title": "Zootopia",
+   "original_script": "Zootopia",
+   "year": 2016,
+   "rating": 9.3,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "拜伦·霍华德",
+    "瑞奇·摩尔",
+    "杰拉德·布什"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/25662329/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:01+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:01+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "21937452",
+   "zh_title": "素媛",
+   "en_title": "",
+   "original_script": "소원",
+   "year": 2013,
+   "rating": 9.3,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "李濬益"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/21937452/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:33:03+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:03+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "25758898",
+   "zh_title": "极品基老伴",
+   "en_title": "：2013圣诞特辑 Vicious Christmas Special 2013",
+   "original_script": "：2013圣诞特辑 Vicious Christmas Special 2013",
+   "year": 2013,
+   "rating": 9.3,
+   "region": "英国",
+   "regions": [
+    "英国"
+   ],
+   "directors": [
+    "爱德·拜伊"
+   ],
+   "types": [
+    "喜剧",
+    "同性"
+   ],
+   "douban_url": "https://movie.douban.com/subject/25758898/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:04+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:04+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "5912992",
+   "zh_title": "熔炉",
+   "en_title": "",
+   "original_script": "도가니",
+   "year": 2011,
+   "rating": 9.3,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "黄东赫"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/5912992/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:33:06+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:06+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "25754522",
+   "zh_title": "摇滚莫扎特",
+   "en_title": "Mozart L'Opéra Rock",
+   "original_script": "Mozart L'Opéra Rock",
+   "year": 2010,
+   "rating": 9.3,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "奥利维埃·达昂"
+   ],
+   "types": [
+    "歌舞",
+    "舞台艺术"
+   ],
+   "douban_url": "https://movie.douban.com/subject/25754522/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:10+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:10+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "2131459",
+   "zh_title": "机器人总动员",
+   "en_title": "WALL·E",
+   "original_script": "WALL·E",
+   "year": 2008,
+   "rating": 9.3,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "安德鲁·斯坦顿"
+   ],
+   "types": [
+    "科幻",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2131459/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:11+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:11+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1291831",
+   "zh_title": "灿烂人生",
+   "en_title": "La meglio gioventù",
+   "original_script": "La meglio gioventù",
+   "year": 2003,
+   "rating": 9.3,
+   "region": "意大利",
+   "regions": [
+    "意大利"
+   ],
+   "directors": [
+    "马可·图利奥·吉奥达纳"
+   ],
+   "types": [
+    "剧情",
+    "爱情",
+    "家庭"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1291831/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:13+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:13+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "25928148",
+   "zh_title": "罗密欧与朱丽叶",
+   "en_title": "Roméo & Juliette: De la haine à l'amour",
+   "original_script": "Roméo & Juliette: De la haine à l'amour",
+   "year": 2002,
+   "rating": 9.3,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [],
+   "types": [
+    "剧情",
+    "爱情",
+    "歌舞"
+   ],
+   "douban_url": "https://movie.douban.com/subject/25928148/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:14+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:14+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3921106",
+   "zh_title": "皮娜·鲍什",
+   "en_title": "：穆勒咖啡馆 Pina Bausch - Café Müller",
+   "original_script": "：穆勒咖啡馆 Pina Bausch - Café Müller",
+   "year": 1985,
+   "rating": 9.3,
+   "region": "西德",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "皮娜·鲍什"
+   ],
+   "types": [
+    "音乐",
+    "歌舞"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3921106/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:18+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:18+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1299131",
+   "zh_title": "教父",
+   "en_title": "2 The Godfather: Part II",
+   "original_script": "2 The Godfather: Part II",
+   "year": 1974,
+   "rating": 9.3,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "弗朗西斯·福特·科波拉"
+   ],
+   "types": [
+    "剧情",
+    "犯罪"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1299131/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:19+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:19+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1291841",
+   "zh_title": "教父",
+   "en_title": "The Godfather",
+   "original_script": "The Godfather",
+   "year": 1972,
+   "rating": 9.3,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "弗朗西斯·福特·科波拉"
+   ],
+   "types": [
+    "剧情",
+    "犯罪"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1291841/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:20+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:20+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "30484534",
+   "zh_title": "摇滚红与黑",
+   "en_title": "Le Rouge et le Noir",
+   "original_script": "Le Rouge et le Noir",
+   "year": 2020,
+   "rating": 9.2,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [],
+   "types": [
+    "剧情",
+    "历史",
+    "音乐",
+    "歌舞"
+   ],
+   "douban_url": "https://movie.douban.com/subject/30484534/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:27+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:27+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "30479900",
+   "zh_title": "我真正的天才女友",
+   "en_title": "La mia amica geniale",
+   "original_script": "La mia amica geniale",
+   "year": 2018,
+   "rating": 9.2,
+   "region": "意大利",
+   "regions": [
+    "意大利"
+   ],
+   "directors": [
+    "克拉丽莎·卡佩拉"
+   ],
+   "types": [
+    "纪录片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/30479900/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:30+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:30+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "21937445",
+   "zh_title": "辩护人",
+   "en_title": "",
+   "original_script": "변호인",
+   "year": 2013,
+   "rating": 9.2,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "杨宇硕"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/21937445/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:33:33+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:33+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "25798411",
+   "zh_title": "神探夏洛克",
+   "en_title": "：福至如归 Sherlock Mini Episode - Many Happy Returns",
+   "original_script": "：福至如归 Sherlock Mini Episode - Many Happy Returns",
+   "year": 2013,
+   "rating": 9.2,
+   "region": "英国",
+   "regions": [
+    "英国"
+   ],
+   "directors": [],
+   "types": [
+    "剧情",
+    "犯罪",
+    "悬疑",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/25798411/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:35+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:35+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "20453087",
+   "zh_title": "IT狂人特别篇 The IT Crowd: The Internet Is Coming",
+   "en_title": "IT狂人特别篇 The IT Crowd: The Internet Is Coming",
+   "original_script": "IT狂人特别篇 The IT Crowd: The Internet Is Coming",
+   "year": 2013,
+   "rating": 9.2,
+   "region": "英国",
+   "regions": [
+    "英国"
+   ],
+   "directors": [
+    "格雷厄姆·莱恩汉"
+   ],
+   "types": [
+    "喜剧"
+   ],
+   "douban_url": "https://movie.douban.com/subject/20453087/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:37+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:37+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "25698292",
+   "zh_title": "温布利",
+   "en_title": "：足球回家 Wembley - Football is coaming hoam",
+   "original_script": "：足球回家 Wembley - Football is coaming hoam",
+   "year": 2013,
+   "rating": 9.2,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "雅普·海因克斯"
+   ],
+   "types": [
+    "纪录片",
+    "运动"
+   ],
+   "douban_url": "https://movie.douban.com/subject/25698292/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:38+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:38+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1851857",
+   "zh_title": "蝙蝠侠",
+   "en_title": "：黑暗骑士 The Dark Knight",
+   "original_script": "：黑暗骑士 The Dark Knight",
+   "year": 2008,
+   "rating": 9.2,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "克里斯托弗·诺兰"
+   ],
+   "types": [
+    "剧情",
+    "动作",
+    "科幻",
+    "犯罪",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1851857/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:40+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:40+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1295038",
+   "zh_title": "哈利·波特与魔法石",
+   "en_title": "Harry Potter and the Sorcerer's Stone",
+   "original_script": "Harry Potter and the Sorcerer's Stone",
+   "year": 2001,
+   "rating": 9.2,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "克里斯·哥伦布"
+   ],
+   "types": [
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1295038/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:42+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:42+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1291548",
+   "zh_title": "死亡诗社",
+   "en_title": "Dead Poets Society",
+   "original_script": "Dead Poets Society",
+   "year": 1989,
+   "rating": 9.2,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "彼得·威尔"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1291548/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:44+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:44+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "30170448",
+   "zh_title": "何以为家",
+   "en_title": "",
+   "original_script": "كفرناحوم",
+   "year": 2018,
+   "rating": 9.1,
+   "region": "黎巴嫩",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "娜丁·拉巴基"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/30170448/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:47+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:47+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "20495023",
+   "zh_title": "寻梦环游记",
+   "en_title": "Coco",
+   "original_script": "Coco",
+   "year": 2017,
+   "rating": 9.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "李·昂克里奇",
+    "阿德里安·莫利纳"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "奇幻",
+    "音乐"
+   ],
+   "douban_url": "https://movie.douban.com/subject/20495023/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:50+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:50+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "25955565",
+   "zh_title": "四星之路",
+   "en_title": "Die Mannschaft",
+   "original_script": "Die Mannschaft",
+   "year": 2014,
+   "rating": 9.1,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [],
+   "types": [
+    "纪录片",
+    "运动"
+   ],
+   "douban_url": "https://movie.douban.com/subject/25955565/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:52+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:52+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1929463",
+   "zh_title": "少年派的奇幻漂流",
+   "en_title": "Life of Pi",
+   "original_script": "Life of Pi",
+   "year": 2012,
+   "rating": 9.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "李安"
+   ],
+   "types": [
+    "剧情",
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1929463/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:55+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:55+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3319755",
+   "zh_title": "怦然心动",
+   "en_title": "Flipped",
+   "original_script": "Flipped",
+   "year": 2010,
+   "rating": 9.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "罗伯·莱纳"
+   ],
+   "types": [
+    "剧情",
+    "喜剧",
+    "爱情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3319755/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:33:58+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:33:58+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "2129039",
+   "zh_title": "飞屋环游记",
+   "en_title": "Up",
+   "original_script": "Up",
+   "year": 2009,
+   "rating": 9.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "彼特·道格特",
+    "鲍勃·彼德森"
+   ],
+   "types": [
+    "剧情",
+    "喜剧",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2129039/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:00+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:00+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "6412608",
+   "zh_title": "神话的森林",
+   "en_title": "Mythos Wald",
+   "original_script": "Mythos Wald",
+   "year": 2009,
+   "rating": 9.1,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "简·哈特"
+   ],
+   "types": [
+    "纪录片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/6412608/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:01+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:01+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1849031",
+   "zh_title": "当幸福来敲门",
+   "en_title": "The Pursuit of Happyness",
+   "original_script": "The Pursuit of Happyness",
+   "year": 2006,
+   "rating": 9.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "加布里埃莱·穆奇诺"
+   ],
+   "types": [
+    "剧情",
+    "传记",
+    "家庭"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1849031/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:05+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:05+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1305487",
+   "zh_title": "猫鼠游戏",
+   "en_title": "Catch Me If You Can",
+   "original_script": "Catch Me If You Can",
+   "year": 2002,
+   "rating": 9.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "史蒂文·斯皮尔伯格"
+   ],
+   "types": [
+    "传记",
+    "犯罪",
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1305487/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:07+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:07+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1291571",
+   "zh_title": "指环王",
+   "en_title": "1：护戒使者 The Lord of the Rings: The Fellowship of the Ring",
+   "original_script": "1：护戒使者 The Lord of the Rings: The Fellowship of the Ring",
+   "year": 2001,
+   "rating": 9.1,
+   "region": "新西兰",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "彼得·杰克逊"
+   ],
+   "types": [
+    "剧情",
+    "动作",
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1291571/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:09+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:09+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1301753",
+   "zh_title": "狮子王",
+   "en_title": "The Lion King",
+   "original_script": "The Lion King",
+   "year": 1994,
+   "rating": 9.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "罗杰·阿勒斯",
+    "罗伯·明可夫"
+   ],
+   "types": [
+    "动画",
+    "冒险",
+    "歌舞"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1301753/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:10+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:10+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1304310",
+   "zh_title": "月球旅行记",
+   "en_title": "Le voyage dans la lune",
+   "original_script": "Le voyage dans la lune",
+   "year": 1902,
+   "rating": 9.1,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "乔治·梅里爱",
+    "斯尔江·武莱蒂奇"
+   ],
+   "types": [
+    "喜剧",
+    "动作",
+    "科幻",
+    "奇幻",
+    "冒险",
+    "短片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1304310/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:12+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:12+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "37116612",
+   "zh_title": "世界的主人",
+   "en_title": "",
+   "original_script": "세계의 주인",
+   "year": 2025,
+   "rating": 9.0,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "尹佳恩"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/37116612/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:34:13+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:13+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3011235",
+   "zh_title": "哈利·波特与死亡圣器",
+   "en_title": "(下) Harry Potter and the Deathly Hallows: Part 2",
+   "original_script": "(下) Harry Potter and the Deathly Hallows: Part 2",
+   "year": 2011,
+   "rating": 9.0,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "大卫·叶茨"
+   ],
+   "types": [
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3011235/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:21+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:21+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1291544",
+   "zh_title": "哈利·波特与阿兹卡班的囚徒",
+   "en_title": "Harry Potter and the Prisoner of Azkaban",
+   "original_script": "Harry Potter and the Prisoner of Azkaban",
+   "year": 2004,
+   "rating": 9.0,
+   "region": "英国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "阿方索·卡隆"
+   ],
+   "types": [
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1291544/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:23+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:23+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1306664",
+   "zh_title": "共同警备区",
+   "en_title": "공동경비구역 JSA",
+   "original_script": "공동경비구역 JSA",
+   "year": 2000,
+   "rating": 9.0,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "朴赞郁"
+   ],
+   "types": [
+    "剧情",
+    "战争"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1306664/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:34:25+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:25+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1292679",
+   "zh_title": "春光乍泄 春光乍洩",
+   "en_title": "",
+   "original_script": "",
+   "year": 1997,
+   "rating": 9.0,
+   "region": "中国香港",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "王家卫"
+   ],
+   "types": [
+    "剧情",
+    "爱情",
+    "同性"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1292679/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:34:26+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:26+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1294240",
+   "zh_title": "教父",
+   "en_title": "3 The Godfather: Part III",
+   "original_script": "3 The Godfather: Part III",
+   "year": 1990,
+   "rating": 9.0,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "弗朗西斯·福特·科波拉"
+   ],
+   "types": [
+    "剧情",
+    "犯罪"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1294240/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:28+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1408100",
+   "zh_title": "平衡",
+   "en_title": "Balance",
+   "original_script": "Balance",
+   "year": 1989,
+   "rating": 9.0,
+   "region": "西德",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "克里斯托弗·劳恩斯坦",
+    "沃尔夫冈·劳恩斯坦"
+   ],
+   "types": [
+    "动画",
+    "剧情",
+    "短片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1408100/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:29+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:29+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1293909",
+   "zh_title": "从海底出击",
+   "en_title": "Das Boot",
+   "original_script": "Das Boot",
+   "year": 1981,
+   "rating": 9.0,
+   "region": "西德",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "沃尔夫冈·彼德森"
+   ],
+   "types": [
+    "剧情",
+    "历史",
+    "战争",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1293909/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:31+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:31+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1298107",
+   "zh_title": "大都会",
+   "en_title": "Metropolis",
+   "original_script": "Metropolis",
+   "year": 1927,
+   "rating": 9.0,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "弗里茨·朗"
+   ],
+   "types": [
+    "剧情",
+    "科幻"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1298107/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:32+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:32+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "27060077",
+   "zh_title": "绿皮书",
+   "en_title": "Green Book",
+   "original_script": "Green Book",
+   "year": 2018,
+   "rating": 8.9,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "彼得·法雷里"
+   ],
+   "types": [
+    "剧情",
+    "喜剧",
+    "传记",
+    "音乐"
+   ],
+   "douban_url": "https://movie.douban.com/subject/27060077/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:34+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:34+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "5327189",
+   "zh_title": "伦敦一家人",
+   "en_title": "Ethel & Ernest",
+   "original_script": "Ethel & Ernest",
+   "year": 2016,
+   "rating": 8.9,
+   "region": "英国",
+   "regions": [
+    "英国"
+   ],
+   "directors": [
+    "罗杰·梅因伍德"
+   ],
+   "types": [
+    "剧情",
+    "动画",
+    "家庭"
+   ],
+   "douban_url": "https://movie.douban.com/subject/5327189/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:35+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:35+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "10533913",
+   "zh_title": "头脑特工队",
+   "en_title": "Inside Out",
+   "original_script": "Inside Out",
+   "year": 2015,
+   "rating": 8.9,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "彼特·道格特",
+    "罗纳尔多·德尔·卡门"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/10533913/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:37+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:37+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "10777687",
+   "zh_title": "7号房的礼物 7번방의 선물",
+   "en_title": "",
+   "original_script": "7号房的礼物 7번방의 선물",
+   "year": 2013,
+   "rating": 8.9,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "李焕京"
+   ],
+   "types": [
+    "剧情",
+    "喜剧",
+    "家庭"
+   ],
+   "douban_url": "https://movie.douban.com/subject/10777687/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:34:39+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:39+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "10437779",
+   "zh_title": "新世界",
+   "en_title": "",
+   "original_script": "신세계",
+   "year": 2013,
+   "rating": 8.9,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "朴勋政"
+   ],
+   "types": [
+    "剧情",
+    "犯罪"
+   ],
+   "douban_url": "https://movie.douban.com/subject/10437779/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:34:41+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:41+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3395373",
+   "zh_title": "蝙蝠侠",
+   "en_title": "：黑暗骑士崛起 The Dark Knight Rises",
+   "original_script": "：黑暗骑士崛起 The Dark Knight Rises",
+   "year": 2012,
+   "rating": 8.9,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "克里斯托弗·诺兰"
+   ],
+   "types": [
+    "剧情",
+    "动作",
+    "科幻",
+    "犯罪",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3395373/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:42+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:42+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "2334904",
+   "zh_title": "禁闭岛",
+   "en_title": "Shutter Island",
+   "original_script": "Shutter Island",
+   "year": 2010,
+   "rating": 8.9,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "马丁·斯科塞斯"
+   ],
+   "types": [
+    "剧情",
+    "悬疑",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2334904/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:44+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:44+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1300299",
+   "zh_title": "杀人回忆",
+   "en_title": "",
+   "original_script": "살인의 추억",
+   "year": 2003,
+   "rating": 8.9,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "奉俊昊"
+   ],
+   "types": [
+    "剧情",
+    "动作",
+    "犯罪",
+    "悬疑",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1300299/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:34:45+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:45+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1298070",
+   "zh_title": "加勒比海盗",
+   "en_title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+   "original_script": "Pirates of the Caribbean: The Curse of the Black Pearl",
+   "year": 2003,
+   "rating": 8.9,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "戈尔·维宾斯基"
+   ],
+   "types": [
+    "动作",
+    "冒险",
+    "奇幻"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1298070/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:47+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:47+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1297192",
+   "zh_title": "致命",
+   "en_title": "ID Identity",
+   "original_script": "ID Identity",
+   "year": 2003,
+   "rating": 8.9,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "詹姆斯·曼高德"
+   ],
+   "types": [
+    "剧情",
+    "悬疑",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1297192/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:49+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:49+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1296996",
+   "zh_title": "哈利·波特与密室",
+   "en_title": "Harry Potter and the Chamber of Secrets",
+   "original_script": "Harry Potter and the Chamber of Secrets",
+   "year": 2002,
+   "rating": 8.9,
+   "region": "英国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "克里斯·哥伦布"
+   ],
+   "types": [
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1296996/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:50+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:50+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1297630",
+   "zh_title": "第六感",
+   "en_title": "The Sixth Sense",
+   "original_script": "The Sixth Sense",
+   "year": 1999,
+   "rating": 8.9,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "M·奈特·沙马兰"
+   ],
+   "types": [
+    "剧情",
+    "悬疑",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1297630/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:52+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:52+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "35712804",
+   "zh_title": "首尔之春",
+   "en_title": "",
+   "original_script": "서울의 봄",
+   "year": 2023,
+   "rating": 8.8,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "金性洙"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/35712804/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:34:53+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:53+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "35593344",
+   "zh_title": "奥本海默",
+   "en_title": "Oppenheimer",
+   "original_script": "Oppenheimer",
+   "year": 2023,
+   "rating": 8.8,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "克里斯托弗·诺兰"
+   ],
+   "types": [
+    "剧情",
+    "传记",
+    "历史"
+   ],
+   "douban_url": "https://movie.douban.com/subject/35593344/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:34:55+00:00",
+   "torrent_json": "{\"source\": \"yts\", \"info_hash\": \"EC34C231DDE3E92D8D26A17C223152C8541295AA\", \"quality\": \"1080p\", \"kind\": \"bluray\", \"size_mb\": 3409.920000076294, \"seeds\": 100, \"magnet\": \"magnet:?xt=urn:btih:EC34C231DDE3E92D8D26A17C223152C8541295AA&dn=Oppenheimer.(2023)&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://open.demonii.com:1337/announce\", \"file\": \"/Users/qianyifeng/Documents/dsh harness/douban-torrent-tracker/downloads/watch/35593344_oppenheimer-2023_1080p.magnet\", \"title\": \"Oppenheimer (2023)\", \"saved_at\": \"2026-09-03T00:29:22\", \"douban_id\": \"35593344\", \"zh_title\": \"奥本海默\", \"en_title\": \"Oppenheimer\"}",
+   "updated_at": "2026-09-02T16:34:55+00:00",
+   "subtype": "Movie",
+   "torrent": {
+    "source": "yts",
+    "info_hash": "EC34C231DDE3E92D8D26A17C223152C8541295AA",
+    "quality": "1080p",
+    "kind": "bluray",
+    "size_mb": 3409.920000076294,
+    "seeds": 100,
+    "magnet": "magnet:?xt=urn:btih:EC34C231DDE3E92D8D26A17C223152C8541295AA&dn=Oppenheimer.(2023)&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://open.demonii.com:1337/announce",
+    "file": "/Users/qianyifeng/Documents/dsh harness/douban-torrent-tracker/downloads/watch/35593344_oppenheimer-2023_1080p.magnet",
+    "title": "Oppenheimer (2023)",
+    "saved_at": "2026-09-03T00:29:22",
+    "douban_id": "35593344",
+    "zh_title": "奥本海默",
+    "en_title": "Oppenheimer"
+   }
+  },
+  {
+   "douban_id": "27010768",
+   "zh_title": "寄生虫",
+   "en_title": "",
+   "original_script": "기생충",
+   "year": 2019,
+   "rating": 8.8,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "奉俊昊"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/27010768/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:34:57+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:57+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26683421",
+   "zh_title": "特工",
+   "en_title": "",
+   "original_script": "공작",
+   "year": 2018,
+   "rating": 8.8,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "尹钟彬"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26683421/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:34:59+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:34:59+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "11026735",
+   "zh_title": "超能陆战队",
+   "en_title": "Big Hero 6",
+   "original_script": "Big Hero 6",
+   "year": 2014,
+   "rating": 8.8,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "唐·霍尔",
+    "克里斯·威廉姆斯"
+   ],
+   "types": [
+    "喜剧",
+    "动作",
+    "科幻",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/11026735/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:04+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:04+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "4917726",
+   "zh_title": "阳光姐妹淘",
+   "en_title": "",
+   "original_script": "써니",
+   "year": 2011,
+   "rating": 8.8,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "姜炯哲"
+   ],
+   "types": [
+    "剧情",
+    "喜剧"
+   ],
+   "douban_url": "https://movie.douban.com/subject/4917726/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:35:06+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:06+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "2353023",
+   "zh_title": "驯龙高手",
+   "en_title": "How to Train Your Dragon",
+   "original_script": "How to Train Your Dragon",
+   "year": 2010,
+   "rating": 8.8,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "迪恩·戴布洛伊",
+    "克里斯·桑德斯"
+   ],
+   "types": [
+    "动画",
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2353023/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:09+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:09+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1652587",
+   "zh_title": "阿凡达",
+   "en_title": "Avatar",
+   "original_script": "Avatar",
+   "year": 2009,
+   "rating": 8.8,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "詹姆斯·卡梅隆"
+   ],
+   "types": [
+    "动作",
+    "科幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1652587/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:11+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:11+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3002542",
+   "zh_title": "克努特和它的朋友们",
+   "en_title": "Knut und seine Freunde",
+   "original_script": "Knut und seine Freunde",
+   "year": 2008,
+   "rating": 8.8,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "Michael G. Johnson"
+   ],
+   "types": [
+    "纪录片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3002542/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:13+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:13+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3436659",
+   "zh_title": "玩具王国",
+   "en_title": "Spielzeugland",
+   "original_script": "Spielzeugland",
+   "year": 2007,
+   "rating": 8.8,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "约亨·亚历山大·弗雷丹克"
+   ],
+   "types": [
+    "短片",
+    "剧情",
+    "战争"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3436659/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:14+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:14+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1309055",
+   "zh_title": "哈利·波特与火焰杯",
+   "en_title": "Harry Potter and the Goblet of Fire",
+   "original_script": "Harry Potter and the Goblet of Fire",
+   "year": 2005,
+   "rating": 8.8,
+   "region": "英国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "迈克·内威尔"
+   ],
+   "types": [
+    "悬疑",
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1309055/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:16+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:16+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1291579",
+   "zh_title": "怪兽电力公司",
+   "en_title": "Monsters, Inc.",
+   "original_script": "Monsters, Inc.",
+   "year": 2001,
+   "rating": 8.8,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "彼特·道格特",
+    "大卫·西尔弗曼",
+    "李·昂克里奇"
+   ],
+   "types": [
+    "儿童",
+    "喜剧",
+    "动画",
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1291579/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:18+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:18+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "24733428",
+   "zh_title": "心灵奇旅",
+   "en_title": "Soul",
+   "original_script": "Soul",
+   "year": 2020,
+   "rating": 8.7,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "彼特·道格特",
+    "凯普·鲍尔斯"
+   ],
+   "types": [
+    "动画",
+    "奇幻",
+    "音乐"
+   ],
+   "douban_url": "https://movie.douban.com/subject/24733428/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:20+00:00",
+   "torrent_json": "{\"source\": \"yts\", \"info_hash\": \"065E8D78B790942881835A23CA6C9BA87F95C2F3\", \"quality\": \"1080p\", \"kind\": \"web\", \"size_mb\": 1679.3599996566772, \"seeds\": 0, \"magnet\": \"magnet:?xt=urn:btih:065E8D78B790942881835A23CA6C9BA87F95C2F3&dn=Soul.Hunters.(2019)&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://open.demonii.com:1337/announce\", \"file\": \"/Users/qianyifeng/Documents/dsh harness/douban-torrent-tracker/downloads/watch/24733428_soul-hunters-2019_1080p.magnet\", \"title\": \"Soul Hunters (2019)\", \"saved_at\": \"2026-09-03T00:30:06\", \"douban_id\": \"24733428\", \"zh_title\": \"心灵奇旅\", \"en_title\": \"Soul\"}",
+   "updated_at": "2026-09-02T16:35:20+00:00",
+   "subtype": "Movie",
+   "torrent": {
+    "source": "yts",
+    "info_hash": "065E8D78B790942881835A23CA6C9BA87F95C2F3",
+    "quality": "1080p",
+    "kind": "web",
+    "size_mb": 1679.3599996566772,
+    "seeds": 0,
+    "magnet": "magnet:?xt=urn:btih:065E8D78B790942881835A23CA6C9BA87F95C2F3&dn=Soul.Hunters.(2019)&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://open.demonii.com:1337/announce",
+    "file": "/Users/qianyifeng/Documents/dsh harness/douban-torrent-tracker/downloads/watch/24733428_soul-hunters-2019_1080p.magnet",
+    "title": "Soul Hunters (2019)",
+    "saved_at": "2026-09-03T00:30:06",
+    "douban_id": "24733428",
+    "zh_title": "心灵奇旅",
+    "en_title": "Soul"
+   }
+  },
+  {
+   "douban_id": "27176528",
+   "zh_title": "负空间",
+   "en_title": "Negative Space",
+   "original_script": "Negative Space",
+   "year": 2017,
+   "rating": 8.7,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "马克斯·波特",
+    "桑畑瑠"
+   ],
+   "types": [
+    "动画",
+    "短片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/27176528/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:23+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:23+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "21360417",
+   "zh_title": "恐怖直播",
+   "en_title": "",
+   "original_script": "더 테러 라이브",
+   "year": 2013,
+   "rating": 8.7,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "金秉祐"
+   ],
+   "types": [
+    "剧情",
+    "犯罪",
+    "悬疑"
+   ],
+   "douban_url": "https://movie.douban.com/subject/21360417/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:35:24+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:24+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1907966",
+   "zh_title": "疯狂原始人",
+   "en_title": "The Croods",
+   "original_script": "The Croods",
+   "year": 2013,
+   "rating": 8.7,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "柯克·德·米科",
+    "克里斯·桑德斯"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1907966/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:26+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:26+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "6534248",
+   "zh_title": "无敌破坏王",
+   "en_title": "Wreck-It Ralph",
+   "original_script": "Wreck-It Ralph",
+   "year": 2012,
+   "rating": 8.7,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "瑞奇·摩尔"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/6534248/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:27+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:27+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3287562",
+   "zh_title": "神偷奶爸",
+   "en_title": "Despicable Me",
+   "original_script": "Despicable Me",
+   "year": 2010,
+   "rating": 8.7,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "皮埃尔·柯芬",
+    "克里斯·雷纳德"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3287562/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:29+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:29+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "2297265",
+   "zh_title": "浪潮",
+   "en_title": "Die Welle",
+   "original_script": "Die Welle",
+   "year": 2008,
+   "rating": 8.7,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "丹尼斯·甘塞尔"
+   ],
+   "types": [
+    "剧情",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2297265/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:31+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:31+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "2078398",
+   "zh_title": "听见天堂",
+   "en_title": "Rosso come il cielo",
+   "original_script": "Rosso come il cielo",
+   "year": 2006,
+   "rating": 8.7,
+   "region": "意大利",
+   "regions": [
+    "意大利"
+   ],
+   "directors": [
+    "克里斯提诺·波顿"
+   ],
+   "types": [
+    "剧情",
+    "儿童"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2078398/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:33+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:33+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1418200",
+   "zh_title": "傲慢与偏见",
+   "en_title": "Pride & Prejudice",
+   "original_script": "Pride & Prejudice",
+   "year": 2005,
+   "rating": 8.7,
+   "region": "法国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "乔·赖特"
+   ],
+   "types": [
+    "剧情",
+    "爱情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1418200/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:34+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:34+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "10756537",
+   "zh_title": "杀死比尔",
+   "en_title": "：血色全传 Kill Bill: The Whole Bloody Affair",
+   "original_script": "：血色全传 Kill Bill: The Whole Bloody Affair",
+   "year": 2004,
+   "rating": 8.7,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "昆汀·塔伦蒂诺"
+   ],
+   "types": [
+    "动作",
+    "犯罪"
+   ],
+   "douban_url": "https://movie.douban.com/subject/10756537/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:36+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:36+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1291578",
+   "zh_title": "冰川时代",
+   "en_title": "Ice Age",
+   "original_script": "Ice Age",
+   "year": 2002,
+   "rating": 8.7,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "卡洛斯·沙尔丹哈",
+    "克里斯·韦奇"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1291578/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:38+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:38+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "36808876",
+   "zh_title": "奥德赛",
+   "en_title": "The Odyssey",
+   "original_script": "The Odyssey",
+   "year": 2026,
+   "rating": 8.6,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "克里斯托弗·诺兰"
+   ],
+   "types": [
+    "动作",
+    "历史",
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/36808876/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:39+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:39+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "35010610",
+   "zh_title": "挽救计划",
+   "en_title": "Project Hail Mary",
+   "original_script": "Project Hail Mary",
+   "year": 2026,
+   "rating": 8.6,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "菲尔·罗德",
+    "克里斯托弗·米勒"
+   ],
+   "types": [
+    "剧情",
+    "科幻",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/35010610/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:41+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:41+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "35360564",
+   "zh_title": "巴赫曼先生和他的学生",
+   "en_title": "Herr Bachmann und seine Klasse",
+   "original_script": "Herr Bachmann und seine Klasse",
+   "year": 2021,
+   "rating": 8.6,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "玛利亚·施佩特"
+   ],
+   "types": [
+    "纪录片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/35360564/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:43+00:00",
+   "torrent_json": "{\"source\": \"yts\", \"info_hash\": \"B3A04509D998534494F468864E7BD93526153B5F\", \"quality\": \"1080p\", \"kind\": \"web\", \"size_mb\": 3706.880000114441, \"seeds\": 9, \"magnet\": \"magnet:?xt=urn:btih:B3A04509D998534494F468864E7BD93526153B5F&dn=Herr.Bachmann.und.seine.Klasse.(2021)&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://open.demonii.com:1337/announce\", \"file\": \"/Users/qianyifeng/Documents/dsh harness/douban-torrent-tracker/downloads/watch/35360564_herr-bachmann-und-seine-klasse-2021_1080p.magnet\", \"title\": \"Herr Bachmann und seine Klasse (2021)\", \"saved_at\": \"2026-09-03T00:29:41\", \"douban_id\": \"35360564\", \"zh_title\": \"巴赫曼先生和他的学生\", \"en_title\": \"Herr Bachmann und seine Klasse\"}",
+   "updated_at": "2026-09-02T16:35:43+00:00",
+   "subtype": "Movie",
+   "torrent": {
+    "source": "yts",
+    "info_hash": "B3A04509D998534494F468864E7BD93526153B5F",
+    "quality": "1080p",
+    "kind": "web",
+    "size_mb": 3706.880000114441,
+    "seeds": 9,
+    "magnet": "magnet:?xt=urn:btih:B3A04509D998534494F468864E7BD93526153B5F&dn=Herr.Bachmann.und.seine.Klasse.(2021)&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://open.demonii.com:1337/announce",
+    "file": "/Users/qianyifeng/Documents/dsh harness/douban-torrent-tracker/downloads/watch/35360564_herr-bachmann-und-seine-klasse-2021_1080p.magnet",
+    "title": "Herr Bachmann und seine Klasse (2021)",
+    "saved_at": "2026-09-03T00:29:41",
+    "douban_id": "35360564",
+    "zh_title": "巴赫曼先生和他的学生",
+    "en_title": "Herr Bachmann und seine Klasse"
+   }
+  },
+  {
+   "douban_id": "4920389",
+   "zh_title": "头号玩家",
+   "en_title": "Ready Player One",
+   "original_script": "Ready Player One",
+   "year": 2018,
+   "rating": 8.6,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "史蒂文·斯皮尔伯格"
+   ],
+   "types": [
+    "动作",
+    "科幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/4920389/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:45+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:45+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26374197",
+   "zh_title": "蜘蛛侠",
+   "en_title": "：平行宇宙 Spider-Man: Into the Spider-Verse",
+   "original_script": "：平行宇宙 Spider-Man: Into the Spider-Verse",
+   "year": 2018,
+   "rating": 8.6,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "鲍勃·佩尔西凯蒂",
+    "彼得·拉姆齐",
+    "罗德尼·罗斯曼"
+   ],
+   "types": [
+    "动作",
+    "科幻",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26374197/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:46+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:46+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "30361134",
+   "zh_title": "9号秘事 万圣节特别篇 Inside No. 9  Dead Line",
+   "en_title": "9号秘事 万圣节特别篇 Inside No. 9  Dead Line",
+   "original_script": "9号秘事 万圣节特别篇 Inside No. 9  Dead Line",
+   "year": 2018,
+   "rating": 8.6,
+   "region": "英国",
+   "regions": [
+    "英国"
+   ],
+   "directors": [
+    "巴巴拉·威尔希尔"
+   ],
+   "types": [
+    "喜剧",
+    "恐怖"
+   ],
+   "douban_url": "https://movie.douban.com/subject/30361134/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:48+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:48+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26701196",
+   "zh_title": "无主之作",
+   "en_title": "Werk ohne Autor",
+   "original_script": "Werk ohne Autor",
+   "year": 2018,
+   "rating": 8.6,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "弗洛里安·亨克尔·冯·多纳斯马尔克"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26701196/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:51+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:51+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "25986180",
+   "zh_title": "釜山行",
+   "en_title": "",
+   "original_script": "부산행",
+   "year": 2016,
+   "rating": 8.6,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "延尚昊"
+   ],
+   "types": [
+    "动作",
+    "惊悚",
+    "灾难"
+   ],
+   "douban_url": "https://movie.douban.com/subject/25986180/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:35:54+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:54+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "25977027",
+   "zh_title": "小姐",
+   "en_title": "",
+   "original_script": "아가씨",
+   "year": 2016,
+   "rating": 8.6,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "朴赞郁"
+   ],
+   "types": [
+    "剧情",
+    "悬疑",
+    "情色",
+    "同性"
+   ],
+   "douban_url": "https://movie.douban.com/subject/25977027/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:35:57+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:57+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "2133323",
+   "zh_title": "白日梦想家",
+   "en_title": "The Secret Life of Walter Mitty",
+   "original_script": "The Secret Life of Walter Mitty",
+   "year": 2013,
+   "rating": 8.6,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "本·斯蒂勒"
+   ],
+   "types": [
+    "剧情",
+    "喜剧",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2133323/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:35:59+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:35:59+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "2051007",
+   "zh_title": "哈利·波特与死亡圣器",
+   "en_title": "(上) Harry Potter and the Deathly Hallows: Part 1",
+   "original_script": "(上) Harry Potter and the Deathly Hallows: Part 1",
+   "year": 2010,
+   "rating": 8.6,
+   "region": "英国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "大卫·叶茨"
+   ],
+   "types": [
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2051007/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:02+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:02+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1457217",
+   "zh_title": "哈利·波特与凤凰社",
+   "en_title": "Harry Potter and the Order of the Phoenix",
+   "original_script": "Harry Potter and the Order of the Phoenix",
+   "year": 2007,
+   "rating": 8.6,
+   "region": "英国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "大卫·叶茨"
+   ],
+   "types": [
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1457217/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:04+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:04+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1292056",
+   "zh_title": "蝴蝶",
+   "en_title": "Le papillon",
+   "original_script": "Le papillon",
+   "year": 2002,
+   "rating": 8.6,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "费利普·弥勒"
+   ],
+   "types": [
+    "剧情",
+    "儿童",
+    "喜剧"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1292056/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:06+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:06+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1298653",
+   "zh_title": "荒岛余生",
+   "en_title": "Cast Away",
+   "original_script": "Cast Away",
+   "year": 2000,
+   "rating": 8.6,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "罗伯特·泽米吉斯"
+   ],
+   "types": [
+    "冒险",
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1298653/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:07+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:07+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1294638",
+   "zh_title": "E.T.外星人 E.T. the Extra-Terrestrial",
+   "en_title": "E.T.外星人 E.T. the Extra-Terrestrial",
+   "original_script": "E.T.外星人 E.T. the Extra-Terrestrial",
+   "year": 1982,
+   "rating": 8.6,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "史蒂文·斯皮尔伯格"
+   ],
+   "types": [
+    "剧情",
+    "科幻"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1294638/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:09+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:09+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26100958",
+   "zh_title": "复仇者联盟",
+   "en_title": "4：终局之战 Avengers: Endgame",
+   "original_script": "4：终局之战 Avengers: Endgame",
+   "year": 2019,
+   "rating": 8.5,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "安东尼·罗素",
+    "乔·罗素"
+   ],
+   "types": [
+    "剧情",
+    "动作",
+    "科幻",
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26100958/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:12+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:12+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "25864085",
+   "zh_title": "火星救援",
+   "en_title": "The Martian",
+   "original_script": "The Martian",
+   "year": 2015,
+   "rating": 8.5,
+   "region": "英国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "雷德利·斯科特"
+   ],
+   "types": [
+    "剧情",
+    "科幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/25864085/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:14+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:14+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26599049",
+   "zh_title": "最后一课",
+   "en_title": "La dernière leçon",
+   "original_script": "La dernière leçon",
+   "year": 2015,
+   "rating": 8.5,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "帕斯卡莱·普扎杜"
+   ],
+   "types": [
+    "剧情",
+    "家庭"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26599049/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:16+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:16+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "4202982",
+   "zh_title": "冰雪奇缘",
+   "en_title": "Frozen",
+   "original_script": "Frozen",
+   "year": 2013,
+   "rating": 8.5,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "克里斯·巴克",
+    "珍妮弗·李"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "奇幻",
+    "歌舞"
+   ],
+   "douban_url": "https://movie.douban.com/subject/4202982/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:17+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:17+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "4286017",
+   "zh_title": "速度与激情",
+   "en_title": "5 Fast Five",
+   "original_script": "5 Fast Five",
+   "year": 2011,
+   "rating": 8.5,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "林诣彬"
+   ],
+   "types": [
+    "动作",
+    "犯罪"
+   ],
+   "douban_url": "https://movie.douban.com/subject/4286017/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:19+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:19+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3073124",
+   "zh_title": "月球",
+   "en_title": "Moon",
+   "original_script": "Moon",
+   "year": 2009,
+   "rating": 8.5,
+   "region": "英国",
+   "regions": [
+    "英国"
+   ],
+   "directors": [
+    "邓肯·琼斯"
+   ],
+   "types": [
+    "剧情",
+    "科幻",
+    "悬疑"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3073124/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:20+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:20+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "4090556",
+   "zh_title": "电玩",
+   "en_title": "Videogioco",
+   "original_script": "Videogioco",
+   "year": 2009,
+   "rating": 8.5,
+   "region": "意大利",
+   "regions": [
+    "意大利"
+   ],
+   "directors": [
+    "多纳托·桑松那"
+   ],
+   "types": [
+    "动画",
+    "短片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/4090556/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:22+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:22+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1304073",
+   "zh_title": "假如爱有天意",
+   "en_title": "",
+   "original_script": "클래식",
+   "year": 2003,
+   "rating": 8.5,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "郭在容"
+   ],
+   "types": [
+    "剧情",
+    "爱情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1304073/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:36:23+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:23+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1752069",
+   "zh_title": "伟大的历史动画",
+   "en_title": "Cavallette",
+   "original_script": "Cavallette",
+   "year": 1991,
+   "rating": 8.5,
+   "region": "意大利",
+   "regions": [
+    "意大利"
+   ],
+   "directors": [
+    "布鲁诺·伯茨多"
+   ],
+   "types": [
+    "动画",
+    "短片",
+    "喜剧",
+    "历史",
+    "战争"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1752069/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:25+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:25+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1293088",
+   "zh_title": "小鬼当家",
+   "en_title": "Home Alone",
+   "original_script": "Home Alone",
+   "year": 1990,
+   "rating": 8.5,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "克里斯·哥伦布"
+   ],
+   "types": [
+    "喜剧",
+    "犯罪",
+    "家庭"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1293088/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:27+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:27+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1302993",
+   "zh_title": "擦鞋童",
+   "en_title": "Sciuscià",
+   "original_script": "Sciuscià",
+   "year": 1946,
+   "rating": 8.5,
+   "region": "意大利",
+   "regions": [
+    "意大利"
+   ],
+   "directors": [
+    "维托里奥·德西卡"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1302993/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:28+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "34813643",
+   "zh_title": "勿忘我",
+   "en_title": "Mémorable",
+   "original_script": "Mémorable",
+   "year": 2019,
+   "rating": 8.4,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "布鲁诺·科莱特"
+   ],
+   "types": [
+    "动画",
+    "短片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/34813643/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:32+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:32+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "30183608",
+   "zh_title": "艾玛",
+   "en_title": "Ama",
+   "original_script": "Ama",
+   "year": 2018,
+   "rating": 8.4,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "朱莉·戈蒂埃"
+   ],
+   "types": [
+    "短片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/30183608/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:34+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:34+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "25934014",
+   "zh_title": "爱乐之城",
+   "en_title": "La La Land",
+   "original_script": "La La Land",
+   "year": 2016,
+   "rating": 8.4,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "达米恩·查泽雷"
+   ],
+   "types": [
+    "剧情",
+    "爱情",
+    "歌舞"
+   ],
+   "douban_url": "https://movie.douban.com/subject/25934014/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:37+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:37+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26586432",
+   "zh_title": "契克",
+   "en_title": "Tschick",
+   "original_script": "Tschick",
+   "year": 2016,
+   "rating": 8.4,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "法提赫·阿金"
+   ],
+   "types": [
+    "剧情",
+    "喜剧"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26586432/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:39+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:39+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "24397586",
+   "zh_title": "小羊肖恩",
+   "en_title": "Shaun the Sheep Movie",
+   "original_script": "Shaun the Sheep Movie",
+   "year": 2015,
+   "rating": 8.4,
+   "region": "英国",
+   "regions": [
+    "英国"
+   ],
+   "directors": [
+    "马克·伯顿",
+    "理查德·斯塔扎克"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/24397586/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:41+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:41+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "20645098",
+   "zh_title": "小王子",
+   "en_title": "Le Petit Prince",
+   "original_script": "Le Petit Prince",
+   "year": 2015,
+   "rating": 8.4,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "马克·奥斯本"
+   ],
+   "types": [
+    "动画",
+    "奇幻"
+   ],
+   "douban_url": "https://movie.douban.com/subject/20645098/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:42+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:42+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "24405378",
+   "zh_title": "王牌特工",
+   "en_title": "：特工学院 Kingsman: The Secret Service",
+   "original_script": "：特工学院 Kingsman: The Secret Service",
+   "year": 2014,
+   "rating": 8.4,
+   "region": "英国",
+   "regions": [
+    "英国"
+   ],
+   "directors": [
+    "马修·沃恩"
+   ],
+   "types": [
+    "喜剧",
+    "动作",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/24405378/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:44+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:44+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1433330",
+   "zh_title": "哈利·波特与混血王子",
+   "en_title": "Harry Potter and the Half-Blood Prince",
+   "original_script": "Harry Potter and the Half-Blood Prince",
+   "year": 2009,
+   "rating": 8.4,
+   "region": "英国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "大卫·叶茨"
+   ],
+   "types": [
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1433330/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:45+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:45+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1432146",
+   "zh_title": "钢铁侠",
+   "en_title": "Iron Man",
+   "original_script": "Iron Man",
+   "year": 2008,
+   "rating": 8.4,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "乔恩·费儒"
+   ],
+   "types": [
+    "动作",
+    "冒险",
+    "科幻",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1432146/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:47+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:47+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1794171",
+   "zh_title": "变形金刚",
+   "en_title": "Transformers",
+   "original_script": "Transformers",
+   "year": 2007,
+   "rating": 8.4,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "迈克尔·贝"
+   ],
+   "types": [
+    "动作",
+    "科幻"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1794171/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:48+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:48+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1291580",
+   "zh_title": "杀死比尔",
+   "en_title": "Kill Bill: Vol. 1",
+   "original_script": "Kill Bill: Vol. 1",
+   "year": 2003,
+   "rating": 8.4,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "昆汀·塔伦蒂诺"
+   ],
+   "types": [
+    "动作",
+    "犯罪",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1291580/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:50+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:50+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1417430",
+   "zh_title": "山村犹有读书声",
+   "en_title": "Être et avoir",
+   "original_script": "Être et avoir",
+   "year": 2002,
+   "rating": 8.4,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "尼古拉·菲利伯特"
+   ],
+   "types": [
+    "纪录片",
+    "家庭"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1417430/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:51+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:51+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1353745",
+   "zh_title": "精疲力尽",
+   "en_title": "À bout de souffle",
+   "original_script": "À bout de souffle",
+   "year": 1960,
+   "rating": 8.4,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "让-吕克·戈达尔"
+   ],
+   "types": [
+    "剧情",
+    "爱情",
+    "犯罪"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1353745/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:53+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:53+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26817136",
+   "zh_title": "疯狂动物城",
+   "en_title": "2 Zootopia 2",
+   "original_script": "2 Zootopia 2",
+   "year": 2025,
+   "rating": 8.3,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "杰拉德·布什",
+    "拜伦·霍华德"
+   ],
+   "types": [
+    "喜剧",
+    "犯罪",
+    "动画",
+    "悬疑",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26817136/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:54+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:54+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "27608785",
+   "zh_title": "沉默的教室",
+   "en_title": "Das schweigende Klassenzimmer",
+   "original_script": "Das schweigende Klassenzimmer",
+   "year": 2018,
+   "rating": 8.3,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "拉斯·克劳梅"
+   ],
+   "types": [
+    "剧情",
+    "历史"
+   ],
+   "douban_url": "https://movie.douban.com/subject/27608785/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:56+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:56+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "30192401",
+   "zh_title": "气球",
+   "en_title": "Ballon",
+   "original_script": "Ballon",
+   "year": 2018,
+   "rating": 8.3,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "米夏埃尔·赫尔比希"
+   ],
+   "types": [
+    "剧情",
+    "历史",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/30192401/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:57+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:57+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26593587",
+   "zh_title": "天才少女",
+   "en_title": "Gifted",
+   "original_script": "Gifted",
+   "year": 2017,
+   "rating": 8.3,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "马克·韦布"
+   ],
+   "types": [
+    "剧情",
+    "家庭"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26593587/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:36:59+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:36:59+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26746559",
+   "zh_title": "每分钟",
+   "en_title": "120击 120 battements par minute",
+   "original_script": "120击 120 battements par minute",
+   "year": 2017,
+   "rating": 8.3,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "罗宾·坎皮略"
+   ],
+   "types": [
+    "剧情",
+    "同性"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26746559/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:01+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:01+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "27600925",
+   "zh_title": "卡斯特纳与小星期二",
+   "en_title": "Kästner und der kleine Dienstag",
+   "original_script": "Kästner und der kleine Dienstag",
+   "year": 2016,
+   "rating": 8.3,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "沃尔夫冈·穆尔恩贝格"
+   ],
+   "types": [
+    "剧情",
+    "传记",
+    "历史"
+   ],
+   "douban_url": "https://movie.douban.com/subject/27600925/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:02+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:02+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "25858604",
+   "zh_title": "普罗旺斯的夏天",
+   "en_title": "Avis de mistral",
+   "original_script": "Avis de mistral",
+   "year": 2014,
+   "rating": 8.3,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "罗丝·博斯"
+   ],
+   "types": [
+    "剧情",
+    "喜剧",
+    "家庭"
+   ],
+   "douban_url": "https://movie.douban.com/subject/25858604/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:05+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:05+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3789848",
+   "zh_title": "怪兽大学",
+   "en_title": "Monsters University",
+   "original_script": "Monsters University",
+   "year": 2013,
+   "rating": 8.3,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "丹·斯坎隆"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3789848/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:06+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:06+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1866479",
+   "zh_title": "复仇者联盟",
+   "en_title": "The Avengers",
+   "original_script": "The Avengers",
+   "year": 2012,
+   "rating": 8.3,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "乔斯·韦登"
+   ],
+   "types": [
+    "动作",
+    "科幻",
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1866479/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:07+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:07+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "4924699",
+   "zh_title": "疯狂的爱",
+   "en_title": "L'amour fou",
+   "original_script": "L'amour fou",
+   "year": 2010,
+   "rating": 8.3,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "Pierre Thoretton"
+   ],
+   "types": [
+    "纪录片",
+    "同性"
+   ],
+   "douban_url": "https://movie.douban.com/subject/4924699/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:10+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:10+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1783457",
+   "zh_title": "功夫熊猫",
+   "en_title": "Kung Fu Panda",
+   "original_script": "Kung Fu Panda",
+   "year": 2008,
+   "rating": 8.3,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "马克·奥斯本",
+    "约翰·斯蒂文森"
+   ],
+   "types": [
+    "喜剧",
+    "动作",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1783457/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:12+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:12+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1308779",
+   "zh_title": "后天",
+   "en_title": "The Day After Tomorrow",
+   "original_script": "The Day After Tomorrow",
+   "year": 2004,
+   "rating": 8.3,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "罗兰·艾默里奇"
+   ],
+   "types": [
+    "科幻",
+    "灾难"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1308779/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:14+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:14+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1292286",
+   "zh_title": "我的野蛮女友",
+   "en_title": "",
+   "original_script": "엽기적인 그녀",
+   "year": 2001,
+   "rating": 8.3,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "郭在容"
+   ],
+   "types": [
+    "剧情",
+    "喜剧",
+    "爱情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1292286/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:37:16+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:16+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1296390",
+   "zh_title": "王子复仇记",
+   "en_title": "Hamlet",
+   "original_script": "Hamlet",
+   "year": 1948,
+   "rating": 8.3,
+   "region": "英国",
+   "regions": [
+    "英国"
+   ],
+   "directors": [
+    "劳伦斯·奥利弗"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1296390/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:17+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:17+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "25880937",
+   "zh_title": "轻松自由",
+   "en_title": "Libre et assoupi",
+   "original_script": "Libre et assoupi",
+   "year": 2014,
+   "rating": 8.2,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "本杰明·格德杰"
+   ],
+   "types": [
+    "喜剧"
+   ],
+   "douban_url": "https://movie.douban.com/subject/25880937/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:20+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:20+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1820156",
+   "zh_title": "我是传奇",
+   "en_title": "I Am Legend",
+   "original_script": "I Am Legend",
+   "year": 2007,
+   "rating": 8.2,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "弗朗西斯·劳伦斯"
+   ],
+   "types": [
+    "剧情",
+    "动作",
+    "惊悚",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1820156/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:22+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:22+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1437342",
+   "zh_title": "冰川时代",
+   "en_title": "2 Ice Age: The Meltdown",
+   "original_script": "2 Ice Age: The Meltdown",
+   "year": 2006,
+   "rating": 8.2,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "卡洛斯·沙尔丹哈"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1437342/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:24+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:24+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1862595",
+   "zh_title": "艾玛的幸运",
+   "en_title": "Emmas Glück",
+   "original_script": "Emmas Glück",
+   "year": 2006,
+   "rating": 8.2,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "斯文·泰迪肯"
+   ],
+   "types": [
+    "剧情",
+    "爱情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1862595/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:25+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:25+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1291577",
+   "zh_title": "超人总动员",
+   "en_title": "The Incredibles",
+   "original_script": "The Incredibles",
+   "year": 2004,
+   "rating": 8.2,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "布拉德·伯德"
+   ],
+   "types": [
+    "喜剧",
+    "动作",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1291577/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:27+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:27+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "33417030",
+   "zh_title": "悲惨世界",
+   "en_title": "Les Misérables",
+   "original_script": "Les Misérables",
+   "year": 2019,
+   "rating": 8.1,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "拉吉·利"
+   ],
+   "types": [
+    "剧情",
+    "犯罪"
+   ],
+   "douban_url": "https://movie.douban.com/subject/33417030/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:28+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26842702",
+   "zh_title": "燃烧",
+   "en_title": "",
+   "original_script": "버닝",
+   "year": 2018,
+   "rating": 8.1,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "李沧东"
+   ],
+   "types": [
+    "剧情",
+    "犯罪",
+    "悬疑"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26842702/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:37:30+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:30+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "24773958",
+   "zh_title": "复仇者联盟",
+   "en_title": "3：无限战争 Avengers: Infinity War",
+   "original_script": "3：无限战争 Avengers: Infinity War",
+   "year": 2018,
+   "rating": 8.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "安东尼·罗素",
+    "乔·罗素"
+   ],
+   "types": [
+    "动作",
+    "科幻",
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/24773958/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:32+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:32+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26354572",
+   "zh_title": "欢乐好声音",
+   "en_title": "Sing",
+   "original_script": "Sing",
+   "year": 2016,
+   "rating": 8.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "加斯·詹宁斯",
+    "克里斯托夫·卢尔德莱"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "歌舞"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26354572/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:34+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:34+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26700276",
+   "zh_title": "我去哪儿",
+   "en_title": "？ Quo vado?",
+   "original_script": "？ Quo vado?",
+   "year": 2016,
+   "rating": 8.1,
+   "region": "意大利",
+   "regions": [
+    "意大利"
+   ],
+   "directors": [
+    "热纳罗·努基阿德"
+   ],
+   "types": [
+    "喜剧"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26700276/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:36+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:36+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "6390823",
+   "zh_title": "美国队长",
+   "en_title": "2 Captain America: The Winter Soldier",
+   "original_script": "2 Captain America: The Winter Soldier",
+   "year": 2014,
+   "rating": 8.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "安东尼·罗素",
+    "乔·罗素"
+   ],
+   "types": [
+    "动作",
+    "科幻",
+    "惊悚",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/6390823/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:38+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:38+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "6844868",
+   "zh_title": "狼少年",
+   "en_title": "",
+   "original_script": "늑대소년",
+   "year": 2012,
+   "rating": 8.1,
+   "region": "韩国",
+   "regions": [
+    "韩国"
+   ],
+   "directors": [
+    "赵圣熙"
+   ],
+   "types": [
+    "爱情",
+    "奇幻"
+   ],
+   "douban_url": "https://movie.douban.com/subject/6844868/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:17:54+00:00",
+   "last_seen": "2026-09-02T16:37:40+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:40+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "4914468",
+   "zh_title": "冰川时代",
+   "en_title": "4 Ice Age: Continental Drift",
+   "original_script": "4 Ice Age: Continental Drift",
+   "year": 2012,
+   "rating": 8.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "麦克·特米尔",
+    "史蒂夫·马蒂诺"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/4914468/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:41+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:41+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "10829828",
+   "zh_title": "双腿生风",
+   "en_title": "Du vent dans mes mollets",
+   "original_script": "Du vent dans mes mollets",
+   "year": 2012,
+   "rating": 8.1,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "卡瑞纳·塔迪厄"
+   ],
+   "types": [
+    "剧情",
+    "喜剧"
+   ],
+   "douban_url": "https://movie.douban.com/subject/10829828/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:43+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:43+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3233635",
+   "zh_title": "功夫熊猫",
+   "en_title": "2 Kung Fu Panda 2",
+   "original_script": "2 Kung Fu Panda 2",
+   "year": 2011,
+   "rating": 8.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "吕寅荣"
+   ],
+   "types": [
+    "喜剧",
+    "动作",
+    "动画",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3233635/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:45+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:45+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "2216966",
+   "zh_title": "爱你长久",
+   "en_title": "Il y a longtemps que je t'aime",
+   "original_script": "Il y a longtemps que je t'aime",
+   "year": 2008,
+   "rating": 8.1,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "菲利浦·克洛代尔"
+   ],
+   "types": [
+    "剧情",
+    "悬疑"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2216966/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:46+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:46+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1945330",
+   "zh_title": "迷雾",
+   "en_title": "The Mist",
+   "original_script": "The Mist",
+   "year": 2007,
+   "rating": 8.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "弗兰克·德拉邦特"
+   ],
+   "types": [
+    "科幻",
+    "惊悚",
+    "恐怖"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1945330/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:48+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:48+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1424469",
+   "zh_title": "希望与反抗",
+   "en_title": "Sophie Scholl - Die letzten Tage",
+   "original_script": "Sophie Scholl - Die letzten Tage",
+   "year": 2005,
+   "rating": 8.1,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "马克·罗特蒙德"
+   ],
+   "types": [
+    "传记",
+    "犯罪",
+    "剧情",
+    "历史",
+    "战争"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1424469/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:50+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:50+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1306612",
+   "zh_title": "蜘蛛侠",
+   "en_title": "Spider-Man",
+   "original_script": "Spider-Man",
+   "year": 2002,
+   "rating": 8.1,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "山姆·雷米"
+   ],
+   "types": [
+    "动作",
+    "科幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1306612/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:51+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:51+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1292275",
+   "zh_title": "罗拉快跑",
+   "en_title": "Lola rennt",
+   "original_script": "Lola rennt",
+   "year": 1998,
+   "rating": 8.1,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "汤姆·提克威"
+   ],
+   "types": [
+    "动作",
+    "犯罪",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1292275/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:53+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:53+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1340517",
+   "zh_title": "初吻",
+   "en_title": "La boum",
+   "original_script": "La boum",
+   "year": 1980,
+   "rating": 8.1,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "克洛德·皮诺托"
+   ],
+   "types": [
+    "喜剧",
+    "爱情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1340517/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:54+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:54+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1401465",
+   "zh_title": "幽会百科",
+   "en_title": "Comizi d'amore",
+   "original_script": "Comizi d'amore",
+   "year": 1964,
+   "rating": 8.1,
+   "region": "意大利",
+   "regions": [
+    "意大利"
+   ],
+   "directors": [
+    "皮埃尔·保罗·帕索里尼"
+   ],
+   "types": [
+    "纪录片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1401465/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:56+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:56+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1296669",
+   "zh_title": "罗马",
+   "en_title": "，不设防的城市 Roma, città aperta",
+   "original_script": "，不设防的城市 Roma, città aperta",
+   "year": 1945,
+   "rating": 8.1,
+   "region": "意大利",
+   "regions": [
+    "意大利"
+   ],
+   "directors": [
+    "罗伯托·罗西里尼"
+   ],
+   "types": [
+    "剧情",
+    "战争",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1296669/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:58+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:58+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1294158",
+   "zh_title": "悲情花街",
+   "en_title": "Die Freudlose Gasse",
+   "original_script": "Die Freudlose Gasse",
+   "year": 1925,
+   "rating": 8.1,
+   "region": "德国",
+   "regions": [
+    "德国"
+   ],
+   "directors": [
+    "G·W·帕布斯特"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1294158/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:37:59+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:37:59+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "36238849",
+   "zh_title": "玩具总动员",
+   "en_title": "5 Toy Story 5",
+   "original_script": "5 Toy Story 5",
+   "year": 2026,
+   "rating": 8.0,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "安德鲁·斯坦顿",
+    "麦肯纳·哈里斯"
+   ],
+   "types": [
+    "剧情",
+    "喜剧",
+    "动画",
+    "奇幻",
+    "冒险"
+   ],
+   "douban_url": "https://movie.douban.com/subject/36238849/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:38:01+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:38:01+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "34982759",
+   "zh_title": "玫瑰岛的不可思议的历史",
+   "en_title": "L'incredibile storia dell'Isola delle Rose",
+   "original_script": "L'incredibile storia dell'Isola delle Rose",
+   "year": 2020,
+   "rating": 8.0,
+   "region": "意大利",
+   "regions": [
+    "意大利"
+   ],
+   "directors": [
+    "希德尼·希比利亚"
+   ],
+   "types": [
+    "喜剧"
+   ],
+   "douban_url": "https://movie.douban.com/subject/34982759/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:38:03+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:38:03+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26806528",
+   "zh_title": "一呼一吸",
+   "en_title": "Breathe",
+   "original_script": "Breathe",
+   "year": 2017,
+   "rating": 8.0,
+   "region": "英国",
+   "regions": [
+    "英国"
+   ],
+   "directors": [
+    "安迪·瑟金斯"
+   ],
+   "types": [
+    "剧情",
+    "传记",
+    "爱情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26806528/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:38:06+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:38:06+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "26163480",
+   "zh_title": "青春冒险王",
+   "en_title": "Microbe et Gasoil",
+   "original_script": "Microbe et Gasoil",
+   "year": 2015,
+   "rating": 8.0,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "米歇尔·贡德里"
+   ],
+   "types": [
+    "喜剧"
+   ],
+   "douban_url": "https://movie.douban.com/subject/26163480/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:38:08+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:38:08+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3072086",
+   "zh_title": "和莎莫的",
+   "en_title": "500天 (500) Days of Summer",
+   "original_script": "500天 (500) Days of Summer",
+   "year": 2009,
+   "rating": 8.0,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "马克·韦布"
+   ],
+   "types": [
+    "剧情",
+    "喜剧",
+    "爱情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3072086/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:38:10+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:38:10+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3005875",
+   "zh_title": "2012",
+   "en_title": "",
+   "original_script": "2012",
+   "year": 2009,
+   "rating": 8.0,
+   "region": "美国",
+   "regions": [
+    "美国"
+   ],
+   "directors": [
+    "罗兰·艾默里奇"
+   ],
+   "types": [
+    "科幻",
+    "灾难"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3005875/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:38:11+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:38:11+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "2377539",
+   "zh_title": "暗夜恐惧",
+   "en_title": "Peur(s) du noir",
+   "original_script": "Peur(s) du noir",
+   "year": 2008,
+   "rating": 8.0,
+   "region": "法国",
+   "regions": [
+    "法国"
+   ],
+   "directors": [
+    "克里斯蒂安·辛克",
+    "洛伦佐·马托蒂",
+    "理查德·麦奎尔",
+    "查尔斯·伯恩斯",
+    "玛丽·卡由",
+    "皮埃尔·狄·希洛"
+   ],
+   "types": [
+    "动画",
+    "剧情",
+    "恐怖",
+    "悬疑"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2377539/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:38:13+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:38:13+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1878616",
+   "zh_title": "隐秘",
+   "en_title": "La sconosciuta",
+   "original_script": "La sconosciuta",
+   "year": 2006,
+   "rating": 8.0,
+   "region": "意大利",
+   "regions": [
+    "意大利"
+   ],
+   "directors": [
+    "朱塞佩·托纳多雷"
+   ],
+   "types": [
+    "剧情",
+    "悬疑",
+    "惊悚"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1878616/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-02T16:28:59+00:00",
+   "last_seen": "2026-09-02T16:38:15+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-02T16:38:15+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  }
+ ]
+}
