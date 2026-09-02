@@ -1,0 +1,46 @@
+name: nightly-torrents
+on:
+  schedule:
+    - cron: "23 3 * * *"     # 每天 UTC 03:23 解析并推送 torrent 产物分支
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "本次最多解析的电影数"
+        required: false
+        default: "250"
+permissions:
+  contents: write
+
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: pip install -q -r requirements.txt
+      - name: Resolve & download torrents (overseas egress)
+        env:
+          DMT_LIMIT: ${{ github.event.inputs.limit || '250' }}
+        run: |
+          EXTRA='{"torrent":{"download_dir":"out","sources":{"yts":{"enabled":true,"base":"https://yts.mx","mode":"api"},"eztv":{"enabled":true,"base":"https://eztvx.to"},"l337x":{"enabled":true,"base":"https://1337x.to"},"piratebay":{"enabled":false}}}}'
+          DMT_CONFIG_EXTRA="$EXTRA" python -m douban_tracker gh-resolve --limit "$DMT_LIMIT" --out out
+      - name: Publish torrents branch
+        run: |
+          set -e
+          git config user.name "dmt-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan torrents 2>/dev/null || git switch --orphan torrents
+          rm -rf torrents
+          mkdir -p torrents
+          cp -r out/. torrents/ 2>/dev/null || true
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no new torrent artifacts; skip push"
+          else
+            git commit -m "torrents snapshot $(date -u +%F_%T)"
+            git push --force origin torrents
+          fi

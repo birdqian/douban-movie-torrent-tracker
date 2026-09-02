@@ -1,0 +1,19 @@
+name: connectivity-probe
+on:
+  workflow_dispatch: {}
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe reachability from Actions runner
+        run: |
+          UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124.0 Safari/537.36'
+          probe() { printf '%-32s ' "$1"; curl -sS -m 15 -L -A "$UA" -o /dev/null -w 'HTTP %{http_code}\n' "$2" 2>&1 || echo "ERR"; }
+          probe douban        'https://movie.douban.com/'
+          probe yts.mx        'https://yts.mx/api/v2/list_movies.json?query_term=coherence&limit=1'
+          probe yts.rs        'https://yts.rs/ajax/search?query=coherence'
+          probe 1337x         'https://1337x.to/'
+          probe eztvx         'https://eztvx.to/'
+          probe piratebay     'https://thepiratebay.org/search.php?q=test'
+          probe github-api    'https://api.github.com'

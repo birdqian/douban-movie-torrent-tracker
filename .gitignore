@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+data/*.sqlite3
+data/run.log
+downloads/
+out/
+.DS_Store
+.env

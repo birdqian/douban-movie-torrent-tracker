@@ -1,0 +1,100 @@
+# douban-movie-torrent-tracker（豆瓣高分电影追踪 · .torrent 自动抓取）
+
+持续追踪豆瓣上 **高评分（默认 ≥ 8.0）的韩国 / 美国 / 欧洲电影**，自动去可用的
+torrent 站点（YTS / 1337x / EZTV 等）搜索匹配片源，并把 `.torrent` 文件 / 磁力链接
+自动放进本地监视目录。**开发与调度托管在 GitHub**，项目同时利用本地网络（可访问豆瓣）
+与 GitHub Actions（海外出口，可访问 1337x / yts.mx）形成互补。
+
+> ⚠️ 版权提示：本工具只抓取 `.torrent` 元数据与磁力链接，不下载影片内容。
+> P2P 下载可能涉及版权，请仅用于你拥有权利或法律允许的内容，风险自负。
+
+## 架构
+
+```
+┌──────────────────────── 本地 (macOS/Linux, cron/launchd) ────────────────────────┐
+│ ① douban collect   豆瓣高分榜单 + 新片扫描(按地区tag, 过滤 rating≥8)             │
+│ ② subject detail   免登录接口补全: 中文名/原文名/年份/地区 → SQLite + watchlist.json│
+│ ③ local resolve    yts.rs(搜索+元数据) / eztvx → 下载 .torrent 或降级 .magnet      │
+│ ④ pull-gh          git fetch origin/torrents → 复制 Actions 抓到的 .torrent        │
+└────────────────────────────────────────────────────────────────────────────────────┘
+                              │ watchlist.json (commit 到 main)
+                              ▼
+┌──────────────────────── GitHub Actions (每日 UTC 03:23, 海外出口) ────────────────┐
+│ 读 watchlist.json → yts.mx API / 1337x / EZTV 搜索 → 下载真实 .torrent            │
+│ → 强推 orphan 分支 torrents/（manifest.json + *.torrent/*.magnet）                 │
+└────────────────────────────────────────────────────────────────────────────────────┘
+```
+
+本地把 `downloads/watch/`（或配置的 torrent 客户端监视目录）交给任意客户端
+（qBittorrent / Transmission 等）即可自动入库。
+
+## 快速开始（本地）
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+
+# 手动跑一次完整流水线（采集→解析→下载）
+.venv/bin/python -m douban_tracker run --limit 30
+# 常用子命令: collect / resolve / status / export / pull-gh
+.venv/bin/python -m douban_tracker status
+ls downloads/watch/            # 看抓到的 .torrent / .magnet
+```
+
+编辑根目录 `config.json`：
+
+| 配置 | 含义 |
+|---|---|
+| douban.min_rating | 高分阈值（默认 8.0） |
+| douban.hot_tags | 高分榜扫描的地区标签：美国 / 韩国 / 欧洲（豆瓣原生聚合标签） |
+| douban.recent_sweep.countries | 新片按时间扫描的国家/地区列表 |
+| douban.request_delay | 豆瓣请求间隔（秒），别设太小人道一点 |
+| tmdb_api_key | (可选) TMDB 免费 key；韩文/俄文等非拉丁原名的电影用它换英文片名 |
+| torrent.sources.*.base | 各源地址；可按网络环境替换镜像 |
+| torrent.download_dir | .torrent/.magnet 落盘目录（= 客户端监视目录） |
+| watch_dir | 若与 download_dir 不同可单独指定客户端监视目录 |
+
+## GitHub 侧设置（已含于仓库）
+
+- `.github/workflows/nightly.yml` —— 每天 UTC 03:23 在 Actions 海外出口解析并下载
+  真实 .torrent（yts.mx API + 1337x + EZTV），结果强推 `torrents` 分支；
+  也可 `workflow_dispatch` 手动触发（输入 limit 控制数量）。
+- `.github/workflows/connectivity.yml` —— 手动触发，探测各站点在 Actions 出口的可用性。
+- 用法：本地跑一次 `run` 提交 watchlist 到 main 后，触发 nightly 即可；
+  之后本地 `pull-gh` 取回 .torrent。
+
+## 定时调度（本地，macOS 示例）
+
+```bash
+./scripts/install_launchd.sh 21600   # 每 6 小时跑一次(默认)
+./scripts/uninstall_launchd.sh
+# Linux 可 crontab -e: 0 */6 * * * /path/to/douban-movie-torrent-tracker/scripts/run_local.sh
+```
+
+日志: `data/run.log`；状态: `data/state.sqlite3`；对外快照: `data/watchlist.json`（已提交）。
+
+## 匹配规则要点
+
+- 豆瓣 subject_abstract 标题形如 `奥德赛 The Odyssey (2026)`：中文名 + 原文名 + 年份；
+  原文为拉丁字母时直接作为搜索词；韩文/俄文等需要 TMDB key 换英文名（否则该片只追踪不抓取）。
+- 年份做硬约束（±2 年），避免同名词张冠李戴；选片优先 1080p→2160p→720p、bluray→web、
+  种子数、体积。
+- yts.mx 在中国大陆不可达：本地自动降级为 `.magnet`（含标准公共 trackers），
+  真实 `.torrent` 由 nightly Actions 补抓后 `pull-gh` 取回。
+
+## 目录
+
+```
+douban_tracker/
+  cli.py           命令行入口 (python -m douban_tracker ...)
+  pipeline.py      端到端流水线编排
+  douban.py        豆瓣榜单/新片/详情(subject_abstract)
+  db.py            SQLite 状态
+  watchlist.py     watchlist.json 导出
+  downloader.py    .torrent 落盘 / 磁力降级
+  gh.py            GitHub Actions 解析 + torrents 分支拉取
+  sources/         yts / eztv / l337x / piratebay 适配器
+scripts/           run_local.sh / install_launchd.sh
+.github/workflows/ nightly.yml / connectivity.yml
+config.json        全部可调参数
+```

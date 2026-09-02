@@ -1,0 +1,185 @@
+"""端到端流水线: collect -> detail/enrich -> store -> export -> resolve -> download."""
+import logging, time, uuid
+from typing import Any
+
+from .db import Store
+from .douban import DoubanClient
+from .tmdb import TMDBClient
+from .watchlist import export_watchlist
+
+log = logging.getLogger("dmt.pipeline")
+
+class Pipeline:
+    def __init__(self, cfg):
+        self.cfg = cfg
+        self.db_path = cfg.state_dir() / "state.sqlite3"
+        self.store = Store(self.db_path)
+        self.dc = DoubanClient(cfg["douban"])
+        self.tmdb = TMDBClient((cfg.get("tmdb_api_key") or "").strip())
+
+    # ---------- 采集 ----------
+    def collect(self, *, recent: bool = True, limit_new: int = 200) -> dict[str, Any]:
+        dcfg = self.cfg["douban"]
+        tags = list(dcfg.get("hot_tags") or []) + list(dcfg.get("extra_hot_tags") or [])
+        pages = int(dcfg.get("list_pages_per_tag", 6))
+        seen_raw: dict[str, dict] = {}
+        new_full: list[dict] = []
+        collected = 0
+        for m in self.dc.hot_scan(tags, pages):
+            collected += 1
+            sid = m["douban_id"]
+            seen_raw.setdefault(sid, m)
+        rs = dcfg.get("recent_sweep") or {}
+        if recent and rs.get("enabled"):
+            countries = rs.get("countries") or []
+            for m in self.dc.recent_scan(countries, float(rs.get("min_rating", 8.0)),
+                                         int(rs.get("max_pages", 1))):
+                sid = m["douban_id"]
+                if sid in seen_raw:
+                    seen_raw[sid]["tag"] = seen_raw[sid].get("tag", "") + "+" + m["tag"]
+                else:
+                    seen_raw.setdefault(sid, m)
+        # 先看库中已有
+        known = {r["douban_id"] for r in self.store.movies(wanted_only=False)}
+        todo = [m for m in seen_raw.values() if m["douban_id"] not in known][:limit_new]
+        # 逐条拉详情(subject_abstract)
+        for m in todo:
+            try:
+                d = self.dc.fetch_detail(m["douban_id"])
+                if d:
+                    d["regions"] = [m.get("tag", "").split("+")[0]]
+                    is_tv = "TV" in (d.get("subtype") or "") or bool(d.get("is_tv"))
+                    d["wanted"] = not is_tv
+                    new_full.append(d)
+                else:
+                    new_full.append({  # 兜底只有榜单字段
+                        "douban_id": m["douban_id"], "zh_title": m["zh_title"],
+                        "rating": m.get("rating", 0), "douban_url": m["douban_url"],
+                        "en_title": "", "original_script": "", "year": None,
+                        "region": "", "regions": [], "directors": m.get("directors", []),
+                        "types": [], "wanted": True,
+                    })
+            except Exception as e:
+                log.warning("detail fail %s: %s", m["douban_id"], e)
+                new_full.append({"douban_id": m["douban_id"], "zh_title": m["zh_title"],
+                                 "rating": m.get("rating", 0), "douban_url": m["douban_url"],
+                                 "en_title": "", "original_script": "", "year": None,
+                                 "region": "", "regions": [], "directors": [], "types": [],
+                                 "wanted": True})
+        inserted = 0
+        for d in new_full:
+            try:
+                if self.store.upsert_movie(d):
+                    inserted += 1
+            except Exception as e:
+                log.warning("upsert fail %s: %s", d["douban_id"], e)
+        return {"collected": collected, "crawled_new": len(todo), "inserted": inserted,
+                "total_wanted": len(self.store.movies(wanted_only=True))}
+
+    # ---------- 重新分类(清理历史遗留的电视剧条目) ----------
+    def reclassify(self, limit: int = 2000) -> dict[str, Any]:
+        changed, tv, movie = 0, 0, 0
+        for m in self.store.movies(wanted_only=True):
+            if changed + tv + movie >= limit:
+                break
+            try:
+                d = self.dc.fetch_detail(m["douban_id"])
+            except Exception as e:
+                log.warning("reclassify detail fail %s: %s", m["douban_id"], e)
+                continue
+            if not d:
+                continue
+            is_tv = "TV" in (d.get("subtype") or "")
+            d["wanted"] = not is_tv
+            d["regions"] = m.get("regions") or []
+            before = m.get("subtype") or ""
+            self.store.upsert_movie(d)
+            if is_tv:
+                tv += 1
+            else:
+                movie += 1
+            if before != d.get("subtype"):
+                changed += 1
+        return {"scanned": changed + tv + movie, "tv_now": tv, "kept_movies": movie, "subtype_changed": changed}
+
+    # ---------- 英文名补全(TMDB) ----------
+    def enrich_titles(self, limit: int = 30) -> int:
+        if not self.tmdb.enabled:
+            return 0
+        done = 0
+        for m in self.store.movies(wanted_only=True):
+            if done >= limit:
+                break
+            if not m.get("needs_title"):
+                continue
+            en = self.tmdb.resolve(m.get("zh_title") or "", m.get("year"))
+            if en:
+                self.store.set_en_title(m["douban_id"], en["en_title"])
+                if en.get("imdb_id"):
+                    m2 = dict(m); m2["imdb_id"] = en["imdb_id"]
+                done += 1
+        return done
+
+    # ---------- 解析与下载 ----------
+    def resolve_and_download(self, *, limit: int = 30, force_recheck_hours: int = 48,
+                             env: str = "local") -> dict[str, Any]:
+        from .downloader import download_candidate
+        from .resolve import pick_best, query_titles
+        from .sources.registry import Registry
+
+        reg = Registry((self.cfg["torrent"].get("sources") or {}), env=env)
+        tcfg = self.cfg["torrent"]
+        out_dir = self.cfg.resolve_path(tcfg.get("download_dir", "downloads/watch"))
+        watch_dir = (self.cfg.resolve_path(self.cfg.get("watch_dir")) if self.cfg.get("watch_dir") else None)
+        prefer_q = tcfg.get("prefer_qualities") or ["1080p", "2160p", "720p"]
+        prefer_t = tcfg.get("prefer_types") or []
+        min_seeds = int(tcfg.get("min_seeds", 1))
+        import datetime as _dt
+        now = _dt.datetime.now(_dt.timezone.utc)
+        movies = self.store.movies(wanted_only=True, with_torrent=False)
+        movies.sort(key=lambda m: ((m.get("year") or 0), (m.get("rating") or 0)), reverse=True)
+        matched, downloaded = 0, 0
+        for movie in movies[:limit]:
+            titles = query_titles(movie, self.tmdb)
+            if not titles:
+                continue
+            cands = reg.collect(titles, movie.get("year"), None)
+            best = pick_best(cands, movie, prefer_q, prefer_t, min_seeds)
+            if not best:
+                log.info("no torrent for %s %s", movie["douban_id"], movie.get("zh_title"))
+                continue
+            matched += 1
+            rec = download_candidate(best, movie["douban_id"], out_dir)
+            rec["douban_id"] = movie["douban_id"]
+            rec["zh_title"] = movie.get("zh_title")
+            rec["en_title"] = movie.get("en_title")
+            self.store.set_torrent(movie["douban_id"], rec)
+            if watch_dir and rec.get("file"):
+                src = Path(rec["file"])
+                dst = watch_dir / src.name
+                if not dst.exists():
+                    watch_dir.mkdir(parents=True, exist_ok=True)
+                    dst.write_bytes(src.read_bytes())
+                rec["watched"] = str(dst)
+            downloaded += 1
+            log.info("OK %s -> %s [%s %s]", movie["zh_title"], rec.get("file"), best.source, best.quality)
+        return {"attempted": min(len(movies), limit), "matched": matched, "downloaded": downloaded}
+
+    # ---------- 汇总 ----------
+    def run(self, *, do_resolve: bool = True, recent: bool = True,
+            limit: int = 30, env: str = "local", tag: str = "run") -> dict[str, Any]:
+        rid = uuid.uuid4().hex[:10]
+        col = self.collect(recent=recent)
+        enriched = self.enrich_titles()
+        exp = export_watchlist(self.store, self.cfg.state_dir())
+        res = {}
+        if do_resolve:
+            res = self.resolve_and_download(limit=limit, env=env)
+        summary = {"run": tag, "collect": col, "enriched": enriched,
+                   "watchlist_file": str(exp), "resolve": res}
+        self.store.log_run(rid, tag, summary)
+        return summary
+
+    def close(self):
+        self.store.close()
+        self.dc.close()
