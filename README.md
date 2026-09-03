@@ -25,7 +25,7 @@ torrent 站点（YTS / 1337x / EZTV 等）搜索匹配片源，并把 `.torrent`
 └────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
-本地把 `downloads/watch/`（或配置的 torrent 客户端监视目录）交给任意客户端
+本地把 `movies/watch/`（或配置的 torrent 客户端监视目录）交给任意客户端
 （qBittorrent / Transmission 等）即可自动入库。
 
 ## 快速开始（本地）
@@ -38,7 +38,7 @@ python3 -m venv .venv
 .venv/bin/python -m douban_tracker run --limit 30
 # 常用子命令: collect / resolve / status / export / pull-gh
 .venv/bin/python -m douban_tracker status
-ls downloads/watch/            # 看抓到的 .torrent / .magnet
+ls movies/watch/            # 看抓到的 .torrent / .magnet
 ```
 
 编辑根目录 `config.json`：

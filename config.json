@@ -57,7 +57,7 @@
       "web",
       "hdr"
     ],
-    "download_dir": "downloads/watch",
+    "download_dir": "movies/watch",
     "save_magnets_as_files": true,
     "sources": {
       "yts": {

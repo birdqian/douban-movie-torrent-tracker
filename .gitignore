@@ -4,6 +4,7 @@ __pycache__/
 data/*.sqlite3
 data/run.log
 downloads/
+movies/
 out/
 .DS_Store
 .env
