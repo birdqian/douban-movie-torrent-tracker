@@ -11,6 +11,7 @@ import requests
 log = logging.getLogger("dmt.rt")
 
 EN_API = "https://en.wikipedia.org/w/api.php"
+EN_REST = "https://en.wikipedia.org/w/rest.php/v1/search/page"
 EN_WIKI = "https://en.wikipedia.org/wiki/"
 UA = "dmt-tracker/1.0 (personal watchlist; github.com/birdqian/douban-movie-torrent-tracker)"
 
@@ -39,7 +40,7 @@ def _latin_part(title: str) -> str:
 class RTClient:
     """接口与旧版一致: score(en_title, year) -> 0-100 或 None."""
 
-    def __init__(self, timeout: int = 15, delay: float = 1.2):
+    def __init__(self, timeout: int = 15, delay: float = 2.0):
         self.sess = requests.Session()
         self.sess.headers.update({"User-Agent": UA})
         self.timeout = timeout
@@ -62,16 +63,30 @@ class RTClient:
         return val
 
     def _search_pages(self, q: str) -> list[dict]:
-        try:
-            j = self.sess.get(EN_API, params={
-                "action": "query", "format": "json", "generator": "search",
-                "gsrsearch": q, "gsrlimit": 5, "prop": "pageprops",
-                "ppprop": "disambiguation"}, timeout=self.timeout).json()
-        except Exception as e:
-            log.warning("wiki search fail (%s): %s", q, e)
-            raise
-        pages = (j.get("query") or {}).get("pages") or {}
-        return sorted(pages.values(), key=lambda x: x.get("index", 99))
+        # 优先 REST 端点(api.php 对云 IP 常回空体), 失败退回 api.php; 各重试一次(退避 20s)
+        for attempt in range(2):
+            try:
+                j = self.sess.get(EN_REST, params={"q": q, "limit": 5}, timeout=self.timeout).json()
+                return [{"title": p.get("title"), "pageprops": {},
+                         "index": i + 1} for i, p in enumerate(j.get("pages") or [])]
+            except Exception as e:
+                if attempt:
+                    log.warning("wiki rest search fail (%s): %s", q, e)
+                    raise
+                time.sleep(20)
+            try:
+                j = self.sess.get(EN_API, params={
+                    "action": "query", "format": "json", "generator": "search",
+                    "gsrsearch": q, "gsrlimit": 5, "prop": "pageprops",
+                    "ppprop": "disambiguation"}, timeout=self.timeout).json()
+                pages = (j.get("query") or {}).get("pages") or {}
+                return sorted(pages.values(), key=lambda x: x.get("index", 99))
+            except Exception as e:
+                if attempt:
+                    log.warning("wiki api search fail (%s): %s", q, e)
+                    raise
+                time.sleep(20)
+        return []
 
     def _article(self, title: str, year: int | None) -> str | None:
         toks = [t for t in (title or "").split() if t]
