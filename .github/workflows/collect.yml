@@ -1,0 +1,36 @@
+name: daily-collect
+on:
+  schedule:
+    - cron: "11 1 * * *"     # 每天 UTC 01:11 豆瓣采集并提交 watchlist
+  workflow_dispatch: {}
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install deps
+        run: pip install -q -r requirements.txt
+      - name: Collect douban high-rated movies
+        env:
+          DMT_CONFIG_EXTRA: '{"douban":{"request_delay":0.9,"list_pages_per_tag":6}}'
+        run: python -m douban_tracker gh-collect
+      - name: Commit watchlist
+        run: |
+          set -e
+          git config user.name "dmt-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/watchlist.json
+          if git diff --cached --quiet; then
+            echo "watchlist unchanged"
+          else
+            git commit -m "data: watchlist update $(date -u +%F_%T)"
+            git pull --rebase origin main
+            git push origin main
+          fi

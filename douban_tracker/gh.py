@@ -40,6 +40,21 @@ def gh_resolve(limit: int, out_dir: str) -> dict[str, Any]:
     finally:
         pl.close()
 
+def gh_collect() -> dict[str, Any]:
+    """CI 上运行: 用仓库内 watchlist 播种状态库 -> 豆瓣采集 -> 导出 watchlist.json."""
+    cfg = Config.load()
+    docs = load_watchlist(cfg.state_dir())
+    pl = Pipeline(cfg)
+    try:
+        for m in docs:
+            m.setdefault("wanted", True)
+            pl.store.upsert_movie(m)
+        col = pl.collect(recent=True)
+        exp = export_watchlist(pl.store, cfg.state_dir())
+        return {"collect": col, "watchlist": str(exp)}
+    finally:
+        pl.close()
+
 def _gh_token() -> str:
     import os, subprocess
     tok = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")

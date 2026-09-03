@@ -27,6 +27,8 @@ def main(argv=None):
     sub.add_parser("status", help="状态概览")
     sub.add_parser("export", help="导出 watchlist.json")
 
+    p_ghc = sub.add_parser("gh-collect", help="CI: 用 watchlist 播种后豆瓣采集并导出")
+
     p_gh = sub.add_parser("gh-resolve", help="CI: 用 watchlist 播种并海外解析下载")
     p_gh.add_argument("--limit", type=int, default=250)
     p_gh.add_argument("--out", default="out")
@@ -67,6 +69,10 @@ def main(argv=None):
                     json.dumps([m.get("torrent") for m in manifest if m.get("torrent")],
                                ensure_ascii=False, indent=1), encoding="utf-8")
             print(json.dumps(out, ensure_ascii=False, indent=1))
+        elif args.cmd == "gh-collect":
+            from .gh import gh_collect
+            res = gh_collect()
+            print(json.dumps(res, ensure_ascii=False, indent=1))
         elif args.cmd == "gh-resolve":
             from .gh import gh_resolve
             res = gh_resolve(args.limit, args.out)

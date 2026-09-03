@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-03T02:04:34+00:00",
- "count": 335,
+ "updated_at": "2026-09-03T02:21:28+00:00",
+ "count": 352,
  "movies": [
   {
    "douban_id": "1292052",
@@ -1352,6 +1352,34 @@
    "torrent": null
   },
   {
+   "douban_id": "2240990",
+   "zh_title": "听风的歌",
+   "en_title": "Heima",
+   "original_script": "Heima",
+   "year": 2007,
+   "rating": 9.1,
+   "region": "冰岛",
+   "regions": [
+    "冰岛"
+   ],
+   "directors": [
+    "迪恩·戴布洛伊"
+   ],
+   "types": [
+    "纪录片",
+    "音乐"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2240990/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
    "douban_id": "1849031",
    "zh_title": "当幸福来敲门",
    "en_title": "The Pursuit of Happyness",
@@ -1580,6 +1608,35 @@
    "last_seen": "2026-09-03T02:04:34+00:00",
    "torrent_json": null,
    "updated_at": "2026-09-03T02:04:34+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "30391726",
+   "zh_title": "蜂蜜之地",
+   "en_title": "",
+   "original_script": "Медена земја",
+   "year": 2019,
+   "rating": 9.0,
+   "region": "北马其顿",
+   "regions": [
+    "土耳其"
+   ],
+   "directors": [
+    "塔玛拉·科特夫斯卡",
+    "卢博·斯特法诺夫"
+   ],
+   "types": [
+    "剧情",
+    "纪录片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/30391726/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
    "subtype": "Movie",
    "torrent": null
   },
@@ -1837,10 +1894,24 @@
    "needs_title": 0,
    "first_seen": "2026-09-02T16:28:59+00:00",
    "last_seen": "2026-09-02T16:34:34+00:00",
-   "torrent_json": null,
-   "updated_at": "2026-09-02T16:34:34+00:00",
+   "torrent_json": "{\"source\": \"yts\", \"info_hash\": \"6D542C6B8C96D0334DCA7E8118722634578D557E\", \"quality\": \"2160p\", \"kind\": \"bluray\", \"size_mb\": 6103.039999961853, \"seeds\": 100, \"magnet\": \"magnet:?xt=urn:btih:6D542C6B8C96D0334DCA7E8118722634578D557E&dn=Green.Book.(2018)&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://open.demonii.com:1337/announce\", \"file\": \"/Users/qianyifeng/Documents/dsh harness/douban-torrent-tracker/movies/watch/27060077_green-book-2018_2160p.magnet\", \"title\": \"Green Book (2018)\", \"saved_at\": \"2026-09-03T10:05:41\", \"douban_id\": \"27060077\", \"zh_title\": \"绿皮书\", \"en_title\": \"Green Book\"}",
+   "updated_at": "2026-09-03T02:05:41+00:00",
    "subtype": "Movie",
-   "torrent": null
+   "torrent": {
+    "source": "yts",
+    "info_hash": "6D542C6B8C96D0334DCA7E8118722634578D557E",
+    "quality": "2160p",
+    "kind": "bluray",
+    "size_mb": 6103.039999961853,
+    "seeds": 100,
+    "magnet": "magnet:?xt=urn:btih:6D542C6B8C96D0334DCA7E8118722634578D557E&dn=Green.Book.(2018)&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://open.demonii.com:1337/announce",
+    "file": "/Users/qianyifeng/Documents/dsh harness/douban-torrent-tracker/movies/watch/27060077_green-book-2018_2160p.magnet",
+    "title": "Green Book (2018)",
+    "saved_at": "2026-09-03T10:05:41",
+    "douban_id": "27060077",
+    "zh_title": "绿皮书",
+    "en_title": "Green Book"
+   }
   },
   {
    "douban_id": "5327189",
@@ -2042,6 +2113,34 @@
    "last_seen": "2026-09-02T16:34:44+00:00",
    "torrent_json": null,
    "updated_at": "2026-09-02T16:34:44+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1793200",
+   "zh_title": "我的父亲",
+   "en_title": "，我的儿子 Babam ve Oğlum",
+   "original_script": "，我的儿子 Babam ve Oğlum",
+   "year": 2005,
+   "rating": 8.9,
+   "region": "土耳其",
+   "regions": [
+    "土耳其"
+   ],
+   "directors": [
+    "查恩·厄尔马克"
+   ],
+   "types": [
+    "剧情",
+    "家庭"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1793200/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
    "subtype": "Movie",
    "torrent": null
   },
@@ -2490,6 +2589,31 @@
    "torrent": null
   },
   {
+   "douban_id": "6799133",
+   "zh_title": "谜之音",
+   "en_title": "Sigur Rós: Inni",
+   "original_script": "Sigur Rós: Inni",
+   "year": 2011,
+   "rating": 8.8,
+   "region": "英国",
+   "regions": [
+    "冰岛"
+   ],
+   "directors": [],
+   "types": [
+    "音乐"
+   ],
+   "douban_url": "https://movie.douban.com/subject/6799133/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
    "douban_id": "2353023",
    "zh_title": "驯龙高手",
    "en_title": "How to Train Your Dragon",
@@ -2830,6 +2954,31 @@
    "last_seen": "2026-09-03T02:04:34+00:00",
    "torrent_json": null,
    "updated_at": "2026-09-03T02:04:34+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "36362823",
+   "zh_title": "这一年",
+   "en_title": "",
+   "original_script": "Рік",
+   "year": 2023,
+   "rating": 8.7,
+   "region": "乌克兰",
+   "regions": [
+    "乌克兰"
+   ],
+   "directors": [],
+   "types": [
+    "纪录片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/36362823/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
    "subtype": "Movie",
    "torrent": null
   },
@@ -3594,10 +3743,24 @@
    "needs_title": 0,
    "first_seen": "2026-09-02T16:28:59+00:00",
    "last_seen": "2026-09-02T16:35:45+00:00",
-   "torrent_json": null,
-   "updated_at": "2026-09-02T16:35:45+00:00",
+   "torrent_json": "{\"source\": \"yts\", \"info_hash\": \"A27925327319A5B13B6D4D301B295484DF9E86C1\", \"quality\": \"2160p\", \"kind\": \"bluray\", \"size_mb\": 6942.720000267029, \"seeds\": 100, \"magnet\": \"magnet:?xt=urn:btih:A27925327319A5B13B6D4D301B295484DF9E86C1&dn=Ready.Player.One.(2018)&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://open.demonii.com:1337/announce\", \"file\": \"/Users/qianyifeng/Documents/dsh harness/douban-torrent-tracker/movies/watch/4920389_ready-player-one-2018_2160p.magnet\", \"title\": \"Ready Player One (2018)\", \"saved_at\": \"2026-09-03T10:05:58\", \"douban_id\": \"4920389\", \"zh_title\": \"头号玩家\", \"en_title\": \"Ready Player One\"}",
+   "updated_at": "2026-09-03T02:05:58+00:00",
    "subtype": "Movie",
-   "torrent": null
+   "torrent": {
+    "source": "yts",
+    "info_hash": "A27925327319A5B13B6D4D301B295484DF9E86C1",
+    "quality": "2160p",
+    "kind": "bluray",
+    "size_mb": 6942.720000267029,
+    "seeds": 100,
+    "magnet": "magnet:?xt=urn:btih:A27925327319A5B13B6D4D301B295484DF9E86C1&dn=Ready.Player.One.(2018)&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://open.demonii.com:1337/announce",
+    "file": "/Users/qianyifeng/Documents/dsh harness/douban-torrent-tracker/movies/watch/4920389_ready-player-one-2018_2160p.magnet",
+    "title": "Ready Player One (2018)",
+    "saved_at": "2026-09-03T10:05:58",
+    "douban_id": "4920389",
+    "zh_title": "头号玩家",
+    "en_title": "Ready Player One"
+   }
   },
   {
    "douban_id": "26374197",
@@ -3882,6 +4045,35 @@
    "last_seen": "2026-09-02T16:36:02+00:00",
    "torrent_json": null,
    "updated_at": "2026-09-02T16:36:02+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "6714124",
+   "zh_title": "好兵帅克",
+   "en_title": "The Good Soldier Shweik",
+   "original_script": "The Good Soldier Shweik",
+   "year": 2009,
+   "rating": 8.6,
+   "region": "英国",
+   "regions": [
+    "乌克兰"
+   ],
+   "directors": [
+    "罗伯特·克龙比"
+   ],
+   "types": [
+    "喜剧",
+    "动画",
+    "家庭"
+   ],
+   "douban_url": "https://movie.douban.com/subject/6714124/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
    "subtype": "Movie",
    "torrent": null
   },
@@ -4422,6 +4614,32 @@
    "torrent": null
   },
   {
+   "douban_id": "6539394",
+   "zh_title": "后院",
+   "en_title": "Backyard",
+   "original_script": "Backyard",
+   "year": 2010,
+   "rating": 8.5,
+   "region": "冰岛",
+   "regions": [
+    "冰岛"
+   ],
+   "directors": [],
+   "types": [
+    "纪录片",
+    "音乐"
+   ],
+   "douban_url": "https://movie.douban.com/subject/6539394/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
    "douban_id": "3073124",
    "zh_title": "月球",
    "en_title": "Moon",
@@ -4500,6 +4718,34 @@
    "last_seen": "2026-09-03T02:04:34+00:00",
    "torrent_json": null,
    "updated_at": "2026-09-03T02:04:34+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3443074",
+   "zh_title": "寂寞芳心",
+   "en_title": "Issız Adam",
+   "original_script": "Issız Adam",
+   "year": 2008,
+   "rating": 8.5,
+   "region": "土耳其",
+   "regions": [
+    "土耳其"
+   ],
+   "directors": [
+    "查恩·厄尔马克"
+   ],
+   "types": [
+    "剧情",
+    "爱情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3443074/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
    "subtype": "Movie",
    "torrent": null
   },
@@ -5157,6 +5403,37 @@
    "torrent": null
   },
   {
+   "douban_id": "10455671",
+   "zh_title": "罗菲奶奶",
+   "en_title": "Amma Lo-Fi",
+   "original_script": "Amma Lo-Fi",
+   "year": 2011,
+   "rating": 8.4,
+   "region": "冰岛",
+   "regions": [
+    "冰岛"
+   ],
+   "directors": [
+    "Orri Jonsson",
+    "Kristín Björk Kristjánsdóttir",
+    "Ingibjörg Birgisdóttir"
+   ],
+   "types": [
+    "传记",
+    "动画",
+    "纪录片"
+   ],
+   "douban_url": "https://movie.douban.com/subject/10455671/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
    "douban_id": "1433330",
    "zh_title": "哈利·波特与混血王子",
    "en_title": "Harry Potter and the Half-Blood Prince",
@@ -5326,6 +5603,34 @@
    "torrent": null
   },
   {
+   "douban_id": "2567739",
+   "zh_title": "《Medúlla》专辑制作幕后特辑 Björk: Inner or Deep Part of an Animal or Plant Structure",
+   "en_title": "《Medúlla》专辑制作幕后特辑 Björk: Inner or Deep Part of an Animal or Plant Structure",
+   "original_script": "《Medúlla》专辑制作幕后特辑 Björk: Inner or Deep Part of an Animal or Plant Structure",
+   "year": 2004,
+   "rating": 8.4,
+   "region": "巴西",
+   "regions": [
+    "冰岛"
+   ],
+   "directors": [
+    "Ragnheidur Gestsdottir"
+   ],
+   "types": [
+    "纪录片",
+    "音乐"
+   ],
+   "douban_url": "https://movie.douban.com/subject/2567739/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
    "douban_id": "1291580",
    "zh_title": "杀死比尔",
    "en_title": "Kill Bill: Vol. 1",
@@ -5462,6 +5767,34 @@
    "last_seen": "2026-09-03T02:04:34+00:00",
    "torrent_json": null,
    "updated_at": "2026-09-03T02:04:34+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1471781",
+   "zh_title": "羊群",
+   "en_title": "",
+   "original_script": "Sürü",
+   "year": 1979,
+   "rating": 8.4,
+   "region": "土耳其",
+   "regions": [
+    "土耳其"
+   ],
+   "directors": [
+    "再奇·奥克坦",
+    "耶尔马兹·居内伊"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1471781/",
+   "wanted": 1,
+   "needs_title": 1,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
    "subtype": "Movie",
    "torrent": null
   },
@@ -5928,6 +6261,33 @@
    "last_seen": "2026-09-03T02:04:34+00:00",
    "torrent_json": null,
    "updated_at": "2026-09-03T02:04:34+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "4061433",
+   "zh_title": "战火重生",
+   "en_title": "Günesi gördüm",
+   "original_script": "Günesi gördüm",
+   "year": 2009,
+   "rating": 8.3,
+   "region": "土耳其",
+   "regions": [
+    "土耳其"
+   ],
+   "directors": [
+    "马赫桑·科米兹古"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/4061433/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
    "subtype": "Movie",
    "torrent": null
   },
@@ -6525,6 +6885,31 @@
    "torrent": null
   },
   {
+   "douban_id": "35266932",
+   "zh_title": "阿里埃尔亚恩",
+   "en_title": "：冰岛趣谈 Pardon My Icelandic",
+   "original_script": "：冰岛趣谈 Pardon My Icelandic",
+   "year": 2020,
+   "rating": 8.2,
+   "region": "冰岛",
+   "regions": [
+    "冰岛"
+   ],
+   "directors": [],
+   "types": [
+    "喜剧"
+   ],
+   "douban_url": "https://movie.douban.com/subject/35266932/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
    "douban_id": "25880937",
    "zh_title": "轻松自由",
    "en_title": "Libre et assoupi",
@@ -6548,6 +6933,32 @@
    "last_seen": "2026-09-02T16:37:20+00:00",
    "torrent_json": null,
    "updated_at": "2026-09-02T16:37:20+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "20368784",
+   "zh_title": "神秘影片试验计划",
+   "en_title": "#10：不是声音 The Valtari Mystery Film Experiment Film #10: Ekki Múkk",
+   "original_script": "#10：不是声音 The Valtari Mystery Film Experiment Film #10: Ekki Múkk",
+   "year": 2012,
+   "rating": 8.2,
+   "region": "冰岛",
+   "regions": [
+    "冰岛"
+   ],
+   "directors": [],
+   "types": [
+    "短片",
+    "音乐"
+   ],
+   "douban_url": "https://movie.douban.com/subject/20368784/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
    "subtype": "Movie",
    "torrent": null
   },
@@ -6634,6 +7045,33 @@
    "last_seen": "2026-09-03T02:04:34+00:00",
    "torrent_json": null,
    "updated_at": "2026-09-03T02:04:34+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3292168",
+   "zh_title": "伊斯坦布尔的幸福",
+   "en_title": "Mutluluk",
+   "original_script": "Mutluluk",
+   "year": 2007,
+   "rating": 8.2,
+   "region": "土耳其",
+   "regions": [
+    "土耳其"
+   ],
+   "directors": [
+    "阿卜杜拉·乌古斯"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3292168/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
    "subtype": "Movie",
    "torrent": null
   },
@@ -6858,6 +7296,35 @@
    "last_seen": "2026-09-03T02:04:34+00:00",
    "torrent_json": null,
    "updated_at": "2026-09-03T02:04:34+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "3715253",
+   "zh_title": "空袭的好天气",
+   "en_title": "Vidrar Vel Til Loftarasa",
+   "original_script": "Vidrar Vel Til Loftarasa",
+   "year": 1999,
+   "rating": 8.2,
+   "region": "冰岛",
+   "regions": [
+    "冰岛"
+   ],
+   "directors": [
+    "胜利玫瑰"
+   ],
+   "types": [
+    "剧情",
+    "短片",
+    "音乐"
+   ],
+   "douban_url": "https://movie.douban.com/subject/3715253/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
    "subtype": "Movie",
    "torrent": null
   },
@@ -7224,10 +7691,24 @@
    "needs_title": 0,
    "first_seen": "2026-09-02T16:28:59+00:00",
    "last_seen": "2026-09-02T16:37:28+00:00",
-   "torrent_json": null,
-   "updated_at": "2026-09-02T16:37:28+00:00",
+   "torrent_json": "{\"source\": \"yts\", \"info_hash\": \"40EE96F18F8A08A612265728EA1C0291A2999F2D\", \"quality\": \"1080p\", \"kind\": \"bluray\", \"size_mb\": 3112.960000038147, \"seeds\": 10, \"magnet\": \"magnet:?xt=urn:btih:40EE96F18F8A08A612265728EA1C0291A2999F2D&dn=Les.Misérables:.The.Staged.Concert.(2019)&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://open.demonii.com:1337/announce\", \"file\": \"/Users/qianyifeng/Documents/dsh harness/douban-torrent-tracker/movies/watch/33417030_les-mis-rables-the-staged-concert-2019_1080p.magnet\", \"title\": \"Les Misérables: The Staged Concert (2019)\", \"saved_at\": \"2026-09-03T10:05:18\", \"douban_id\": \"33417030\", \"zh_title\": \"悲惨世界\", \"en_title\": \"Les Misérables\"}",
+   "updated_at": "2026-09-03T02:05:18+00:00",
    "subtype": "Movie",
-   "torrent": null
+   "torrent": {
+    "source": "yts",
+    "info_hash": "40EE96F18F8A08A612265728EA1C0291A2999F2D",
+    "quality": "1080p",
+    "kind": "bluray",
+    "size_mb": 3112.960000038147,
+    "seeds": 10,
+    "magnet": "magnet:?xt=urn:btih:40EE96F18F8A08A612265728EA1C0291A2999F2D&dn=Les.Misérables:.The.Staged.Concert.(2019)&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://open.demonii.com:1337/announce",
+    "file": "/Users/qianyifeng/Documents/dsh harness/douban-torrent-tracker/movies/watch/33417030_les-mis-rables-the-staged-concert-2019_1080p.magnet",
+    "title": "Les Misérables: The Staged Concert (2019)",
+    "saved_at": "2026-09-03T10:05:18",
+    "douban_id": "33417030",
+    "zh_title": "悲惨世界",
+    "en_title": "Les Misérables"
+   }
   },
   {
    "douban_id": "35143073",
@@ -8026,6 +8507,33 @@
    "last_seen": "2026-09-03T02:04:34+00:00",
    "torrent_json": null,
    "updated_at": "2026-09-03T02:04:34+00:00",
+   "subtype": "Movie",
+   "torrent": null
+  },
+  {
+   "douban_id": "1300827",
+   "zh_title": "五月碧云天",
+   "en_title": "Mayıs Sıkıntısı",
+   "original_script": "Mayıs Sıkıntısı",
+   "year": 1999,
+   "rating": 8.1,
+   "region": "土耳其",
+   "regions": [
+    "土耳其"
+   ],
+   "directors": [
+    "努里·比格·锡兰"
+   ],
+   "types": [
+    "剧情"
+   ],
+   "douban_url": "https://movie.douban.com/subject/1300827/",
+   "wanted": 1,
+   "needs_title": 0,
+   "first_seen": "2026-09-03T02:21:28+00:00",
+   "last_seen": "2026-09-03T02:21:28+00:00",
+   "torrent_json": null,
+   "updated_at": "2026-09-03T02:21:28+00:00",
    "subtype": "Movie",
    "torrent": null
   },
