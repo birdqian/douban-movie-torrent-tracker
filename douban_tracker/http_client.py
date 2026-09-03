@@ -25,6 +25,16 @@ class HttpClient:
         if referer:
             self._session.headers["Referer"] = referer
 
+    def reset(self) -> None:
+        """丢弃当前会话(绕过会话级限流)."""
+        try:
+            self._session.close()
+        except Exception:
+            pass
+        headers = dict(self._session.headers)
+        self._session = requests.Session()
+        self._session.headers.update(headers)
+
     def get(self, url: str, *, params: dict | None = None, timeout: int | None = None,
             allow_risk: bool = False) -> requests.Response:
         last_err: Exception | None = None

@@ -20,7 +20,63 @@ class DoubanClient:
             max_retries=int(d.get("max_retries", 3)),
         )
 
-    # ---------- 高分榜单 ----------
+    # ---------- 频道扫描(高分/近一年热门/近三年大尺度) ----------
+    def channel_scan(self, ch: dict[str, Any]) -> list[dict[str, Any]]:
+        import datetime
+        name = ch.get("name") or (ch.get("tags") or [""])[0]
+        sort = ch.get("sort") or "U"
+        rng = ch.get("range") or "8,10"
+        yr = ch.get("year_range") or ""
+        if not yr and ch.get("within_years"):
+            nowy = datetime.date.today().year
+            yr = f"{nowy - int(ch['within_years'])},{nowy}"
+        pages = int(ch.get("pages") or 3)
+        ch_min = float(ch.get("min_rating") or 0)
+        out: list[dict[str, Any]] = []
+        for tag in ch.get("tags") or []:
+            seen: set[str] = set()
+            for page in range(pages):
+                params = {"sort": sort, "range": rng,
+                          "tags": "电影," + tag, "start": page * 20}
+                if yr:
+                    params["year_range"] = yr
+                try:
+                    j = self.http.get_json(NEW_SEARCH, params=params)
+                except RiskControlError:
+                    raise
+                subs = j.get("data") or []
+                if not subs and page == 0:
+                    for wait in (8, 15):  # 首页为空疑似会话限流: 冷却+重建会话再试
+                        time.sleep(wait)
+                        self.http.reset()
+                        try:
+                            j = self.http.get_json(NEW_SEARCH, params=params)
+                        except RiskControlError:
+                            raise
+                        subs = j.get("data") or []
+                        if subs:
+                            break
+                    if not subs:
+                        log.warning("channel %s tag %s 首页为空(疑似限流)", name, tag)
+                if not subs:
+                    break
+                for s in subs:
+                    sid = str(s.get("id"))
+                    if sid in seen:
+                        continue
+                    seen.add(sid)
+                    out.append({
+                        "douban_id": sid,
+                        "zh_title": (s.get("title") or "").strip(),
+                        "rating": float(s.get("rate") or 0),
+                        "douban_url": s.get("url") or f"https://movie.douban.com/subject/{sid}/",
+                        "directors": s.get("directors") or [],
+                        "tag": tag, "channel": name,
+                        "channel_min_rating": ch_min,
+                    })
+        return out
+
+    # ---------- 高分榜单(兼容旧配置) ----------
     def hot_scan(self, tags: list[str], pages_per_tag: int = 6) -> list[dict[str, Any]]:
         out: list[dict[str, Any]] = []
         for tag in tags:

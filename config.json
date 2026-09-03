@@ -2,10 +2,10 @@
   "douban": {
     "min_rating": 8,
     "min_year": 2020,
-    "hot_tags": [
-      "美国",
-      "韩国",
-      "欧洲"
+    "channels": [
+      {"name": "近一年热门", "tags": ["美国", "韩国", "欧洲"], "sort": "T", "range": "0,10", "min_rating": 6.0, "within_years": 1, "pages": 3},
+      {"name": "近三年大尺度", "tags": ["情色"], "sort": "T", "range": "0,10", "min_rating": 4.0, "within_years": 3, "pages": 4},
+      {"name": "高分经典", "tags": ["美国", "韩国", "欧洲"], "sort": "U", "range": "8,10", "min_rating": 8.0, "pages": 6}
     ],
     "extra_hot_tags": [],
     "list_pages_per_tag": 6,

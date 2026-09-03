@@ -31,12 +31,26 @@ class Pipeline:
     # ---------- 采集 ----------
     def collect(self, *, recent: bool = True, limit_new: int = 200) -> dict[str, Any]:
         dcfg = self.cfg["douban"]
-        tags = list(dcfg.get("hot_tags") or []) + list(dcfg.get("extra_hot_tags") or [])
-        pages = int(dcfg.get("list_pages_per_tag", 6))
         seen_raw: dict[str, dict] = {}
         new_full: list[dict] = []
         collected = 0
-        for m in self.dc.hot_scan(tags, pages):
+        channels = dcfg.get("channels") or []
+        if channels:
+            items: list[dict] = []
+            for idx, ch in enumerate(channels):
+                if idx:
+                    time.sleep(8)  # 频道间冷却, 避免连续榜单触发限流
+                try:
+                    got = self.dc.channel_scan(ch)
+                except Exception as e:
+                    log.warning("channel %s fail: %s", ch.get("name"), e)
+                    continue
+                log.info("channel %s: %d items", ch.get("name"), len(got))
+                items.extend(got)
+        else:
+            tags = list(dcfg.get("hot_tags") or []) + list(dcfg.get("extra_hot_tags") or [])
+            items = self.dc.hot_scan(tags, int(dcfg.get("list_pages_per_tag", 6)))
+        for m in items:
             collected += 1
             sid = m["douban_id"]
             seen_raw.setdefault(sid, m)
@@ -62,7 +76,10 @@ class Pipeline:
                     is_tv = "TV" in (d.get("subtype") or "") or bool(d.get("is_tv"))
                     yr = d.get("year")
                     too_old = bool(self.min_year and yr and int(yr) < self.min_year)
-                    d["wanted"] = not is_tv and not too_old
+                    ch_min = float(m.get("channel_min_rating") or 0)
+                    rate = float(d.get("rating") or m.get("rating") or 0)
+                    low_rate = bool(ch_min and rate and rate < ch_min)
+                    d["wanted"] = not is_tv and not too_old and not low_rate
                     new_full.append(d)
                 else:
                     new_full.append({  # 兜底只有榜单字段
