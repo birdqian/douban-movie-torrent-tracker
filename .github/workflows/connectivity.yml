@@ -17,6 +17,12 @@ jobs:
           probe eztvx         'https://eztvx.to/'
           probe piratebay     'https://thepiratebay.org/search.php?q=test'
           probe github-api    'https://api.github.com'
+          echo '--- RT search page JSON ---'
+          curl -sS -m 15 -A "$UA2" "https://www.rottentomatoes.com/search?search=train%20to%20busan" -o /tmp/rts.html -w "HTTP %{http_code} "; wc -c < /tmp/rts.html
+          grep -oE 'reactData' /tmp/rts.html | head -1
+          grep -oE '"name":"[^"]{3,40}","year":[0-9]{4},"type":"movie"[^}]{0,200}' /tmp/rts.html | head -2
+          grep -oE '"tomatometer":[0-9]+' /tmp/rts.html | head -3
+          grep -oE 'rottentomatoes\.com/m/[a-z0-9_-]+' /tmp/rts.html | head -3
           echo '--- RT search api ---'
           curl -sS -m 15 -A "$UA2" "https://www.rottentomatoes.com/api/private/v2.0/search/?q=parasite&limit=1" -o /tmp/rt1.json -w "HTTP %{http_code} "; wc -c < /tmp/rt1.json; head -c 220 /tmp/rt1.json; echo
           echo '--- RT movie page ---'
