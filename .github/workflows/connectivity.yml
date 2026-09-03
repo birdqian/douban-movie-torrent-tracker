@@ -23,6 +23,18 @@ jobs:
           grep -oE '"name":"[^"]{3,40}","year":[0-9]{4},"type":"movie"[^}]{0,200}' /tmp/rts.html | head -2
           grep -oE '"tomatometer":[0-9]+' /tmp/rts.html | head -3
           grep -oE 'rottentomatoes\.com/m/[a-z0-9_-]+' /tmp/rts.html | head -3
+          echo '--- RT api candidates ---'
+          for EP in "nsearch/api/search?q=soul&limit=3" "api/search?query=soul" "api/private/v2.0/search/?q=soul"; do
+            printf '%-40s ' "$EP"; curl -sS -m 12 -A "$UA2" "https://www.rottentomatoes.com/$EP" -o /tmp/e.json -w 'HTTP %{http_code} '; head -c 120 /tmp/e.json; echo
+          done
+          echo '--- RT movie page score fields ---'
+          curl -sS -m 15 -A "$UA2" "https://www.rottentomatoes.com/m/soul_2020" -o /tmp/mp.html -w "HTTP %{http_code} "; wc -c < /tmp/mp.html
+          grep -aoE '"(criticsScore|tomatometerScore|tomatometer)"[: ]*"?[0-9]{1,3}' /tmp/mp.html | sort | uniq -c | head -5
+          grep -aoE '.{60}criticsScore.{80}' /tmp/mp.html | head -2
+          echo '--- wiki wikitext RT mention ---'
+          curl -sS -m 15 -A "dmt-tracker/1.0" "https://en.wikipedia.org/wiki/Soul_(2020_film)?action=raw" -o /tmp/wt.txt -w "HTTP %{http_code} "; wc -c < /tmp/wt.txt
+          grep -aoE 'Rotten Tomatoes[^.|}]{0,140}' /tmp/wt.txt | head -2
+          grep -aoE '\{\{RT[^|}]{0,80}' /tmp/wt.txt | head -2
           echo '--- RT movie block raw ---'
           curl -sS -m 15 -A "$UA2" "https://www.rottentomatoes.com/search?search=soul" -o /tmp/rtr.html -w "HTTP %{http_code} "; wc -c < /tmp/rtr.html
           echo "-- Soul 上下文:"; grep -aoE '.{60}"Soul".{260}' /tmp/rtr.html | head -2
