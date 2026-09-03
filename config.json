@@ -1,6 +1,7 @@
 {
   "douban": {
     "min_rating": 8,
+    "min_year": 2020,
     "hot_tags": [
       "美国",
       "韩国",

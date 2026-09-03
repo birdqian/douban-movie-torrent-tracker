@@ -94,7 +94,7 @@ def main(argv=None):
                 m.setdefault("wanted", True)
                 pl.store.upsert_movie(m)
                 n += 1
-            print(json.dumps({"seeded": n}, ensure_ascii=False))
+            print(json.dumps({"seeded": n, "downgraded_old": pl.apply_min_year()}, ensure_ascii=False))
         elif args.cmd == "gh-collect":
             from .gh import gh_collect
             res = gh_collect()

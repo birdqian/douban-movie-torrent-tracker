@@ -16,6 +16,17 @@ class Pipeline:
         self.store = Store(self.db_path)
         self.dc = DoubanClient(cfg["douban"])
         self.tmdb = TMDBClient((cfg.get("tmdb_api_key") or "").strip())
+        self.min_year = int((cfg["douban"].get("min_year")) or 0)
+
+    def apply_min_year(self) -> int:
+        """按 douban.min_year 把过早的存量电影降级为不追踪(wanted=0), 返回降级数."""
+        if not self.min_year:
+            return 0
+        cur = self.store.conn.execute(
+            "update movies set wanted=0 where wanted=1 and year is not null and year < ?",
+            (self.min_year,))
+        self.store.conn.commit()
+        return cur.rowcount or 0
 
     # ---------- 采集 ----------
     def collect(self, *, recent: bool = True, limit_new: int = 200) -> dict[str, Any]:
@@ -49,7 +60,9 @@ class Pipeline:
                 if d:
                     d["regions"] = [m.get("tag", "").split("+")[0]]
                     is_tv = "TV" in (d.get("subtype") or "") or bool(d.get("is_tv"))
-                    d["wanted"] = not is_tv
+                    yr = d.get("year")
+                    too_old = bool(self.min_year and yr and int(yr) < self.min_year)
+                    d["wanted"] = not is_tv and not too_old
                     new_full.append(d)
                 else:
                     new_full.append({  # 兜底只有榜单字段
@@ -90,7 +103,9 @@ class Pipeline:
             if not d:
                 continue
             is_tv = "TV" in (d.get("subtype") or "")
-            d["wanted"] = not is_tv
+            yr = d.get("year")
+            too_old = bool(self.min_year and yr and int(yr) < self.min_year)
+            d["wanted"] = not is_tv and not too_old
             d["regions"] = m.get("regions") or []
             before = m.get("subtype") or ""
             self.store.upsert_movie(d)

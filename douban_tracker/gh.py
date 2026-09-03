@@ -50,6 +50,9 @@ def gh_collect() -> dict[str, Any]:
             m.setdefault("wanted", True)
             pl.store.upsert_movie(m)
         col = pl.collect(recent=True)
+        downgraded = pl.apply_min_year()
+        if downgraded:
+            col["downgraded_old"] = downgraded
         # 维基百科补英文名(海外出口可达; 韩剧/欧陆片的中文名 -> 英文名)
         try:
             from .wiki_titles import enrich_store
