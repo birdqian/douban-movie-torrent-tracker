@@ -26,11 +26,21 @@ jobs:
           set -e
           git config user.name "dmt-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/watchlist.json
+          git add data/watchlist.json data/prestige_people.json data/prestige_films.json
           if git diff --cached --quiet; then
             echo "watchlist unchanged"
           else
             git commit -m "data: watchlist update $(date -u +%F_%T)"
-            git pull --rebase origin main
-            git push origin main
+            for i in 1 2 3; do
+              git pull --rebase origin main && break || sleep 5
+            done
+            if git status -s | grep -q '^UU'; then
+              git checkout --ours data/watchlist.json data/prestige_people.json
+              git add -A
+              git -c user.name="dmt-bot" commit -m "data: watchlist update $(date -u +%F_%T)" 2>/dev/null || true
+              for j in 1 2; do git pull --rebase origin main && break || sleep 5; done
+            fi
+            for i in 1 2 3; do
+              git push origin main && break || sleep 8
+            done
           fi
