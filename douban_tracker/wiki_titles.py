@@ -24,17 +24,26 @@ def en_title_for(zh: str, year: int | None, sess: requests.Session, timeout: int
         return None
     if year:
         q = f"{q} {year} 电影"
-    try:
-        r = sess.get(API, params={
-            "action": "query", "format": "json", "generator": "search",
-            "gsrsearch": q, "gsrlimit": 4,
-            "prop": "langlinks|pageprops", "lllang": "en",
-            "ppprop": "wikibase_item|disambiguation",
-        }, headers={"User-Agent": UA}, timeout=timeout)
-        r.raise_for_status()
-        pages = (r.json().get("query") or {}).get("pages") or {}
-    except Exception as e:
-        log.warning("wiki query fail %s: %s", zh, e)
+    params = {
+        "action": "query", "format": "json", "generator": "search",
+        "gsrsearch": q, "gsrlimit": 4, "maxlag": 5,
+        "prop": "langlinks|pageprops", "lllang": "en",
+        "ppprop": "wikibase_item|disambiguation",
+    }
+    pages = None
+    for attempt in range(2):
+        try:
+            r = sess.get(API, params=params, headers={"User-Agent": UA}, timeout=timeout)
+            if r.status_code == 429 and attempt == 0:
+                time.sleep(25)  # 退避后重试一次
+                continue
+            r.raise_for_status()
+            pages = (r.json().get("query") or {}).get("pages") or {}
+            break
+        except Exception as e:
+            log.warning("wiki query fail %s: %s", zh, e)
+            return None
+    if pages is None:
         return None
     zh_key = (zh or "").strip()[:2]
     for p in sorted(pages.values(), key=lambda x: x.get("index", 99)):
@@ -50,7 +59,7 @@ def en_title_for(zh: str, year: int | None, sess: requests.Session, timeout: int
     return None
 
 
-def enrich_store(store: Any, limit: int = 250, delay: float = 0.7) -> dict[str, int]:
+def enrich_store(store: Any, limit: int = 250, delay: float = 1.2) -> dict[str, int]:
     """给缺英文名(空或非拉丁文, 如谚文/西里尔)的 wanted 电影补 en_title, 返回统计."""
     from .titles import is_latin_text
     allrows = store.conn.execute(
