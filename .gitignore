@@ -2,7 +2,7 @@ __pycache__/
 *.pyc
 .venv/
 data/*.sqlite3
-data/run.log
+data/*.log
 downloads/
 movies/
 out/
