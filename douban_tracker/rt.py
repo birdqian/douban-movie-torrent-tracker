@@ -16,11 +16,23 @@ UA = "dmt-tracker/1.0 (personal watchlist; github.com/birdqian/douban-movie-torr
 
 _WORDS = re.compile(r"[a-z0-9]+")
 _RATE = re.compile(r"approval rating of (\d{1,3})%")
-_RATE_ALT = re.compile(r"Rotten Tomatoes[^<>]{0,120}?(\d{1,3})%")
+_RATE2 = re.compile(r"(\d{1,3})% approval rating")
+_RATE_ALT = re.compile(r"Rotten Tomatoes[^<>]{0,160}?(\d{1,3})%")
+
+
+_STOP = {"the", "a", "an", "of", "and", "in", "on", "film", "movie", "le", "la", "les",
+         "et", "de", "un", "une", "du", "des", "el", "los", "del", "ii", "iii"}
 
 
 def _words(s: str) -> set[str]:
-    return set(_WORDS.findall((s or "").lower())) - {"the", "a", "of", "and", "in", "film", "movie"}
+    return {w for w in _WORDS.findall((s or "").lower()) if w not in _STOP}
+
+
+def _latin_part(title: str) -> str:
+    """截掉混在 en_title 里的中文/全角部分, 只留拉丁词(库里有 '2021年维也纳新年音乐会 Neujahrskonzert...' 这类)."""
+    lat = re.sub(r"[^\x00-\x7f]+", " ", title or "")
+    lat = re.sub(r"[^A-Za-z0-9:!'?.\- ]+", " ", lat)
+    return " ".join(lat.split())
 
 
 class RTClient:
@@ -32,14 +44,18 @@ class RTClient:
         self.timeout = timeout
         self.delay = delay
         self.cache: dict[str, int | None] = {}
+        self.last_was_net_fail = False
 
     def score(self, en_title: str, year: int | None = None) -> int | None:
-        key = (en_title or "").strip().lower()
+        clean = _latin_part(en_title or "")
+        key = clean.lower()
         if not key:
+            self.last_was_net_fail = False
             return None
         if key in self.cache:
+            self.last_was_net_fail = False
             return self.cache[key]
-        val = self._lookup(en_title.strip(), year)
+        val = self._lookup(clean, year)
         self.cache[key] = val
         time.sleep(self.delay)
         return val
@@ -63,13 +79,20 @@ class RTClient:
             if "disambiguation" in (p.get("pageprops") or {}):
                 continue
             pw = _words(p.get("title") or "")
-            if tw and pw and (pw & tw):
+            ov = tw & pw
+            # 重叠词须含一个 >=4 字母的实词, 防止 'le'/'et' 之类虚词错配
+            if tw and ov and any(len(w) >= 4 for w in ov):
                 best = p.get("title")
                 break
         return best
 
     def _lookup(self, title: str, year: int | None) -> int | None:
-        art = self._article(title, year)
+        try:
+            art = self._article(title, year)
+        except Exception:
+            self.last_was_net_fail = True
+            raise
+        self.last_was_net_fail = False
         if not art:
             log.info("rt(no wiki article) %s", title)
             return None
@@ -79,8 +102,9 @@ class RTClient:
             html = r.text
         except Exception as e:
             log.warning("wiki page fail %s: %s", art, e)
+            self.last_was_net_fail = True
             return None
-        m = _RATE.search(html) or _RATE_ALT.search(html)
+        m = _RATE.search(html) or _RATE2.search(html) or _RATE_ALT.search(html)
         if not m:
             log.info("rt(no score in article) %s <- %s", title, art)
             return None

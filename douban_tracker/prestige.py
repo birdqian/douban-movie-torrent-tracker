@@ -15,16 +15,18 @@ def build_pass(store: Any, rt: Any, *, douban_rating_min: float = 7.0,
     """对库内 豆瓣>douban_rating_min 且未检查过的电影查 RT; 命中的收录其导演+前4主演."""
     cands = store.prestige_candidates(douban_rating_min, limit)
     checked = hit = people = 0
-    blocked = 0
+    net_fail = 0
     for m in cands:
-        if blocked >= 3:
-            log.warning("rt 连续失败, 本轮跳过其余")
+        if net_fail >= 3:
+            log.warning("rt 连续网络失败, 本轮跳过其余")
             break
         sc = rt.score(m.get("en_title") or "", m.get("year"))
         if sc is None:
-            blocked += 1
+            checked += 1  # 查无(条目不存在/无分数): 记为已检查, 防止反复重查
+            store.add_prestige_film(m, None)
+            net_fail = net_fail + 1 if rt.last_was_net_fail else 0
             continue
-        blocked = 0
+        net_fail = 0
         checked += 1
         store.add_prestige_film(m, sc)
         if sc >= rt_min:
