@@ -1,72 +1,91 @@
-"""Rotten Tomatoes 分数查询(仅海外出口可达).
-走 RT 搜索页内嵌 JSON 的电影结果块: title + tomatometer对象 + moviePageUrl(/m/slug) 三件套绑定,
-避免误配页面里大量电视剧块的 tomatometer."""
+"""烂番茄新鲜度获取(经英文维基百科, 仅海外出口可达).
+en-wiki 影片条目 Critical response 的标准句式 "approval rating of NN%" 由
+{{RT data}} 模板服务端渲染, 可直接从渲染 HTML 提取."""
 import logging
 import re
 import time
+from urllib.parse import quote
 
 import requests
 
 log = logging.getLogger("dmt.rt")
 
-SEARCH = "https://www.rottentomatoes.com/search"
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+EN_API = "https://en.wikipedia.org/w/api.php"
+EN_WIKI = "https://en.wikipedia.org/wiki/"
+UA = "dmt-tracker/1.0 (personal watchlist; github.com/birdqian/douban-movie-torrent-tracker)"
 
 _WORDS = re.compile(r"[a-z0-9]+")
-_ITEM = re.compile(
-    r'"title":"((?:[^"\\]|\\.)*?)"[^{}]*?"tomatometer":\{"tomatometer":(\d+)[^{}]*?\}[^{}]*?'
-    r'"moviePageUrl":"[^"]*?m(?:\\u002F|/)([a-z0-9_-]+)"', re.S)
+_RATE = re.compile(r"approval rating of (\d{1,3})%")
+_RATE_ALT = re.compile(r"Rotten Tomatoes[^<>]{0,120}?(\d{1,3})%")
 
 
 def _words(s: str) -> set[str]:
-    return set(_WORDS.findall((s or "").lower())) - {"the", "a", "of", "and"}
+    return set(_WORDS.findall((s or "").lower())) - {"the", "a", "of", "and", "in", "film", "movie"}
 
 
 class RTClient:
-    def __init__(self, timeout: int = 15, delay: float = 1.6):
+    """接口与旧版一致: score(en_title, year) -> 0-100 或 None."""
+
+    def __init__(self, timeout: int = 15, delay: float = 1.2):
         self.sess = requests.Session()
-        self.sess.headers.update({"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
+        self.sess.headers.update({"User-Agent": UA})
         self.timeout = timeout
         self.delay = delay
         self.cache: dict[str, int | None] = {}
 
     def score(self, en_title: str, year: int | None = None) -> int | None:
-        """返回烂番茄新鲜度(0-100), 查不到返回 None."""
         key = (en_title or "").strip().lower()
         if not key:
             return None
         if key in self.cache:
             return self.cache[key]
-        val = self._lookup(en_title.strip())
+        val = self._lookup(en_title.strip(), year)
         self.cache[key] = val
         time.sleep(self.delay)
         return val
 
-    def _lookup(self, title: str) -> int | None:
+    def _article(self, title: str, year: int | None) -> str | None:
+        q = f"{title} film"
+        if year:
+            q = f"{title} {year} film"
         try:
-            r = self.sess.get(SEARCH, params={"search": title}, timeout=self.timeout)
-            if r.status_code in (403, 429):
-                log.warning("rt blocked %s: %s", title, r.status_code)
-                return None
+            j = self.sess.get(EN_API, params={
+                "action": "query", "format": "json", "generator": "search",
+                "gsrsearch": q, "gsrlimit": 3, "prop": "pageprops",
+                "ppprop": "disambiguation"}, timeout=self.timeout).json()
+        except Exception as e:
+            log.warning("wiki search fail %s: %s", title, e)
+            return None
+        pages = (j.get("query") or {}).get("pages") or {}
+        tw = _words(title)
+        best = None
+        for p in sorted(pages.values(), key=lambda x: x.get("index", 99)):
+            if "disambiguation" in (p.get("pageprops") or {}):
+                continue
+            pw = _words(p.get("title") or "")
+            if tw and pw and (pw & tw):
+                best = p.get("title")
+                break
+        return best
+
+    def _lookup(self, title: str, year: int | None) -> int | None:
+        art = self._article(title, year)
+        if not art:
+            log.info("rt(no wiki article) %s", title)
+            return None
+        try:
+            r = self.sess.get(EN_WIKI + quote(art.replace(" ", "_")), timeout=self.timeout)
             r.raise_for_status()
             html = r.text
         except Exception as e:
-            log.warning("rt fetch fail %s: %s", title, e)
+            log.warning("wiki page fail %s: %s", art, e)
             return None
-        items = _ITEM.findall(html)  # [(item_title, score, slug), ...]
-        if not items:
-            log.info("rt %s -> no movie items in page", title)
+        m = _RATE.search(html) or _RATE_ALT.search(html)
+        if not m:
+            log.info("rt(no score in article) %s <- %s", title, art)
             return None
-        tw = _words(title)
-        best = None
-        for it_title, sc, slug in items:
-            ov = (_words(slug) | _words(it_title)) & tw
-            if tw and ov:
-                if best is None or len(ov) > best[2]:
-                    best = (slug, int(sc), len(ov))
-        if best is None:
-            log.info("rt %s -> no word-overlap match (%d items)", title, len(items))
+        val = int(m.group(1))
+        if val > 100:
             return None
-        log.info("rt %s -> %s (%s%%)", title, best[0], best[1])
-        return best[1]
+        log.info("rt %s -> %s%% (via %s)", title, val, art)
+        return val
