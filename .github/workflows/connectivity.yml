@@ -23,6 +23,11 @@ jobs:
           grep -oE '"name":"[^"]{3,40}","year":[0-9]{4},"type":"movie"[^}]{0,200}' /tmp/rts.html | head -2
           grep -oE '"tomatometer":[0-9]+' /tmp/rts.html | head -3
           grep -oE 'rottentomatoes\.com/m/[a-z0-9_-]+' /tmp/rts.html | head -3
+          echo '--- RT movie block raw ---'
+          curl -sS -m 15 -A "$UA2" "https://www.rottentomatoes.com/search?search=soul" -o /tmp/rtr.html -w "HTTP %{http_code} "; wc -c < /tmp/rtr.html
+          echo "-- Soul 上下文:"; grep -aoE '.{60}"Soul".{260}' /tmp/rtr.html | head -2
+          echo "-- moviePageUrl 上下文:"; grep -aoE '.{200}moviePageUrl.{60}' /tmp/rtr.html | head -2
+          echo "-- type Movie 上下文:"; grep -aoE '.{80}"type":"Movie".{240}' /tmp/rtr.html | head -2
           echo '--- RT search page structure ---'
           curl -sS -m 15 -A "$UA2" "https://www.rottentomatoes.com/search?search=soul" -o /tmp/rtq.html -w "HTTP %{http_code} "; wc -c < /tmp/rtq.html
           echo "-- tomatometer 出现次数:"; grep -aoE '"tomatometer":[0-9]+' /tmp/rtq.html | sort | uniq -c | head -8
