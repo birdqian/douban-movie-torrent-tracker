@@ -49,7 +49,20 @@ def gh_collect() -> dict[str, Any]:
         for m in docs:
             m.setdefault("wanted", True)
             pl.store.upsert_movie(m)
+        # 主创阵容监控: 导入上轮名望人库 -> 增量构建(烂番茄查询) -> 导出
+        try:
+            from .prestige import build_pass, export_people, import_people
+            from .rt import RTClient
+            n_imp = import_people(pl.store, cfg.state_dir())
+            pp = build_pass(pl.store, RTClient(), limit=60, fetch_actors=pl.dc.fetch_detail)
+            export_people(pl.store, cfg.state_dir())
+            pp["people_imported"] = n_imp
+            pp["people_total"] = pl.store.people_count()
+            pre = pp
+        except Exception as e:
+            pre = {"error": str(e)[:120]}
         col = pl.collect(recent=True)
+        col["prestige"] = pre
         downgraded = pl.apply_min_year()
         if downgraded:
             col["downgraded_old"] = downgraded

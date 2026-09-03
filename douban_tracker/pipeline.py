@@ -6,6 +6,7 @@ from .db import Store
 from .douban import DoubanClient
 from .tmdb import TMDBClient
 from .watchlist import export_watchlist
+from .prestige import hit as prestige_hit
 
 log = logging.getLogger("dmt.pipeline")
 
@@ -79,7 +80,16 @@ class Pipeline:
                     ch_min = float(m.get("channel_min_rating") or 0)
                     rate = float(d.get("rating") or m.get("rating") or 0)
                     low_rate = bool(ch_min and rate and rate < ch_min)
-                    d["wanted"] = not is_tv and not too_old and not low_rate
+                    if m.get("channel_pedigree"):
+                        # 主创阵容监控: 名望主创(参与过 豆瓣>7 且 烂番茄>90% 电影)参与即入榜, 不看自身评分
+                        ph = prestige_hit(self.store, d.get("directors") or [], d.get("actors") or [])
+                        d["wanted"] = not is_tv and not too_old and bool(ph)
+                        if ph:
+                            d["pedigree"] = ph[0]
+                            log.info("pedigree 入榜 %s <- %s(%s) RT=%s",
+                                     d.get("zh_title"), ph[0]["name"], ph[0]["film"], ph[0]["rt"])
+                    else:
+                        d["wanted"] = not is_tv and not too_old and not low_rate
                     new_full.append(d)
                 else:
                     new_full.append({  # 兜底只有榜单字段

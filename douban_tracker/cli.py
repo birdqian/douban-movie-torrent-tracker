@@ -89,6 +89,11 @@ def main(argv=None):
         elif args.cmd == "seed":
             from .watchlist import load_watchlist
             docs = load_watchlist(cfg.state_dir())
+            try:
+                from .prestige import import_people
+                import_people(pl.store, cfg.state_dir())
+            except Exception:
+                pass
             n = 0
             for m in docs:
                 m.setdefault("wanted", True)

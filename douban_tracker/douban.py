@@ -73,6 +73,8 @@ class DoubanClient:
                         "directors": s.get("directors") or [],
                         "tag": tag, "channel": name,
                         "channel_min_rating": ch_min,
+                        "channel_pedigree": bool(ch.get("pedigree")),
+                        "channel_pedigree": bool(ch.get("pedigree")),
                     })
         return out
 
@@ -164,6 +166,9 @@ class DoubanClient:
         directors = sub.get("directors") or []
         if isinstance(directors, str):
             directors = [directors]
+        actors = sub.get("actors") or []
+        if isinstance(actors, str):
+            actors = [actors]
         en = orig if is_latin_text(orig) else ""
         needs = 1 if orig and not en else 0
         return {
@@ -178,6 +183,7 @@ class DoubanClient:
             "region": region,
             "regions": [],
             "directors": directors,
+            "actors": actors[:5],
             "types": types,
             "douban_url": sub.get("url") or f"https://movie.douban.com/subject/{sub['id']}/",
             "wanted": True,
