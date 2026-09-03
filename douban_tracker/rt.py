@@ -1,9 +1,9 @@
 """Rotten Tomatoes 分数查询(仅海外出口可达).
-走 RT 搜索页内嵌 JSON: 成对提取 movie slug 与 tomatometer 数值."""
+走 RT 搜索页内嵌 JSON 的电影结果块: title + tomatometer对象 + moviePageUrl(/m/slug) 三件套绑定,
+避免误配页面里大量电视剧块的 tomatometer."""
 import logging
 import re
 import time
-from typing import Any
 
 import requests
 
@@ -13,13 +13,14 @@ SEARCH = "https://www.rottentomatoes.com/search"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 
-_SLUG = re.compile(r"/m/([a-z0-9_-]+)")
-_SCORE = re.compile(r'"tomatometer":(\d+)')
 _WORDS = re.compile(r"[a-z0-9]+")
+_ITEM = re.compile(
+    r'"title":"((?:[^"\\]|\\.)*?)"[^{}]*?"tomatometer":\{"tomatometer":(\d+)[^{}]*?\}[^{}]*?'
+    r'"moviePageUrl":"[^"]*?m(?:\\u002F|/)([a-z0-9_-]+)"', re.S)
 
 
-def _slug_words(slug: str) -> set[str]:
-    return set(_WORDS.findall(slug)) - {"the", "a", "of", "and", "in", "movie"}
+def _words(s: str) -> set[str]:
+    return set(_WORDS.findall((s or "").lower())) - {"the", "a", "of", "and"}
 
 
 class RTClient:
@@ -53,22 +54,19 @@ class RTClient:
         except Exception as e:
             log.warning("rt fetch fail %s: %s", title, e)
             return None
-        slugs = _SLUG.findall(html)
-        scores = [int(x) for x in _SCORE.findall(html)]
-        if not slugs or not scores:
+        items = _ITEM.findall(html)  # [(item_title, score, slug), ...]
+        if not items:
+            log.info("rt %s -> no movie items in page", title)
             return None
-        pairs = list(zip(slugs, scores))
-        tw = set(_WORDS.findall(title.lower())) - {"the", "a", "of", "and"}
+        tw = _words(title)
         best = None
-        for slug, sc in pairs:
-            sw = _slug_words(slug)
-            ov = sw & tw
-            if sw and tw and ov:
-                if best is None or len(ov) > len(_slug_words(best[0]) & tw):
-                    best = (slug, sc)
+        for it_title, sc, slug in items:
+            ov = (_words(slug) | _words(it_title)) & tw
+            if tw and ov:
+                if best is None or len(ov) > best[2]:
+                    best = (slug, int(sc), len(ov))
         if best is None:
-            # 搜索结果里没有片名词重叠的条目: 视为查不到, 绝不猜第一个
-            log.info("rt %s -> no word-overlap match", title)
+            log.info("rt %s -> no word-overlap match (%d items)", title, len(items))
             return None
         log.info("rt %s -> %s (%s%%)", title, best[0], best[1])
         return best[1]

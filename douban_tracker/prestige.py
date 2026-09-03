@@ -7,7 +7,7 @@ from typing import Any
 log = logging.getLogger("dmt.prestige")
 
 PEOPLE_FILE = "prestige_people.json"
-PEOPLE_VERSION = 2
+PEOPLE_VERSION = 3
 
 
 def build_pass(store: Any, rt: Any, *, douban_rating_min: float = 7.0,
