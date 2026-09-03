@@ -37,8 +37,7 @@ jobs:
             if git status -s | grep -q '^UU'; then
               git checkout --ours data/watchlist.json data/prestige_people.json
               git add -A
-              git -c user.name="dmt-bot" commit -m "data: watchlist update $(date -u +%F_%T)" 2>/dev/null || true
-              for j in 1 2; do git pull --rebase origin main && break || sleep 5; done
+              GIT_EDITOR=true git rebase --continue
             fi
             for i in 1 2 3; do
               git push origin main && break || sleep 8
