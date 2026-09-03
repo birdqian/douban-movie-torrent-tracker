@@ -62,10 +62,13 @@ class RTClient:
         best = None
         for slug, sc in pairs:
             sw = _slug_words(slug)
-            if sw and tw and sw & tw:
-                if best is None or len(sw & tw) > len(_slug_words(best[0]) & tw):
+            ov = sw & tw
+            if sw and tw and ov:
+                if best is None or len(ov) > len(_slug_words(best[0]) & tw):
                     best = (slug, sc)
         if best is None:
-            best = pairs[0]
+            # 搜索结果里没有片名词重叠的条目: 视为查不到, 绝不猜第一个
+            log.info("rt %s -> no word-overlap match", title)
+            return None
         log.info("rt %s -> %s (%s%%)", title, best[0], best[1])
         return best[1]

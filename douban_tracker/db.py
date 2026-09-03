@@ -139,6 +139,17 @@ class Store:
                 out.append({"name": r[0], "film": r[1], "year": r[2], "rt": r[3]})
         return out
 
+    def revive(self, douban_id: str) -> None:
+        self.conn.execute("UPDATE movies SET wanted=1, updated_at=? WHERE douban_id=?",
+                          (now_iso(), douban_id))
+        self.conn.commit()
+
+    def clear_prestige(self) -> None:
+        self._migrate_prestige()
+        self.conn.execute("DELETE FROM people")
+        self.conn.execute("DELETE FROM prestige_films")
+        self.conn.commit()
+
     def people_count(self) -> int:
         self._migrate_prestige()
         return self.conn.execute("SELECT COUNT(*) FROM people").fetchone()[0]
@@ -189,7 +200,7 @@ class Store:
         sql += " ORDER BY rating DESC, year DESC"
         rows = [dict(r) for r in self.conn.execute(sql).fetchall()]
         for r in rows:
-            for k in ("regions", "directors", "types"):
+            for k in ("regions", "directors", "actors", "types"):
                 try:
                     r[k] = json.loads(r[k] or "[]")
                 except Exception:

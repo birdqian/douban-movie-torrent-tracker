@@ -7,6 +7,7 @@ from typing import Any
 log = logging.getLogger("dmt.prestige")
 
 PEOPLE_FILE = "prestige_people.json"
+PEOPLE_VERSION = 2
 
 
 def build_pass(store: Any, rt: Any, *, douban_rating_min: float = 7.0,
@@ -51,8 +52,8 @@ def hit(store: Any, directors: list[str], actors: list[str]) -> list[dict]:
 def export_people(store: Any, state_dir) -> Any:
     rows = store.export_people()
     p = state_dir / PEOPLE_FILE
-    p.write_text(json.dumps({"count": len(rows), "people": rows}, ensure_ascii=False, indent=1),
-                 encoding="utf-8")
+    p.write_text(json.dumps({"version": PEOPLE_VERSION, "count": len(rows), "people": rows},
+                            ensure_ascii=False, indent=1), encoding="utf-8")
     return p
 
 
@@ -62,6 +63,10 @@ def import_people(store: Any, state_dir) -> int:
         return 0
     try:
         doc = json.loads(p.read_text(encoding="utf-8"))
+        if int(doc.get("version") or 1) < PEOPLE_VERSION:
+            log.info("people 文件版本过旧(v%s), 丢弃重建", doc.get("version"))
+            store.clear_prestige()
+            return 0
         return store.import_people(doc.get("people") or [])
     except Exception as e:
         log.warning("import people fail: %s", e)

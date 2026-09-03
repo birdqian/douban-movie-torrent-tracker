@@ -54,7 +54,18 @@ class Pipeline:
         for m in items:
             collected += 1
             sid = m["douban_id"]
-            seen_raw.setdefault(sid, m)
+            if not m.get("ch_mins"):
+                m["ch_mins"] = [] if m.get("channel_pedigree") else [float(m.get("channel_min_rating") or 0)]
+            prev = seen_raw.get(sid)
+            if prev is None:
+                seen_raw[sid] = m
+            else:  # 多频道命中: 评分线取各频道分别可过即过; pedigree 标志取或
+                if not m.get("channel_pedigree"):
+                    for f in m["ch_mins"]:
+                        if f not in prev.setdefault("ch_mins", []):
+                            prev["ch_mins"].append(f)
+                if m.get("channel_pedigree"):
+                    prev["channel_pedigree"] = True
         rs = dcfg.get("recent_sweep") or {}
         if recent and rs.get("enabled"):
             countries = rs.get("countries") or []
@@ -77,19 +88,18 @@ class Pipeline:
                     is_tv = "TV" in (d.get("subtype") or "") or bool(d.get("is_tv"))
                     yr = d.get("year")
                     too_old = bool(self.min_year and yr and int(yr) < self.min_year)
-                    ch_min = float(m.get("channel_min_rating") or 0)
+                    ch_mins = m.get("ch_mins") or [float(m.get("channel_min_rating") or 0)]
                     rate = float(d.get("rating") or m.get("rating") or 0)
-                    low_rate = bool(ch_min and rate and rate < ch_min)
+                    pass_floor = any(f <= 0 or rate >= f for f in ch_mins)
+                    ph = []
                     if m.get("channel_pedigree"):
                         # 主创阵容监控: 名望主创(参与过 豆瓣>7 且 烂番茄>90% 电影)参与即入榜, 不看自身评分
                         ph = prestige_hit(self.store, d.get("directors") or [], d.get("actors") or [])
-                        d["wanted"] = not is_tv and not too_old and bool(ph)
                         if ph:
                             d["pedigree"] = ph[0]
                             log.info("pedigree 入榜 %s <- %s(%s) RT=%s",
                                      d.get("zh_title"), ph[0]["name"], ph[0]["film"], ph[0]["rt"])
-                    else:
-                        d["wanted"] = not is_tv and not too_old and not low_rate
+                    d["wanted"] = not is_tv and not too_old and (pass_floor or bool(ph))
                     new_full.append(d)
                 else:
                     new_full.append({  # 兜底只有榜单字段
@@ -113,7 +123,24 @@ class Pipeline:
                     inserted += 1
             except Exception as e:
                 log.warning("upsert fail %s: %s", d["douban_id"], e)
+        # 名望复活: 之前因评分/年份落选的老条目, 若主创命中名望库则复活(库内已有演员表, 零网络)
+        revived = 0
+        if any(m.get("channel_pedigree") for m in seen_raw.values()):
+            known_rows = {r["douban_id"]: r for r in self.store.movies(wanted_only=False)}
+            for sid, m in seen_raw.items():
+                if not m.get("channel_pedigree"):
+                    continue
+                row = known_rows.get(sid)
+                if not row or row.get("wanted"):
+                    continue
+                ph = prestige_hit(self.store, row.get("directors") or [], row.get("actors") or [])
+                if ph:
+                    self.store.revive(sid)
+                    revived += 1
+                    log.info("pedigree 复活 %s <- %s(%s) RT=%s",
+                             row.get("zh_title"), ph[0]["name"], ph[0]["film"], ph[0]["rt"])
         return {"collected": collected, "crawled_new": len(todo), "inserted": inserted,
+                "pedigree_revived": revived,
                 "total_wanted": len(self.store.movies(wanted_only=True))}
 
     # ---------- 重新分类(清理历史遗留的电视剧条目) ----------
