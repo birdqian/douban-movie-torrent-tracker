@@ -29,6 +29,8 @@ def main(argv=None):
 
     p_ghc = sub.add_parser("gh-collect", help="CI: 用 watchlist 播种后豆瓣采集并导出")
 
+    p_seed = sub.add_parser("seed", help="把 data/watchlist.json 回灌进本地状态库(无网络)")
+
     p_gh = sub.add_parser("gh-resolve", help="CI: 用 watchlist 播种并海外解析下载")
     p_gh.add_argument("--limit", type=int, default=250)
     p_gh.add_argument("--out", default="out")
@@ -69,6 +71,15 @@ def main(argv=None):
                     json.dumps([m.get("torrent") for m in manifest if m.get("torrent")],
                                ensure_ascii=False, indent=1), encoding="utf-8")
             print(json.dumps(out, ensure_ascii=False, indent=1))
+        elif args.cmd == "seed":
+            from .watchlist import load_watchlist
+            docs = load_watchlist(cfg.state_dir())
+            n = 0
+            for m in docs:
+                m.setdefault("wanted", True)
+                pl.store.upsert_movie(m)
+                n += 1
+            print(json.dumps({"seeded": n}, ensure_ascii=False))
         elif args.cmd == "gh-collect":
             from .gh import gh_collect
             res = gh_collect()

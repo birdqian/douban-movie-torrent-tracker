@@ -54,7 +54,11 @@ ls movies/watch/            # 看抓到的 .torrent / .magnet
 | torrent.download_dir | .torrent/.magnet 落盘目录（= 客户端监视目录） |
 | watch_dir | 若与 download_dir 不同可单独指定客户端监视目录 |
 
-## GitHub 侧设置（已含于仓库）
+## GitHub 侧设置（已含于仓库，云端自续闭环）
+
+- `.github/workflows/collect.yml` —— 每天 UTC 01:11 在 Actions 上跑豆瓣采集（豆瓣对 Actions 出口可达），
+  增量更新 `data/watchlist.json` 并由 dmt-bot 自动提交回 main；**即使本机不开机，追踪也持续进行**。
+- 同步到本地：`git pull` 后执行 `python -m douban_tracker seed` 把 watchlist 回灌本地库。
 
 - `.github/workflows/nightly.yml` —— 每天 UTC 03:23 在 Actions 海外出口解析并下载
   真实 .torrent（yts.mx API + 1337x + EZTV），结果强推 `torrents` 分支；
@@ -63,7 +67,13 @@ ls movies/watch/            # 看抓到的 .torrent / .magnet
 - 用法：本地跑一次 `run` 提交 watchlist 到 main 后，触发 nightly 即可；
   之后本地 `pull-gh` 取回 .torrent。
 
-## 定时调度（本地，macOS 示例）
+## 定时调度（本地，macOS 示例；可选增强）
+
+> 说明：本项目位于 `~/Documents` 下时，launchd 拉起的 bash 会受 macOS TCC（文稿文件夹隐私）拦截，
+> 报 `Operation not permitted`。若需本地定时，任选其一：
+> 1) 把仓库移出 Documents（如 `~/douban-movie-torrent-tracker`）后运行安装脚本；
+> 2) 在 系统设置→隐私与安全性→完全磁盘访问 中给 `/bin/bash` 授权；
+> 3) 不装本地定时，仅依赖上面两个 Actions 定时任务 + 手动 `pull-gh`。
 
 ```bash
 ./scripts/install_launchd.sh 21600   # 每 6 小时跑一次(默认)
