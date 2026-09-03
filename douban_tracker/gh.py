@@ -6,7 +6,7 @@ from typing import Any
 
 from .config import Config
 from .pipeline import Pipeline
-from .watchlist import load_watchlist
+from .watchlist import export_watchlist, load_watchlist
 
 log = logging.getLogger("dmt.gh")
 
