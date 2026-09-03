@@ -23,6 +23,10 @@ jobs:
           grep -oE '"name":"[^"]{3,40}","year":[0-9]{4},"type":"movie"[^}]{0,200}' /tmp/rts.html | head -2
           grep -oE '"tomatometer":[0-9]+' /tmp/rts.html | head -3
           grep -oE 'rottentomatoes\.com/m/[a-z0-9_-]+' /tmp/rts.html | head -3
+          echo '--- wiki article score phrase ---'
+          curl -sS -m 15 -A "dmt-tracker/1.0" "https://en.wikipedia.org/wiki/Oppenheimer_(film)" -o /tmp/oa.html -w "HTTP %{http_code} "; wc -c < /tmp/oa.html
+          grep -aoE '.{70}approval rating.{70}' /tmp/oa.html | head -3
+          echo "-- Rotten Tomatoes 上下文:"; grep -aoE '.{40}Rotten Tomatoes.{110}' /tmp/oa.html | head -2
           echo '--- RT api candidates ---'
           for EP in "nsearch/api/search?q=soul&limit=3" "api/search?query=soul" "api/private/v2.0/search/?q=soul"; do
             printf '%-40s ' "$EP"; curl -sS -m 12 -A "$UA2" "https://www.rottentomatoes.com/$EP" -o /tmp/e.json -w 'HTTP %{http_code} '; head -c 120 /tmp/e.json; echo
