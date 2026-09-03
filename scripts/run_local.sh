@@ -17,9 +17,11 @@ fi
   # 同步云端 main(代码+watchlist), 失败不阻塞
   if [ -s data/.gh_token ]; then
     TOKEN=$(cat data/.gh_token)
-    git -c credential.helper= pull --rebase --quiet \
-      "https://x-access-token:${TOKEN}@github.com/${REPO}.git" main 2>&1 | head -3 \
-      || echo "(git pull skipped)"
+    for i in 1 2 3; do
+      git -c credential.helper= -c http.version=HTTP/1.1 pull --rebase --quiet \
+        "https://x-access-token:${TOKEN}@github.com/${REPO}.git" main 2>&1 | head -3 && break \
+        || { echo "(git pull retry $i)"; sleep 4; }
+    done || echo "(git pull skipped)"
     "$PY" -m douban_tracker seed 2>&1 | tail -1
   fi
   "$PY" -m douban_tracker run --limit 40 2>&1
