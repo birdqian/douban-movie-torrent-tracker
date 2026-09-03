@@ -17,3 +17,12 @@ jobs:
           probe eztvx         'https://eztvx.to/'
           probe piratebay     'https://thepiratebay.org/search.php?q=test'
           probe github-api    'https://api.github.com'
+          echo '--- douban subject HTML (US egress) ---'
+          UA2='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124.0 Safari/537.36'
+          for ID in 27010768 25986180 1300299; do
+            OUT=$(curl -sS -m 20 -A "$UA2" -L "https://movie.douban.com/subject/$ID/" || true)
+            CODE=$(curl -sS -m 20 -A "$UA2" -o /dev/null -w '%{http_code}' -L "https://movie.douban.com/subject/$ID/" || echo ERR)
+            echo "subject $ID -> HTTP $CODE, len=${#OUT}"
+            echo "$OUT" | grep -oE '<title>[^<]*</title>' | head -1
+            echo "$OUT" | grep -oE '又名:</span>[^<]*' | head -1 | head -c 200; echo
+          done
