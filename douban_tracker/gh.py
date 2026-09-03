@@ -49,6 +49,14 @@ def gh_collect() -> dict[str, Any]:
         for m in docs:
             m.setdefault("wanted", True)
             pl.store.upsert_movie(m)
+        # 维基百科补英文名(海外出口可达; 韩剧/欧陆片的中文名 -> 英文名) —— 先于名望构建,
+        # 因为烂番茄查询依赖拉丁 en_title
+        col: dict[str, Any] = {}
+        try:
+            from .wiki_titles import enrich_store
+            col["wiki_en"] = enrich_store(pl.store, limit=250)
+        except Exception as e:
+            col["wiki_en"] = {"error": str(e)[:120]}
         # 主创阵容监控: 导入上轮名望人库 -> 增量构建(烂番茄查询) -> 导出
         try:
             from .prestige import build_pass, export_people, import_people
@@ -61,17 +69,12 @@ def gh_collect() -> dict[str, Any]:
             pre = pp
         except Exception as e:
             pre = {"error": str(e)[:120]}
-        col = pl.collect(recent=True)
+        col_recent = pl.collect(recent=True)
+        col.update(col_recent)
         col["prestige"] = pre
         downgraded = pl.apply_min_year()
         if downgraded:
             col["downgraded_old"] = downgraded
-        # 维基百科补英文名(海外出口可达; 韩剧/欧陆片的中文名 -> 英文名)
-        try:
-            from .wiki_titles import enrich_store
-            col["wiki_en"] = enrich_store(pl.store, limit=250)
-        except Exception as e:
-            col["wiki_en"] = {"error": str(e)[:120]}
         exp = export_watchlist(pl.store, cfg.state_dir())
         return {"collect": col, "watchlist": str(exp)}
     finally:

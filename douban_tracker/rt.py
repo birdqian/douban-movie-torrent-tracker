@@ -15,9 +15,10 @@ EN_WIKI = "https://en.wikipedia.org/wiki/"
 UA = "dmt-tracker/1.0 (personal watchlist; github.com/birdqian/douban-movie-torrent-tracker)"
 
 _WORDS = re.compile(r"[a-z0-9]+")
-_RATE = re.compile(r"approval rating of (\d{1,3})%")
-_RATE2 = re.compile(r"(\d{1,3})% approval rating")
-_RATE_ALT = re.compile(r"Rotten Tomatoes[^<>]{0,160}?(\d{1,3})%")
+_RATE = re.compile(r"(\d{1,3})%(?:\s|</?[a-zA-Z]+>|&#160;|&nbsp;)*of [\d,]+ critics")  # 2024+ 新句式, 容忍内嵌标签
+_RATE2 = re.compile(r"approval rating of (\d{1,3})%")          # 旧句式
+_RATE3 = re.compile(r"(\d{1,3})% approval rating")
+_RATE_ALT = re.compile(r"Rotten Tomatoes[^<>]{0,160}?(\d{1,3})%")  # 兜底
 
 
 _STOP = {"the", "a", "an", "of", "and", "in", "on", "film", "movie", "le", "la", "les",
@@ -60,31 +61,46 @@ class RTClient:
         time.sleep(self.delay)
         return val
 
-    def _article(self, title: str, year: int | None) -> str | None:
-        q = f"{title} film"
-        if year:
-            q = f"{title} {year} film"
+    def _search_pages(self, q: str) -> list[dict]:
         try:
             j = self.sess.get(EN_API, params={
                 "action": "query", "format": "json", "generator": "search",
-                "gsrsearch": q, "gsrlimit": 3, "prop": "pageprops",
+                "gsrsearch": q, "gsrlimit": 5, "prop": "pageprops",
                 "ppprop": "disambiguation"}, timeout=self.timeout).json()
         except Exception as e:
-            log.warning("wiki search fail %s: %s", title, e)
-            return None
+            log.warning("wiki search fail (%s): %s", q, e)
+            raise
         pages = (j.get("query") or {}).get("pages") or {}
+        return sorted(pages.values(), key=lambda x: x.get("index", 99))
+
+    def _article(self, title: str, year: int | None) -> str | None:
+        toks = [t for t in (title or "").split() if t]
+        dedup = list(dict.fromkeys(toks))  # 去掉 'F1 F1: The Movie' 这类重复
+        nodigits = [t for t in dedup if not t.rstrip(":,.'").isdigit()]
+        queries = []
+        base = " ".join(dedup)
+        core = " ".join(nodigits) if len(nodigits) >= 2 else base
+        for b in (base, core):
+            queries.append(f"{b} {year} film" if year else f"{b} film")
+        seen: set[str] = set()
         tw = _words(title)
-        best = None
-        for p in sorted(pages.values(), key=lambda x: x.get("index", 99)):
-            if "disambiguation" in (p.get("pageprops") or {}):
-                continue
-            pw = _words(p.get("title") or "")
-            ov = tw & pw
-            # 重叠词须含一个 >=4 字母的实词, 防止 'le'/'et' 之类虚词错配
-            if tw and ov and any(len(w) >= 4 for w in ov):
-                best = p.get("title")
-                break
-        return best
+        ranked: list[tuple[int, str]] = []
+        for q in queries:
+            for p in self._search_pages(q):
+                t = p.get("title") or ""
+                if t in seen or t.lower().startswith("list of"):
+                    continue
+                seen.add(t)
+                if "disambiguation" in (p.get("pageprops") or {}):
+                    continue
+                pw = _words(t)
+                ov = tw & pw
+                if tw and ov and any(len(w) >= 4 for w in ov):
+                    ranked.append((len(ov), t))
+        if not ranked:
+            return None
+        ranked.sort(key=lambda x: -x[0])
+        return ranked[0][1]
 
     def _lookup(self, title: str, year: int | None) -> int | None:
         try:
@@ -104,7 +120,7 @@ class RTClient:
             log.warning("wiki page fail %s: %s", art, e)
             self.last_was_net_fail = True
             return None
-        m = _RATE.search(html) or _RATE2.search(html) or _RATE_ALT.search(html)
+        m = _RATE.search(html) or _RATE2.search(html) or _RATE3.search(html) or _RATE_ALT.search(html)
         if not m:
             log.info("rt(no score in article) %s <- %s", title, art)
             return None
