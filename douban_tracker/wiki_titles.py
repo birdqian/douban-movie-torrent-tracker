@@ -1,0 +1,70 @@
+"""维基百科 zh->en 片名桥.
+在 GitHub Actions 海外出口上运行(本地直连维基百科通常被墙).
+思路: zh.wikipedia 检索 "<中文名> <年份> 电影", 取非消歧义、标题匹配的条目的英文跨语言链接."""
+import logging
+import re
+import time
+from typing import Any
+
+import requests
+
+log = logging.getLogger("dmt.wiki")
+
+API = "https://zh.wikipedia.org/w/api.php"
+UA = "dmt-tracker/1.0 (personal watchlist; github.com/birdqian/douban-movie-torrent-tracker)"
+
+
+def _clean(en: str) -> str:
+    return re.sub(r"\s*\([^)]*\)\s*$", "", en).strip()
+
+
+def en_title_for(zh: str, year: int | None, sess: requests.Session, timeout: int = 12) -> str | None:
+    q = (zh or "").strip()
+    if not q:
+        return None
+    if year:
+        q = f"{q} {year} 电影"
+    try:
+        r = sess.get(API, params={
+            "action": "query", "format": "json", "generator": "search",
+            "gsrsearch": q, "gsrlimit": 4,
+            "prop": "langlinks|pageprops", "lllang": "en",
+            "ppprop": "wikibase_item|disambiguation",
+        }, headers={"User-Agent": UA}, timeout=timeout)
+        r.raise_for_status()
+        pages = (r.json().get("query") or {}).get("pages") or {}
+    except Exception as e:
+        log.warning("wiki query fail %s: %s", zh, e)
+        return None
+    zh_key = (zh or "").strip()[:2]
+    for p in sorted(pages.values(), key=lambda x: x.get("index", 99)):
+        pp = p.get("pageprops") or {}
+        if "disambiguation" in pp:
+            continue
+        title = p.get("title", "")
+        if zh_key and not title.startswith(zh_key):
+            continue
+        en = next((l.get("title") for l in p.get("langlinks", []) if l.get("lang") == "en"), None)
+        if en:
+            return _clean(en)
+    return None
+
+
+def enrich_store(store: Any, limit: int = 150, delay: float = 0.7) -> dict[str, int]:
+    """给缺英文名的 wanted 电影补 en_title, 返回统计."""
+    rows = store.conn.execute(
+        "select douban_id, zh_title, year from movies "
+        "where wanted=1 and (en_title is null or en_title='') limit ?",
+        (limit,)).fetchall()
+    sess = requests.Session()
+    got = miss = 0
+    for mid, zh, year in rows:
+        en = en_title_for(zh, year, sess)
+        if en:
+            store.set_en_title(str(mid), en)
+            got += 1
+            log.info("wiki %s -> %s", zh, en)
+        else:
+            miss += 1
+        time.sleep(delay)
+    return {"tried": len(rows), "en_titled": got, "no_match": miss}
