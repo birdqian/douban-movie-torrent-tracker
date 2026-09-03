@@ -40,40 +40,49 @@ def gh_resolve(limit: int, out_dir: str) -> dict[str, Any]:
     finally:
         pl.close()
 
-def _git(args: list[str], cwd: Path, text: bool = True) -> str:
-    import subprocess
-    r = subprocess.run(["git"] + args, cwd=str(cwd), capture_output=True, text=text)
-    if r.returncode != 0:
-        raise RuntimeError(f"git {' '.join(map(str, args))}: {r.stderr[:300]}")
-    return r.stdout
+def _gh_token() -> str:
+    import os, subprocess
+    tok = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if not tok:
+        try:
+            tok = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True).stdout.strip()
+        except Exception:
+            tok = ""
+    if not tok:
+        raise RuntimeError("需要 GH_TOKEN 或已登录的 gh CLI 才能 pull-gh")
+    return tok
 
 def pull_gh_torrents(cfg: Config, dest_dir: Path) -> dict[str, Any]:
-    """拉取 origin/torrents 分支产物 -> dest (默认 downloads/watch)."""
-    import subprocess, tarfile, tempfile
-    root = cfg.root()
+    """用 GitHub REST API 拉取 origin/torrents 分支产物 -> dest (默认 downloads/watch)."""
+    import base64
+    import requests
+
+    repo = cfg.get("github_repo", "")
     branch = cfg.get("gh_artifact_branch", "torrents")
-    _git(["fetch", "--depth=1", "origin", branch + ":refs/remotes/origin/" + branch], root)
-    with tempfile.TemporaryDirectory() as td:
-        tmp = Path(td)
-        tar_path = root / ".git" / "dmt_torrents.tar"
-        subprocess.run(["git", "archive", "--format=tar", "-o", str(tar_path),
-                        "refs/remotes/origin/" + branch], cwd=str(root), check=True)
-        with tarfile.open(tar_path, "r") as tf:
-            tf.extractall(tmp)
-        tar_path.unlink(missing_ok=True)
-        src_dir = tmp / "torrents"
-        copied, magnet, torrent = [], 0, 0
-        dest_dir.mkdir(parents=True, exist_ok=True)
-        if src_dir.exists():
-            for f in sorted(src_dir.iterdir()):
-                if not f.is_file() or f.name in ("manifest.json", "index.txt"):
-                    continue
-                out = dest_dir / f.name
-                out.write_bytes(f.read_bytes())
-                copied.append(str(out))
-                if f.suffix == ".magnet":
-                    magnet += 1
-                else:
-                    torrent += 1
-        return {"files_copied": len(copied), "torrent": torrent, "magnet": magnet,
-                "dest": str(dest_dir)}
+    headers = {"Authorization": "Bearer " + _gh_token(),
+               "Accept": "application/vnd.github+json",
+               "User-Agent": "dmt-pull"}
+    dest_dir.mkdir(parents=True, exist_ok=True)
+    copied, magnet, torrent = [], 0, 0
+    r = requests.get(f"https://api.github.com/repos/{repo}/git/trees/{branch}?recursive=1",
+                     headers=headers, timeout=30)
+    r.raise_for_status()
+    for item in r.json().get("tree") or []:
+        if item.get("type") != "blob" or not item.get("path", "").startswith("torrents/"):
+            continue
+        rel = item["path"][len("torrents/"):]
+        if "/" in rel or rel in ("manifest.json", "index.txt"):
+            continue
+        br = requests.get(f"https://api.github.com/repos/{repo}/git/blobs/{item['sha']}",
+                          headers=headers, timeout=30)
+        br.raise_for_status()
+        raw = base64.b64decode(br.json().get("content") or "")
+        out = dest_dir / Path(rel).name
+        out.write_bytes(raw)
+        copied.append(str(out))
+        if out.suffix == ".magnet":
+            magnet += 1
+        else:
+            torrent += 1
+    return {"files_copied": len(copied), "torrent": torrent, "magnet": magnet,
+            "dest": str(dest_dir)}
