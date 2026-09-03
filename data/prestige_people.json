@@ -1,0 +1,447 @@
+{
+ "version": 4,
+ "count": 49,
+ "people": [
+  {
+   "name": "巴勃罗·贝格尔",
+   "via": "crew",
+   "film_zh": "机器人之梦",
+   "film_en": "Robot Dreams",
+   "film_year": 2023,
+   "douban_rating": 9.1,
+   "rt_score": 98
+  },
+  {
+   "name": "伊万·拉班达",
+   "via": "crew",
+   "film_zh": "机器人之梦",
+   "film_en": "Robot Dreams",
+   "film_year": 2023,
+   "douban_rating": 9.1,
+   "rt_score": 98
+  },
+  {
+   "name": "阿尔伯特·特里佛·塞加拉",
+   "via": "crew",
+   "film_zh": "机器人之梦",
+   "film_en": "Robot Dreams",
+   "film_year": 2023,
+   "douban_rating": 9.1,
+   "rt_score": 98
+  },
+  {
+   "name": "拉法·卡尔沃",
+   "via": "crew",
+   "film_zh": "机器人之梦",
+   "film_en": "Robot Dreams",
+   "film_year": 2023,
+   "douban_rating": 9.1,
+   "rt_score": 98
+  },
+  {
+   "name": "何塞·加西亚·托斯",
+   "via": "crew",
+   "film_zh": "机器人之梦",
+   "film_en": "Robot Dreams",
+   "film_year": 2023,
+   "douban_rating": 9.1,
+   "rt_score": 98
+  },
+  {
+   "name": "克里斯托弗·诺兰",
+   "via": "crew",
+   "film_zh": "奥本海默",
+   "film_en": "Oppenheimer",
+   "film_year": 2023,
+   "douban_rating": 8.8,
+   "rt_score": 93
+  },
+  {
+   "name": "[",
+   "via": "crew",
+   "film_zh": "奥本海默",
+   "film_en": "Oppenheimer",
+   "film_year": 2023,
+   "douban_rating": 8.8,
+   "rt_score": 93
+  },
+  {
+   "name": "]",
+   "via": "crew",
+   "film_zh": "奥本海默",
+   "film_en": "Oppenheimer",
+   "film_year": 2023,
+   "douban_rating": 8.8,
+   "rt_score": 93
+  },
+  {
+   "name": "马库斯·施莱泽",
+   "via": "crew",
+   "film_zh": "罗斯",
+   "film_en": "Rose",
+   "film_year": 2026,
+   "douban_rating": 8.7,
+   "rt_score": 100
+  },
+  {
+   "name": "菲尔·罗德",
+   "via": "crew",
+   "film_zh": "挽救计划",
+   "film_en": "Project Hail Mary",
+   "film_year": 2026,
+   "douban_rating": 8.6,
+   "rt_score": 95
+  },
+  {
+   "name": "克里斯托弗·米勒",
+   "via": "crew",
+   "film_zh": "挽救计划",
+   "film_en": "Project Hail Mary",
+   "film_year": 2026,
+   "douban_rating": 8.6,
+   "rt_score": 95
+  },
+  {
+   "name": "佛罗莱恩·泽勒",
+   "via": "crew",
+   "film_zh": "困在时间里的父亲",
+   "film_en": "The Father",
+   "film_year": 2020,
+   "douban_rating": 8.6,
+   "rt_score": 98
+  },
+  {
+   "name": "安东尼·霍普金斯",
+   "via": "crew",
+   "film_zh": "困在时间里的父亲",
+   "film_en": "The Father",
+   "film_year": 2020,
+   "douban_rating": 8.6,
+   "rt_score": 98
+  },
+  {
+   "name": "奥利维娅·科尔曼",
+   "via": "crew",
+   "film_zh": "困在时间里的父亲",
+   "film_en": "The Father",
+   "film_year": 2020,
+   "douban_rating": 8.6,
+   "rt_score": 98
+  },
+  {
+   "name": "马克·加蒂斯",
+   "via": "crew",
+   "film_zh": "困在时间里的父亲",
+   "film_en": "The Father",
+   "film_year": 2020,
+   "douban_rating": 8.6,
+   "rt_score": 98
+  },
+  {
+   "name": "奥莉维亚·威廉姆斯",
+   "via": "crew",
+   "film_zh": "困在时间里的父亲",
+   "film_en": "The Father",
+   "film_year": 2020,
+   "douban_rating": 8.6,
+   "rt_score": 98
+  },
+  {
+   "name": "乔伊姆·多斯·桑托斯",
+   "via": "crew",
+   "film_zh": "蜘蛛侠",
+   "film_en": "：纵横宇宙 Spider-Man: Across the Spider-Verse",
+   "film_year": 2023,
+   "douban_rating": 8.5,
+   "rt_score": 95
+  },
+  {
+   "name": "凯普·鲍尔斯",
+   "via": "crew",
+   "film_zh": "蜘蛛侠",
+   "film_en": "：纵横宇宙 Spider-Man: Across the Spider-Verse",
+   "film_year": 2023,
+   "douban_rating": 8.5,
+   "rt_score": 95
+  },
+  {
+   "name": "贾斯汀·汤普森",
+   "via": "crew",
+   "film_zh": "蜘蛛侠",
+   "film_en": "：纵横宇宙 Spider-Man: Across the Spider-Verse",
+   "film_year": 2023,
+   "douban_rating": 8.5,
+   "rt_score": 95
+  },
+  {
+   "name": "沙梅克·摩尔",
+   "via": "crew",
+   "film_zh": "蜘蛛侠",
+   "film_en": "：纵横宇宙 Spider-Man: Across the Spider-Verse",
+   "film_year": 2023,
+   "douban_rating": 8.5,
+   "rt_score": 95
+  },
+  {
+   "name": "海莉·斯坦菲尔德",
+   "via": "crew",
+   "film_zh": "蜘蛛侠",
+   "film_en": "：纵横宇宙 Spider-Man: Across the Spider-Verse",
+   "film_year": 2023,
+   "douban_rating": 8.5,
+   "rt_score": 95
+  },
+  {
+   "name": "奥斯卡·伊萨克",
+   "via": "crew",
+   "film_zh": "蜘蛛侠",
+   "film_en": "：纵横宇宙 Spider-Man: Across the Spider-Verse",
+   "film_year": 2023,
+   "douban_rating": 8.5,
+   "rt_score": 95
+  },
+  {
+   "name": "杰克·约翰逊",
+   "via": "crew",
+   "film_zh": "蜘蛛侠",
+   "film_en": "：纵横宇宙 Spider-Man: Across the Spider-Verse",
+   "film_year": 2023,
+   "douban_rating": 8.5,
+   "rt_score": 95
+  },
+  {
+   "name": "柯克·琼斯",
+   "via": "crew",
+   "film_zh": "妥瑞氏与我",
+   "film_en": "I Swear",
+   "film_year": 2025,
+   "douban_rating": 8.4,
+   "rt_score": 97
+  },
+  {
+   "name": "杰拉德·布什",
+   "via": "crew",
+   "film_zh": "疯狂动物城",
+   "film_en": "2 Zootopia 2",
+   "film_year": 2025,
+   "douban_rating": 8.3,
+   "rt_score": 92
+  },
+  {
+   "name": "拜伦·霍华德",
+   "via": "crew",
+   "film_zh": "疯狂动物城",
+   "film_en": "2 Zootopia 2",
+   "film_year": 2025,
+   "douban_rating": 8.3,
+   "rt_score": 92
+  },
+  {
+   "name": "克林特·本特利",
+   "via": "crew",
+   "film_zh": "火车梦",
+   "film_en": "Train Dreams",
+   "film_year": 2025,
+   "douban_rating": 8.3,
+   "rt_score": 93
+  },
+  {
+   "name": "郑朱莉",
+   "via": "crew",
+   "film_zh": "下一个素熙",
+   "film_en": "Next Sohee",
+   "film_year": 2022,
+   "douban_rating": 8.3,
+   "rt_score": 94
+  },
+  {
+   "name": "金时恩",
+   "via": "crew",
+   "film_zh": "下一个素熙",
+   "film_en": "Next Sohee",
+   "film_year": 2022,
+   "douban_rating": 8.3,
+   "rt_score": 94
+  },
+  {
+   "name": "裴斗娜",
+   "via": "crew",
+   "film_zh": "下一个素熙",
+   "film_en": "Next Sohee",
+   "film_year": 2022,
+   "douban_rating": 8.3,
+   "rt_score": 94
+  },
+  {
+   "name": "崔熙真",
+   "via": "crew",
+   "film_zh": "下一个素熙",
+   "film_en": "Next Sohee",
+   "film_year": 2022,
+   "douban_rating": 8.3,
+   "rt_score": 94
+  },
+  {
+   "name": "宋永世",
+   "via": "crew",
+   "film_zh": "下一个素熙",
+   "film_en": "Next Sohee",
+   "film_year": 2022,
+   "douban_rating": 8.3,
+   "rt_score": 94
+  },
+  {
+   "name": "夏洛特·威尔斯",
+   "via": "crew",
+   "film_zh": "晒后假日",
+   "film_en": "Aftersun",
+   "film_year": 2022,
+   "douban_rating": 8.2,
+   "rt_score": 96
+  },
+  {
+   "name": "保罗·麦斯卡",
+   "via": "crew",
+   "film_zh": "晒后假日",
+   "film_en": "Aftersun",
+   "film_year": 2022,
+   "douban_rating": 8.2,
+   "rt_score": 96
+  },
+  {
+   "name": "弗兰基·科里奥",
+   "via": "crew",
+   "film_zh": "晒后假日",
+   "film_en": "Aftersun",
+   "film_year": 2022,
+   "douban_rating": 8.2,
+   "rt_score": 96
+  },
+  {
+   "name": "西莉亚·罗森-豪尔",
+   "via": "crew",
+   "film_zh": "晒后假日",
+   "film_en": "Aftersun",
+   "film_year": 2022,
+   "douban_rating": 8.2,
+   "rt_score": 96
+  },
+  {
+   "name": "萨莉·梅瑟姆",
+   "via": "crew",
+   "film_zh": "晒后假日",
+   "film_en": "Aftersun",
+   "film_year": 2022,
+   "douban_rating": 8.2,
+   "rt_score": 96
+  },
+  {
+   "name": "丹尼斯·维伦纽瓦",
+   "via": "crew",
+   "film_zh": "沙丘",
+   "film_en": "2 Dune: Part Two",
+   "film_year": 2024,
+   "douban_rating": 8.1,
+   "rt_score": 92
+  },
+  {
+   "name": "提莫西·查拉梅",
+   "via": "crew",
+   "film_zh": "沙丘",
+   "film_en": "2 Dune: Part Two",
+   "film_year": 2024,
+   "douban_rating": 8.1,
+   "rt_score": 92
+  },
+  {
+   "name": "赞达亚",
+   "via": "crew",
+   "film_zh": "沙丘",
+   "film_en": "2 Dune: Part Two",
+   "film_year": 2024,
+   "douban_rating": 8.1,
+   "rt_score": 92
+  },
+  {
+   "name": "丽贝卡·弗格森",
+   "via": "crew",
+   "film_zh": "沙丘",
+   "film_en": "2 Dune: Part Two",
+   "film_year": 2024,
+   "douban_rating": 8.1,
+   "rt_score": 92
+  },
+  {
+   "name": "哈维尔·巴登",
+   "via": "crew",
+   "film_zh": "沙丘",
+   "film_en": "2 Dune: Part Two",
+   "film_year": 2024,
+   "douban_rating": 8.1,
+   "rt_score": 92
+  },
+  {
+   "name": "安德鲁·斯坦顿",
+   "via": "crew",
+   "film_zh": "玩具总动员",
+   "film_en": "5 Toy Story 5",
+   "film_year": 2026,
+   "douban_rating": 8.0,
+   "rt_score": 93
+  },
+  {
+   "name": "麦肯纳·哈里斯",
+   "via": "crew",
+   "film_zh": "玩具总动员",
+   "film_en": "5 Toy Story 5",
+   "film_year": 2026,
+   "douban_rating": 8.0,
+   "rt_score": 93
+  },
+  {
+   "name": "保罗·托马斯·安德森",
+   "via": "crew",
+   "film_zh": "一战再战",
+   "film_en": "One Battle After Another",
+   "film_year": 2025,
+   "douban_rating": 8.0,
+   "rt_score": 94
+  },
+  {
+   "name": "克里斯蒂安·蒙吉",
+   "via": "crew",
+   "film_zh": "峡湾",
+   "film_en": "Fjord",
+   "film_year": 2026,
+   "douban_rating": 7.8,
+   "rt_score": 90
+  },
+  {
+   "name": "伊尔蒂科·茵叶蒂",
+   "via": "crew",
+   "film_zh": "寂静的朋友",
+   "film_en": "Silent Friend",
+   "film_year": 2025,
+   "douban_rating": 7.8,
+   "rt_score": 96
+  },
+  {
+   "name": "瑞恩·库格勒",
+   "via": "crew",
+   "film_zh": "罪人",
+   "film_en": "Sinners",
+   "film_year": 2025,
+   "douban_rating": 7.7,
+   "rt_score": 97
+  },
+  {
+   "name": "帕维乌·帕夫利科夫斯基",
+   "via": "crew",
+   "film_zh": "故土",
+   "film_en": "Fatherland",
+   "film_year": 2026,
+   "douban_rating": 7.6,
+   "rt_score": 96
+  }
+ ]
+}
