@@ -68,13 +68,20 @@ def enrich_store(store: Any, limit: int = 250, delay: float = 1.2) -> dict[str, 
     rows = [(str(m), z, y) for m, z, e, y in allrows if not is_latin_text(e or "")][:limit]
     sess = requests.Session()
     got = miss = 0
+    storm = 0
     for mid, zh, year in rows:
         en = en_title_for(zh, year, sess)
         if en:
             store.set_en_title(str(mid), en)
             got += 1
             log.info("wiki %s -> %s", zh, en)
+            storm = 0
         else:
             miss += 1
+            storm += 1
+        if storm >= 6:  # 连续 429/失败: zh-wiki 在限流云出口, 中止本轮, 别浪费 25s×N
+            log.warning("zh-wiki 连续 %d 次失败, 中止本轮补名", storm)
+            miss = len(rows) - got  # 报剩余为 no_match
+            break
         time.sleep(delay)
     return {"tried": len(rows), "en_titled": got, "no_match": miss}

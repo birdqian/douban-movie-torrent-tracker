@@ -26,7 +26,7 @@ jobs:
           set -e
           git config user.name "dmt-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/watchlist.json data/prestige_people.json data/prestige_films.json
+          git add data/watchlist.json data/prestige_people.json
           if git diff --cached --quiet; then
             echo "watchlist unchanged"
           else
