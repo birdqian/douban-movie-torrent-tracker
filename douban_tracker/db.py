@@ -44,11 +44,14 @@ class Store:
         self.conn = sqlite3.connect(str(self.path))
         self.conn.row_factory = sqlite3.Row
         self.conn.executescript(_SCHEMA)
-        # 迁移: 老库补 subtype 列
+        # 迁移: 老库补 subtype / actors 列
         cols = {r[1] for r in self.conn.execute("PRAGMA table_info(movies)")}
         if "subtype" not in cols:
             self.conn.execute("ALTER TABLE movies ADD COLUMN subtype TEXT")
+        if "actors" not in cols:
+            self.conn.execute("ALTER TABLE movies ADD COLUMN actors TEXT")
         self.conn.commit()
+        self._migrate_prestige()
 
     def upsert_movie(self, m: dict[str, Any]) -> bool:
         """返回 True 表示新电影."""
