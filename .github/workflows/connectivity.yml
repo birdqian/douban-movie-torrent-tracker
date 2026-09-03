@@ -17,6 +17,15 @@ jobs:
           probe eztvx         'https://eztvx.to/'
           probe piratebay     'https://thepiratebay.org/search.php?q=test'
           probe github-api    'https://api.github.com'
+          echo '--- RT search api ---'
+          curl -sS -m 15 -A "$UA2" "https://www.rottentomatoes.com/api/private/v2.0/search/?q=parasite&limit=1" -o /tmp/rt1.json -w "HTTP %{http_code} "; wc -c < /tmp/rt1.json; head -c 220 /tmp/rt1.json; echo
+          echo '--- RT movie page ---'
+          curl -sS -m 15 -A "$UA2" -H "Accept: text/html" "https://www.rottentomatoes.com/m/parasite_2019" -o /tmp/rt2.html -w "HTTP %{http_code} "; wc -c < /tmp/rt2.html
+          grep -oE '"tomatometer":\{[^}]{0,120}' /tmp/rt2.html | head -1
+          grep -oE 'audienceScore[^,]{0,40}' /tmp/rt2.html | head -1
+          echo '--- wikidata RT props ---'
+          curl -sS -m 15 "https://www.wikidata.org/wiki/Special:EntityData/Q50342619.json" -o /tmp/wd.json -w "HTTP %{http_code} "; wc -c < /tmp/wd.json
+          grep -oiE 'rotten[^,"]{0,60}' /tmp/wd.json | head -3
           echo '--- wikipedia zh->en bridge ---'
           curl -sS -m 15 -A "dmt-tracker/1.0" "https://zh.wikipedia.org/w/api.php?action=query&format=json&generator=search&gsrlimit=3&gsrsearch=%E5%AF%84%E7%94%9F%E8%99%AB%202019%20%E7%94%B5%E5%BD%B1&prop=langlinks%7Cpageprops&lllang=en&ppprop=wikibase_item%7Cdisambiguation" | head -c 600; echo
           echo '--- douban subject HTML (US egress) ---'
