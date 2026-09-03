@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>豆瓣高分电影 · torrent 片单</title>
+<style>
+  /* 深色影院风 — 放映室暖黑 + 灯箱琥珀. 离线单文件, 字体用系统 CJK 栈(自托管中文字体体积不可行). */
+  :root{
+    --bg:#0f0e0c; --surface:#16140f; --raised:#1d1a14; --line:#2a251c;
+    --text:#efe9db; --tint:#c3b79d; --dim:#a2977e;
+    --amber:#e5b24a; --amber-hi:#f2c766; --amber-ink:#231a08;
+    --good:#9fc37f;
+  }
+  *{box-sizing:border-box}
+  html{scrollbar-color:var(--line) var(--bg)}
+  ::selection{background:var(--amber); color:var(--amber-ink)}
+  ::-webkit-scrollbar{width:10px;height:10px}
+  ::-webkit-scrollbar-thumb{background:var(--line);border-radius:6px;border:2px solid var(--bg)}
+  ::-webkit-scrollbar-thumb:hover{background:#3a3325}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  main{max-width:1100px;margin:0 auto;padding:48px 24px 64px}
+  h1{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:700;letter-spacing:-0.02em;margin:0 0 6px}
+  .stats{color:var(--tint);font-size:0.92rem;margin:0 0 28px}
+  .stats b{color:var(--amber);font-weight:600;font-variant-numeric:tabular-nums}
+  .stats .dot{margin:0 8px;color:var(--line)}
+
+  .controls{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;margin-bottom:6px}
+  .search{flex:1 1 260px;position:relative}
+  .search input{
+    width:100%;padding:10px 14px 10px 38px;background:var(--surface);color:var(--text);
+    border:1px solid var(--line);border-radius:10px;font:inherit;caret-color:var(--amber);
+    transition:border-color .18s ease, box-shadow .18s ease;
+  }
+  .search input::placeholder{color:var(--dim)}
+  .search input:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 3px rgba(229,178,74,.22)}
+  .search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);stroke:var(--dim)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:transparent;
+    color:var(--tint);font:inherit;font-size:.88rem;cursor:pointer;
+    transition:color .15s ease,border-color .15s ease,background .15s ease;
+  }
+  .chip:hover{color:var(--text);border-color:#3a3325}
+  .chip[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:var(--amber-ink);font-weight:600}
+  .chip:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+  .hit{color:var(--dim);font-size:.86rem;margin:10px 0 14px;min-height:1.4em}
+  .hit b{color:var(--tint);font-variant-numeric:tabular-nums}
+
+  .tblwrap{border:1px solid var(--line);border-radius:14px;overflow:auto;background:var(--surface);
+    box-shadow:0 14px 34px -18px rgba(0,0,0,.75)}
+  table{width:100%;border-collapse:collapse;min-width:860px}
+  thead th{
+    position:sticky;top:0;background:var(--raised);text-align:left;color:var(--tint);
+    font-size:.8rem;font-weight:600;letter-spacing:.04em;padding:12px 14px;border-bottom:1px solid var(--line);
+    white-space:nowrap;
+  }
+  thead th button{
+    all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:5px;color:inherit;font:inherit;
+  }
+  thead th button:hover{color:var(--text)}
+  thead th button:focus-visible{outline:2px solid var(--amber);outline-offset:2px;border-radius:4px}
+  thead th svg{stroke:var(--dim);transition:transform .18s ease}
+  thead th[aria-sort="descending"] svg{transform:rotate(180deg)}
+  thead th[aria-sort] svg{stroke:var(--amber)}
+  tbody td{padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:middle}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr{transition:background .15s ease}
+  tbody tr:hover{background:var(--raised)}
+  .name{min-width:220px}
+  .name .zh{font-weight:600;font-size:1.02rem}
+  .name .sub{color:var(--dim);font-size:.82rem;margin-top:2px;
+    overflow:hidden;text-overflow:ellipsis;max-width:340px;white-space:nowrap}
+  .name .sub a{color:var(--tint);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+  .name .sub a:hover{color:var(--amber);text-decoration-color:var(--amber)}
+  .num{font-variant-numeric:tabular-nums;white-space:nowrap}
+  .rate{color:var(--amber);font-weight:700;font-size:1.05rem}
+  .region{color:var(--tint);font-size:.9rem;white-space:nowrap}
+  .q{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+  .badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.03em}
+  .badge.q2160{background:var(--amber);color:var(--amber-ink)}
+  .badge.q1080{border:1px solid var(--amber);color:var(--amber)}
+  .badge.low{border:1px solid var(--line);color:var(--tint)}
+  .meta{color:var(--dim);font-size:.8rem}
+  .meta .seed{color:var(--good)}
+  .file{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.76rem;color:var(--dim)}
+  .act{display:inline-flex;gap:8px;white-space:nowrap}
+  .btn{
+    all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;
+    border-radius:9px;border:1px solid var(--line);color:var(--text);font:inherit;font-size:.85rem;
+    transition:border-color .15s ease,color .15s ease,background .15s ease;
+  }
+  .btn:hover{border-color:var(--amber);color:var(--amber)}
+  .btn:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+  .btn.primary{background:var(--amber);border-color:var(--amber);color:var(--amber-ink);font-weight:600}
+  .btn.primary:hover{background:var(--amber-hi);color:var(--amber-ink)}
+  .btn svg{stroke:currentColor}
+  .btn.copied{border-color:var(--good);color:var(--good)}
+  .empty{padding:56px 20px;text-align:center;color:var(--dim)}
+  .empty .zh{color:var(--tint);font-size:1.02rem;margin-bottom:6px}
+  footer{margin-top:26px;color:var(--dim);font-size:.8rem;line-height:1.8}
+  footer .dot{margin:0 8px;color:var(--line)}
+
+  /* 入场: 一次性行级 stagger(指数缓出), 之后不再动 */
+  @keyframes rowin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  tbody tr{animation:rowin .5s cubic-bezier(.16,1,.3,1) both}
+  @media (prefers-reduced-motion: reduce){tbody tr{animation:none}}
+
+  @media (max-width:760px){
+    main{padding:32px 14px 48px}
+    table,.tblwrap{min-width:0}
+    table,thead,tbody,tr,td{display:block}
+    thead{display:none}
+    tbody tr{padding:12px 2px;border-bottom:1px solid var(--line)}
+    tbody td{border:none;padding:4px 12px}
+    tbody td.name{padding-top:8px}
+    .name .sub{max-width:100%}
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>豆瓣高分电影 · torrent 片单</h1>
+  <p class="stats">共 <b>__TOTAL__</b> 部已就绪<span class="dot">·</span>4K <b>__N4K__</b> 部<span class="dot">·</span>1080p <b>__N1080__</b> 部<span class="dot">·</span>更新于 __GENERATED__</p>
+
+  <div class="controls">
+    <div class="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+      <input id="q" type="search" placeholder="搜索片名 / 英文名 / 年份" autocomplete="off">
+    </div>
+    <div class="chips" id="tiers"></div>
+    <div class="chips" id="regions"></div>
+  </div>
+  <p class="hit" id="hit"></p>
+
+  <div class="tblwrap">
+    <table>
+      <thead><tr>
+        <th>片名</th>
+        <th><button data-sort="rating">评分 <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M6 14l6-6 6 6"/></svg></button></th>
+        <th>地区</th>
+        <th><button data-sort="tier">片源 <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M6 14l6-6 6 6"/></svg></button></th>
+        <th><button data-sort="size_mb">体积 <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M6 14l6-6 6 6"/></svg></button></th>
+        <th><button data-sort="seeds">种子 <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><path d="M6 14l6-6 6 6"/></svg></button></th>
+        <th>磁力</th>
+        <th>文件</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <footer>
+    由 douban-movie-torrent-tracker 自动生成<span class="dot">·</span>数据 = 本地库 ∪ GitHub torrents 分支
+    <br>本页只包含 .torrent/磁力元数据；下载与分享请遵守你所在地区的版权法规。
+  </footer>
+</main>
+
+<script>
+var DATA = __DATA__;
+var state = {q:'', tier:'all', region:'all', sort:'rating', dir:-1};
+var ICON_MAGNET = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v7a6 6 0 0 0 12 0V4"/><path d="M6 4h4v4H6zM14 4h4v4h-4z"/></svg>';
+var ICON_COPY = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>';
+
+function el(tag, cls, html){var e=document.createElement(tag); if(cls)e.className=cls; if(html!=null)e.innerHTML=html; return e;}
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function gb(mb){return mb>=1024 ? (mb/1024).toFixed(1)+' GB' : Math.round(mb)+' MB';}
+function tierName(t){return t>=2160?'2160p':(t===1080?'1080p':(t>0?'720p·':'—'));}
+function tierClass(t){return t>=2160?'badge q2160':(t===1080?'badge q1080':'badge low');}
+function regionOf(m){var r=m.region||''; if(r.indexOf('韩')>=0)return '韩国'; if(r.indexOf('美')>=0)return '美国';
+  if(r) return '欧洲'; return '其他';}
+
+function regions(){
+  var seen={}, out=['全部'];
+  for(var i=0;i<DATA.length;i++){var r=regionOf(DATA[i]); if(!seen[r]){seen[r]=1; if(r!=='其他')out.push(r);}}
+  if(seen['其他'])out.push('其他');
+  return out;
+}
+function buildChips(host, list, key){
+  host.innerHTML='';
+  list.forEach(function(name){
+    var val = name==='全部'?'all':name;
+    var c = el('button','chip',esc(name));
+    c.type='button'; c.setAttribute('aria-pressed', String(state[key]===val));
+    c.onclick = function(){state[key]=val; buildChips(host,list,key); render();};
+    host.appendChild(c);
+  });
+}
+function filtered(){
+  var q = state.q.trim().toLowerCase();
+  var out = DATA.filter(function(m){
+    if(state.tier!=='all'){
+      if(state.tier==='2160' && m.tier<2160) return false;
+      if(state.tier==='1080' && m.tier!==1080) return false;
+      if(state.tier==='low' && m.tier>=1080) return false;
+    }
+    if(state.region!=='all' && regionOf(m)!==state.region) return false;
+    if(q){
+      var hay = (m.zh+' '+m.en+' '+(m.year||'')).toLowerCase();
+      if(hay.indexOf(q)<0) return false;
+    }
+    return true;
+  });
+  var k = state.sort, d = state.dir;
+  out.sort(function(a,b){
+    var x=a[k]||0, y=b[k]||0;
+    if(typeof x==='string'||typeof y==='string'){x=String(x);y=String(y);}
+    return x<y?-d:(x>y?d:0);
+  });
+  return out;
+}
+function rowHtml(m){
+  var magnet = m.magnet||'';
+  var zh = esc(m.zh||m.en||m.douban_id);
+  var en = esc(m.en||'');
+  var sub = en + ' · ' + (m.year||'—');
+  var douban = 'https://movie.douban.com/subject/'+encodeURIComponent(m.douban_id)+'/';
+  var h = '<td class="name"><div class="zh">'+zh+'</div><div class="sub">'+esc(sub)+' · <a href="'+douban+'" target="_blank" rel="noopener">豆瓣</a></div></td>';
+  h += '<td class="num rate">'+(m.rating?m.rating.toFixed(1):'—')+'</td>';
+  h += '<td class="region">'+esc(regionOf(m))+'</td>';
+  h += '<td><span class="q"><span class="'+tierClass(m.tier)+'">'+tierName(m.tier)+'</span><span class="meta">'+esc(m.kind||'')+'</span></span></td>';
+  h += '<td class="num meta">'+(m.size_mb?gb(m.size_mb):'—')+'</td>';
+  h += '<td class="num meta">'+(m.seeds?'<span class="seed">'+m.seeds+'</span>':'—')+'</td>';
+  var btns = '';
+  if(magnet){
+    btns += '<a class="btn primary" href="'+esc(magnet)+'">'+ICON_MAGNET+'磁力</a>';
+    btns += '<button type="button" class="btn copy" data-m="'+esc(magnet)+'">'+ICON_COPY+'复制</button>';
+  } else {
+    btns += '<span class="meta">—</span>';
+  }
+  h += '<td><span class="act">'+btns+'</span></td>';
+  h += '<td class="file">'+esc(m.file||'')+'</td>';
+  return h;
+}
+function render(){
+  var list = filtered();
+  var tb = document.getElementById('rows');
+  tb.innerHTML='';
+  if(!list.length){
+    var tr = el('tr');
+    var td = el('td','empty','<div class="zh">没有匹配的影片</div>换个关键词，或把画质 / 地区筛选调回「全部」');
+    td.colSpan = 8; tr.appendChild(td); tb.appendChild(tr);
+  } else {
+    var cap = Math.min(list.length, 40);
+    list.forEach(function(m,i){
+      var tr = el('tr', null, rowHtml(m));
+      tr.style.animationDelay = (i<cap? i*22 : 0)+'ms';
+      tb.appendChild(tr);
+    });
+  }
+  document.getElementById('hit').innerHTML = '命中 <b>'+list.length+'</b> / '+DATA.length+' 部';
+  document.querySelectorAll('thead th').forEach(function(th){
+    th.removeAttribute('aria-sort');
+    var b = th.querySelector('button');
+    if(b && b.getAttribute('data-sort')===state.sort){
+      th.setAttribute('aria-sort', state.dir===-1?'descending':'ascending');
+    }
+  });
+}
+document.addEventListener('click', function(e){
+  var c = e.target.closest ? e.target.closest('.copy') : null;
+  if(!c) return;
+  var text = c.getAttribute('data-m')||'';
+  function done(ok){
+    c.classList.toggle('copied', ok);
+    c.innerHTML = ICON_COPY + (ok?'已复制':'失败');
+    setTimeout(function(){c.classList.remove('copied'); c.innerHTML=ICON_COPY+'复制';}, 1600);
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){done(true);}, function(){done(false);});
+  } else {
+    var ta = document.createElement('textarea'); ta.value=text; document.body.appendChild(ta);
+    ta.select(); var ok=false; try{ok=document.execCommand('copy');}catch(_){}
+    document.body.removeChild(ta); done(ok);
+  }
+});
+document.querySelectorAll('thead th button').forEach(function(b){
+  b.addEventListener('click', function(){
+    var k = b.getAttribute('data-sort');
+    if(state.sort===k){state.dir = -state.dir;} else {state.sort=k; state.dir=-1;}
+    render();
+  });
+});
+document.getElementById('q').addEventListener('input', function(e){
+  state.q = e.target.value; render();
+});
+(function(){
+  var host = document.getElementById('tiers');
+  var vals = ['all','2160','1080','low'], names = ['全部','4K','1080p','720p及以下'];
+  host.innerHTML='';
+  vals.forEach(function(v,i){
+    var c = el('button','chip',esc(names[i])); c.type='button';
+    c.setAttribute('aria-pressed', String(state.tier===v));
+    c.onclick=function(){state.tier=v; render(); buildTier();};
+    host.appendChild(c);
+  });
+  window.buildTier = function(){
+    var cs = host.querySelectorAll('.chip');
+    vals.forEach(function(v,i){cs[i].setAttribute('aria-pressed', String(state.tier===v));});
+  };
+})();
+buildChips(document.getElementById('regions'), regions(), 'region');
+render();
+</script>
+</body>
+</html>

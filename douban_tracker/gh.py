@@ -90,12 +90,16 @@ def pull_gh_torrents(cfg: Config, dest_dir: Path) -> dict[str, Any]:
         if item.get("type") != "blob" or not item.get("path", "").startswith("torrents/"):
             continue
         rel = item["path"][len("torrents/"):]
-        if "/" in rel or rel in ("manifest.json", "index.txt"):
+        if "/" in rel or rel == "index.txt":
             continue
         br = requests.get(f"https://api.github.com/repos/{repo}/git/blobs/{item['sha']}",
                           headers=headers, timeout=30)
         br.raise_for_status()
         raw = base64.b64decode(br.json().get("content") or "")
+        if rel == "manifest.json":
+            cfg.state_dir().mkdir(parents=True, exist_ok=True)
+            (cfg.state_dir() / "gh_manifest.json").write_bytes(raw)
+            continue
         out = dest_dir / Path(rel).name
         out.write_bytes(raw)
         copied.append(str(out))

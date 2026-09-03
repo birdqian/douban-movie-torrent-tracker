@@ -25,5 +25,6 @@ fi
   "$PY" -m douban_tracker run --limit 40 2>&1
   echo "---- pull gh artifacts ----"
   "$PY" -m douban_tracker pull-gh 2>&1 || echo "pull-gh failed(忽略)"
+  "$PY" -m douban_tracker report 2>&1 | tail -1 || echo "report failed(忽略)"
 } >> "$LOG" 2>&1
 echo "done"

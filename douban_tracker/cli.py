@@ -31,6 +31,9 @@ def main(argv=None):
 
     p_seed = sub.add_parser("seed", help="把 data/watchlist.json 回灌进本地状态库(无网络)")
 
+    p_rep = sub.add_parser("report", help="生成 torrent 片单 HTML(movies/watch/index.html)")
+    p_rep.add_argument("--out", default=None, help="输出路径, 默认 movies/watch/index.html")
+
     p_gh = sub.add_parser("gh-resolve", help="CI: 用 watchlist 播种并海外解析下载")
     p_gh.add_argument("--limit", type=int, default=250)
     p_gh.add_argument("--out", default="out")
@@ -71,6 +74,12 @@ def main(argv=None):
                     json.dumps([m.get("torrent") for m in manifest if m.get("torrent")],
                                ensure_ascii=False, indent=1), encoding="utf-8")
             print(json.dumps(out, ensure_ascii=False, indent=1))
+        elif args.cmd == "report":
+            from pathlib import Path as _P
+            from .report import generate_report
+            out = _P(args.out) if args.out else cfg.resolve_path(cfg.get("torrent.download_dir", "movies/watch")) / "index.html"
+            p2 = generate_report(cfg, pl.store, out)
+            print(json.dumps({"report": str(p2)}, ensure_ascii=False))
         elif args.cmd == "seed":
             from .watchlist import load_watchlist
             docs = load_watchlist(cfg.state_dir())

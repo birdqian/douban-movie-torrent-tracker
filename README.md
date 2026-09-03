@@ -59,6 +59,7 @@ ls movies/watch/            # 看抓到的 .torrent / .magnet
 - `.github/workflows/collect.yml` —— 每天 UTC 01:11 在 Actions 上跑豆瓣采集（豆瓣对 Actions 出口可达），
   增量更新 `data/watchlist.json` 并由 dmt-bot 自动提交回 main；**即使本机不开机，追踪也持续进行**。
 - 同步到本地：`git pull` 后执行 `python -m douban_tracker seed` 把 watchlist 回灌本地库。
+- **片单报告**：`python -m douban_tracker report` 在监视目录生成 `movies/watch/index.html`（深色、可搜索/按画质与地区筛选/排序/一键复制磁力，单文件离线可用）；每次本地定时任务后自动重建。
 
 - `.github/workflows/nightly.yml` —— 每天 UTC 03:23 在 Actions 海外出口解析并下载
   真实 .torrent（yts.mx API + 1337x + EZTV），结果强推 `torrents` 分支；
