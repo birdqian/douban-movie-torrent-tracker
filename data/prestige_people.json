@@ -1,6 +1,6 @@
 {
  "version": 4,
- "count": 49,
+ "count": 50,
  "people": [
   {
    "name": "巴勃罗·贝格尔",
@@ -442,6 +442,15 @@
    "film_year": 2026,
    "douban_rating": 7.6,
    "rt_score": 96
+  },
+  {
+   "name": "西蒙·柯蒂斯",
+   "via": "crew",
+   "film_zh": "唐顿庄园",
+   "film_en": "3：盛世终章 Downton Abbey: The Grand Finale",
+   "film_year": 2025,
+   "douban_rating": 8.6,
+   "rt_score": 92
   }
  ]
 }
