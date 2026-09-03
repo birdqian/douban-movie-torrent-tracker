@@ -20,15 +20,7 @@ def build_pass(store: Any, rt: Any, *, douban_rating_min: float = 7.0,
         if net_fail >= 3:
             log.warning("rt 连续网络失败, 本轮跳过其余")
             break
-        try:
-            sc = rt.score(m.get("en_title") or "", m.get("year"))
-        except Exception as e:
-            log.warning("rt score error %s: %s", m.get("zh_title"), e)
-            net_fail += 1
-            if net_fail >= 3:
-                log.warning("rt 连续网络失败, 本轮跳过其余")
-                break
-            continue
+        sc = rt.score(m.get("en_title") or "", m.get("year"))
         if sc is None:
             checked += 1  # 查无(条目不存在/无分数): 记为已检查, 防止反复重查
             store.add_prestige_film(m, None)
