@@ -33,7 +33,8 @@ jobs:
           set -e
           git config user.name "dmt-bot"
           git config user.email "actions@users.noreply.github.com"
-          git checkout --orphan torrents 2>/dev/null || git switch --orphan torrents
+          git checkout --orphan torrents
+          git rm -rf --cached -q . || true
           rm -rf torrents
           mkdir -p torrents
           cp -r out/. torrents/ 2>/dev/null || true
