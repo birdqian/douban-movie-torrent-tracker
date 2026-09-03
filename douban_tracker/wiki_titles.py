@@ -50,12 +50,12 @@ def en_title_for(zh: str, year: int | None, sess: requests.Session, timeout: int
     return None
 
 
-def enrich_store(store: Any, limit: int = 150, delay: float = 0.7) -> dict[str, int]:
+def enrich_store(store: Any, limit: int = 250, delay: float = 0.7) -> dict[str, int]:
     """给缺英文名(空或非拉丁文, 如谚文/西里尔)的 wanted 电影补 en_title, 返回统计."""
     from .titles import is_latin_text
     allrows = store.conn.execute(
         "select douban_id, zh_title, en_title, year from movies "
-        "where wanted=1").fetchall()
+        "where wanted=1 order by rating desc").fetchall()
     rows = [(str(m), z, y) for m, z, e, y in allrows if not is_latin_text(e or "")][:limit]
     sess = requests.Session()
     got = miss = 0

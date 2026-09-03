@@ -53,7 +53,7 @@ def gh_collect() -> dict[str, Any]:
         # 维基百科补英文名(海外出口可达; 韩剧/欧陆片的中文名 -> 英文名)
         try:
             from .wiki_titles import enrich_store
-            col["wiki_en"] = enrich_store(pl.store, limit=150)
+            col["wiki_en"] = enrich_store(pl.store, limit=250)
         except Exception as e:
             col["wiki_en"] = {"error": str(e)[:120]}
         exp = export_watchlist(pl.store, cfg.state_dir())
