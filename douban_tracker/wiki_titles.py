@@ -44,7 +44,7 @@ def en_title_for(zh: str, year: int | None, sess: requests.Session, timeout: int
         title = p.get("title", "")
         if zh_key and not title.startswith(zh_key):
             continue
-        en = next((l.get("title") for l in p.get("langlinks", []) if l.get("lang") == "en"), None)
+        en = next(((l.get("title") or l.get("*")) for l in p.get("langlinks", []) if l.get("lang") == "en"), None)
         if en:
             return _clean(en)
     return None
