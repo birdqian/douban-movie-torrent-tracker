@@ -121,7 +121,7 @@ class Pipeline:
         return done
 
     # ---------- 解析与下载 ----------
-    def resolve_and_download(self, *, limit: int = 30, force_recheck_hours: int = 48,
+    def resolve_and_download(self, *, limit: int = 30, force: bool = False,
                              env: str = "local") -> dict[str, Any]:
         from .downloader import download_candidate
         from .resolve import pick_best, query_titles
@@ -131,12 +131,13 @@ class Pipeline:
         tcfg = self.cfg["torrent"]
         out_dir = self.cfg.resolve_path(tcfg.get("download_dir", "downloads/watch"))
         watch_dir = (self.cfg.resolve_path(self.cfg.get("watch_dir")) if self.cfg.get("watch_dir") else None)
-        prefer_q = tcfg.get("prefer_qualities") or ["1080p", "2160p", "720p"]
+        prefer_q = tcfg.get("prefer_qualities") or ["2160p", "1080p", "720p", "480p"]
         prefer_t = tcfg.get("prefer_types") or []
         min_seeds = int(tcfg.get("min_seeds", 1))
+        max_size_gb = float(tcfg.get("max_size_gb", 20))
         import datetime as _dt
         now = _dt.datetime.now(_dt.timezone.utc)
-        movies = self.store.movies(wanted_only=True, with_torrent=False)
+        movies = self.store.movies(wanted_only=True) if force else self.store.movies(wanted_only=True, with_torrent=False)
         movies.sort(key=lambda m: ((m.get("year") or 0), (m.get("rating") or 0)), reverse=True)
         matched, downloaded = 0, 0
         for movie in movies[:limit]:
@@ -144,7 +145,7 @@ class Pipeline:
             if not titles:
                 continue
             cands = reg.collect(titles, movie.get("year"), None)
-            best = pick_best(cands, movie, prefer_q, prefer_t, min_seeds)
+            best = pick_best(cands, movie, prefer_q, prefer_t, min_seeds, max_size_gb)
             if not best:
                 log.info("no torrent for %s %s", movie["douban_id"], movie.get("zh_title"))
                 continue

@@ -20,6 +20,7 @@ def main(argv=None):
 
     p_res = sub.add_parser("resolve", help="对未命中电影解析+下载 torrent")
     p_res.add_argument("--limit", type=int, default=30)
+    p_res.add_argument("--force", action="store_true", help="忽略已有记录按新规则重新选择")
     p_res.add_argument("--gh", action="store_true", help="GitHub Actions 环境(启用海外源)")
     p_res.add_argument("--out", default=None)
 
@@ -57,7 +58,7 @@ def main(argv=None):
                              ensure_ascii=False, indent=1))
         elif args.cmd == "resolve":
             env = "gh" if args.gh else "local"
-            out = pl.resolve_and_download(limit=args.limit, env=env)
+            out = pl.resolve_and_download(limit=args.limit, force=args.force, env=env)
             if args.out:
                 from .watchlist import load_watchlist
                 manifest = load_watchlist(cfg.state_dir())

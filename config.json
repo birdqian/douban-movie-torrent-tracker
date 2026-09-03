@@ -1,13 +1,42 @@
 {
   "douban": {
-    "min_rating": 8.0,
-    "hot_tags": ["美国", "韩国", "欧洲"],
+    "min_rating": 8,
+    "hot_tags": [
+      "美国",
+      "韩国",
+      "欧洲"
+    ],
     "extra_hot_tags": [],
     "list_pages_per_tag": 6,
     "recent_sweep": {
       "enabled": true,
-      "countries": ["美国", "韩国", "英国", "法国", "德国", "意大利", "西班牙", "俄罗斯", "瑞典", "丹麦", "荷兰", "波兰", "挪威", "芬兰", "瑞士", "比利时", "奥地利", "葡萄牙", "希腊", "爱尔兰", "捷克", "乌克兰", "土耳其", "冰岛"],
-      "min_rating": 8.0,
+      "countries": [
+        "美国",
+        "韩国",
+        "英国",
+        "法国",
+        "德国",
+        "意大利",
+        "西班牙",
+        "俄罗斯",
+        "瑞典",
+        "丹麦",
+        "荷兰",
+        "波兰",
+        "挪威",
+        "芬兰",
+        "瑞士",
+        "比利时",
+        "奥地利",
+        "葡萄牙",
+        "希腊",
+        "爱尔兰",
+        "捷克",
+        "乌克兰",
+        "土耳其",
+        "冰岛"
+      ],
+      "min_rating": 8,
       "max_pages": 1
     },
     "request_delay": 1.2,
@@ -17,16 +46,43 @@
   "tmdb_api_key": "",
   "torrent": {
     "min_seeds": 1,
-    "prefer_qualities": ["1080p", "2160p", "720p"],
-    "prefer_types": ["bluray", "web", "hdr"],
+    "prefer_qualities": [
+      "2160p",
+      "1080p",
+      "720p",
+      "480p"
+    ],
+    "prefer_types": [
+      "bluray",
+      "web",
+      "hdr"
+    ],
     "download_dir": "downloads/watch",
     "save_magnets_as_files": true,
     "sources": {
-      "yts":   { "enabled": true,  "mode": "ajax", "base": "https://yts.rs" },
-      "eztv":  { "enabled": true,  "mode": "api",  "base": "https://eztvx.to" },
-      "l337x": { "enabled": false, "mode": "html", "base": "https://1337x.to" },
-      "piratebay": { "enabled": false, "mode": "html", "base": "", "mirrors": [] }
-    }
+      "yts": {
+        "enabled": true,
+        "mode": "ajax",
+        "base": "https://yts.rs"
+      },
+      "eztv": {
+        "enabled": true,
+        "mode": "api",
+        "base": "https://eztvx.to"
+      },
+      "l337x": {
+        "enabled": false,
+        "mode": "html",
+        "base": "https://1337x.to"
+      },
+      "piratebay": {
+        "enabled": false,
+        "mode": "html",
+        "base": "",
+        "mirrors": []
+      }
+    },
+    "max_size_gb": 20
   },
   "state_dir": "data",
   "watch_dir": "",

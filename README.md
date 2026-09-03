@@ -77,8 +77,10 @@ ls downloads/watch/            # 看抓到的 .torrent / .magnet
 
 - 豆瓣 subject_abstract 标题形如 `奥德赛 The Odyssey (2026)`：中文名 + 原文名 + 年份；
   原文为拉丁字母时直接作为搜索词；韩文/俄文等需要 TMDB key 换英文名（否则该片只追踪不抓取）。
-- 年份做硬约束（±2 年），避免同名词张冠李戴；选片优先 1080p→2160p→720p、bluray→web、
-  种子数、体积。
+- 年份做硬约束（±2 年），避免同名词张冠李戴；
+- **选片规则：在体积 ≤ `torrent.max_size_gb`（默认 20 GB）的候选中选分辨率最高者**
+  （2160p→1080p→720p…），同分辨率再比 bluray/web 与种子数；体积未知者仅作兜底；
+  更新配置后用 `resolve --force`（本地）或触发 nightly（CI）重选。
 - yts.mx 在中国大陆不可达：本地自动降级为 `.magnet`（含标准公共 trackers），
   真实 `.torrent` 由 nightly Actions 补抓后 `pull-gh` 取回。
 
