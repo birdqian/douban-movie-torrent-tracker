@@ -81,8 +81,12 @@ ls downloads/watch/            # 看抓到的 .torrent / .magnet
 - **选片规则：在体积 ≤ `torrent.max_size_gb`（默认 20 GB）的候选中选分辨率最高者**
   （2160p→1080p→720p…），同分辨率再比 bluray/web 与种子数；体积未知者仅作兜底；
   更新配置后用 `resolve --force`（本地）或触发 nightly（CI）重选。
-- yts.mx 在中国大陆不可达：本地自动降级为 `.magnet`（含标准公共 trackers），
-  真实 `.torrent` 由 nightly Actions 补抓后 `pull-gh` 取回。
+- **当前网络现实**（可按环境改 `config.json` 的 sources）：
+  - 本地(中国大陆)：豆瓣 ✓、yts.rs ✓（搜索+元数据）、eztvx ✓；yts.mx/1337x/TPB 直连不通。
+  - GitHub Actions(海外)：douban ✓、yts.rs ✓、thepiratebay.org ✓；yts.mx 文件域名 DNS 解析失败、
+    1337x/eztvx 被 Cloudflare 拦(403)。
+  - 因此两侧目前主要产出 `.magnet`（含 info-hash + 公共 trackers，任何客户端可加）；
+    `.torrent` 文件直链在任一侧可达时（如换镜像/代理）会自动优先保存。
 
 ## 目录
 
