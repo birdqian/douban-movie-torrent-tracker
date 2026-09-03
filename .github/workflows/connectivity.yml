@@ -17,6 +17,8 @@ jobs:
           probe eztvx         'https://eztvx.to/'
           probe piratebay     'https://thepiratebay.org/search.php?q=test'
           probe github-api    'https://api.github.com'
+          echo '--- wikipedia zh->en bridge ---'
+          curl -sS -m 15 -A "dmt-tracker/1.0" "https://zh.wikipedia.org/w/api.php?action=query&format=json&generator=search&gsrlimit=3&gsrsearch=%E5%AF%84%E7%94%9F%E8%99%AB%202019%20%E7%94%B5%E5%BD%B1&prop=langlinks%7Cpageprops&lllang=en&ppprop=wikibase_item%7Cdisambiguation" | head -c 600; echo
           echo '--- douban subject HTML (US egress) ---'
           UA2='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124.0 Safari/537.36'
           for ID in 27010768 25986180 1300299; do
