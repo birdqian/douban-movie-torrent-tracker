@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-09-03T09:54:49+00:00",
+ "updated_at": "2026-09-03T10:04:45+00:00",
  "count": 23,
  "movies": [
   {
@@ -21,10 +21,10 @@
    "douban_url": "https://movie.douban.com/subject/35305937/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -49,10 +49,10 @@
    "douban_url": "https://movie.douban.com/subject/30484534/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -74,10 +74,10 @@
    "douban_url": "https://movie.douban.com/subject/36203950/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -101,10 +101,10 @@
    "douban_url": "https://movie.douban.com/subject/37116612/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -128,10 +128,10 @@
    "douban_url": "https://movie.douban.com/subject/35712804/",
    "wanted": 1,
    "needs_title": 1,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -157,10 +157,10 @@
    "douban_url": "https://movie.douban.com/subject/35593344/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -186,10 +186,10 @@
    "douban_url": "https://movie.douban.com/subject/35689244/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -211,10 +211,10 @@
    "douban_url": "https://movie.douban.com/subject/36362823/",
    "wanted": 1,
    "needs_title": 1,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -239,10 +239,10 @@
    "douban_url": "https://movie.douban.com/subject/35902364/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -269,10 +269,10 @@
    "douban_url": "https://movie.douban.com/subject/24733428/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -296,10 +296,10 @@
    "douban_url": "https://movie.douban.com/subject/35223806/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -326,10 +326,10 @@
    "douban_url": "https://movie.douban.com/subject/36808876/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -356,10 +356,10 @@
    "douban_url": "https://movie.douban.com/subject/35010610/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -383,10 +383,10 @@
    "douban_url": "https://movie.douban.com/subject/35360564/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:27+00:00",
-   "last_seen": "2026-09-03T09:50:27+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:27+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -410,10 +410,10 @@
    "douban_url": "https://movie.douban.com/subject/35700733/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:28+00:00",
-   "last_seen": "2026-09-03T09:50:28+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:28+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -437,10 +437,10 @@
    "douban_url": "https://movie.douban.com/subject/35451044/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:28+00:00",
-   "last_seen": "2026-09-03T09:50:28+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:28+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -466,10 +466,10 @@
    "douban_url": "https://movie.douban.com/subject/34952486/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:28+00:00",
-   "last_seen": "2026-09-03T09:50:28+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:28+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -498,10 +498,10 @@
    "douban_url": "https://movie.douban.com/subject/26817136/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:28+00:00",
-   "last_seen": "2026-09-03T09:50:28+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:28+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -521,10 +521,10 @@
    "douban_url": "https://movie.douban.com/subject/1920141/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:28+00:00",
-   "last_seen": "2026-09-03T09:50:28+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:28+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -546,10 +546,10 @@
    "douban_url": "https://movie.douban.com/subject/35266932/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:28+00:00",
-   "last_seen": "2026-09-03T09:50:28+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:28+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -575,10 +575,10 @@
    "douban_url": "https://movie.douban.com/subject/35579911/",
    "wanted": 1,
    "needs_title": 1,
-   "first_seen": "2026-09-03T09:50:28+00:00",
-   "last_seen": "2026-09-03T09:50:28+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:28+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -607,10 +607,10 @@
    "douban_url": "https://movie.douban.com/subject/36238849/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:28+00:00",
-   "last_seen": "2026-09-03T09:50:28+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:28+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   },
   {
@@ -634,10 +634,10 @@
    "douban_url": "https://movie.douban.com/subject/34982759/",
    "wanted": 1,
    "needs_title": 0,
-   "first_seen": "2026-09-03T09:50:28+00:00",
-   "last_seen": "2026-09-03T09:50:28+00:00",
+   "first_seen": "2026-09-03T09:56:57+00:00",
+   "last_seen": "2026-09-03T09:56:57+00:00",
    "torrent_json": null,
-   "updated_at": "2026-09-03T09:50:28+00:00",
+   "updated_at": "2026-09-03T09:56:57+00:00",
    "torrent": null
   }
  ]
