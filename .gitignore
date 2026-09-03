@@ -8,3 +8,4 @@ movies/
 out/
 .DS_Store
 .env
+data/.gh_token

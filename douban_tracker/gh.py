@@ -49,6 +49,10 @@ def _gh_token() -> str:
         except Exception:
             tok = ""
     if not tok:
+        p = Path(__file__).resolve().parent.parent / "data" / ".gh_token"
+        if p.exists():
+            tok = p.read_text(encoding="utf-8").strip()
+    if not tok:
         raise RuntimeError("需要 GH_TOKEN 或已登录的 gh CLI 才能 pull-gh")
     return tok
 
