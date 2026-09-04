@@ -123,7 +123,8 @@ class Pipeline:
                     inserted += 1
             except Exception as e:
                 log.warning("upsert fail %s: %s", d["douban_id"], e)
-        # 名望复活: 之前因评分/年份落选的老条目, 若主创命中名望库则复活(库内已有演员表, 零网络)
+        # 名望复活: 之前因评分落选的条目, 若主创命中名望库则复活(库内已有演员表, 零网络).
+        # 年份守卫: min_year 之前被降级的老片不复活(用户要求 2020 前不进排序).
         revived = 0
         if any(m.get("channel_pedigree") for m in seen_raw.values()):
             known_rows = {r["douban_id"]: r for r in self.store.movies(wanted_only=False)}
@@ -132,6 +133,9 @@ class Pipeline:
                     continue
                 row = known_rows.get(sid)
                 if not row or row.get("wanted"):
+                    continue
+                yr = row.get("year")
+                if yr and self.min_year and int(yr) < self.min_year:
                     continue
                 ph = prestige_hit(self.store, row.get("directors") or [], row.get("actors") or [])
                 if ph:
