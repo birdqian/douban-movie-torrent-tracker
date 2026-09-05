@@ -47,4 +47,6 @@ sync_code() {
   "$PY" -m douban_tracker pull-gh 2>&1 || echo "pull-gh failed(忽略)"
   "$PY" -m douban_tracker report 2>&1 | tail -1 || echo "report failed(忽略)"
 } >> "$LOG" 2>&1
+# 成功标记: 供看门狗判断"是否超时未跑", 触发错过补跑
+touch data/.last_run_ok
 echo "done"
