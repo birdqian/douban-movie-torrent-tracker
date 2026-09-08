@@ -1,6 +1,6 @@
 {
  "version": 4,
- "count": 50,
+ "count": 51,
  "people": [
   {
    "name": "巴勃罗·贝格尔",
@@ -451,6 +451,15 @@
    "film_year": 2025,
    "douban_rating": 8.6,
    "rt_score": 92
+  },
+  {
+   "name": "德斯汀·丹尼尔·克雷顿",
+   "via": "crew",
+   "film_zh": "蜘蛛侠",
+   "film_en": "：崭新之日 Spider-Man: Brand New Day",
+   "film_year": 2026,
+   "douban_rating": 7.8,
+   "rt_score": 90
   }
  ]
 }
