@@ -1,6 +1,6 @@
 {
  "version": 4,
- "count": 51,
+ "count": 56,
  "people": [
   {
    "name": "巴勃罗·贝格尔",
@@ -460,6 +460,51 @@
    "film_year": 2026,
    "douban_rating": 7.8,
    "rt_score": 90
+  },
+  {
+   "name": "凯尔西·曼",
+   "via": "crew",
+   "film_zh": "头脑特工队",
+   "film_en": "2 Inside Out 2",
+   "film_year": 2024,
+   "douban_rating": 8.4,
+   "rt_score": 91
+  },
+  {
+   "name": "艾米·波勒",
+   "via": "crew",
+   "film_zh": "头脑特工队",
+   "film_en": "2 Inside Out 2",
+   "film_year": 2024,
+   "douban_rating": 8.4,
+   "rt_score": 91
+  },
+  {
+   "name": "玛雅·霍克",
+   "via": "crew",
+   "film_zh": "头脑特工队",
+   "film_en": "2 Inside Out 2",
+   "film_year": 2024,
+   "douban_rating": 8.4,
+   "rt_score": 91
+  },
+  {
+   "name": "肯辛顿·托尔曼",
+   "via": "crew",
+   "film_zh": "头脑特工队",
+   "film_en": "2 Inside Out 2",
+   "film_year": 2024,
+   "douban_rating": 8.4,
+   "rt_score": 91
+  },
+  {
+   "name": "莉萨·拉皮拉",
+   "via": "crew",
+   "film_zh": "头脑特工队",
+   "film_en": "2 Inside Out 2",
+   "film_year": 2024,
+   "douban_rating": 8.4,
+   "rt_score": 91
   }
  ]
 }
