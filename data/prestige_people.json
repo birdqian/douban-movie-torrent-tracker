@@ -1,6 +1,6 @@
 {
  "version": 4,
- "count": 56,
+ "count": 62,
  "people": [
   {
    "name": "巴勃罗·贝格尔",
@@ -505,6 +505,60 @@
    "film_year": 2024,
    "douban_rating": 8.4,
    "rt_score": 91
+  },
+  {
+   "name": "哈维尔·安布罗希",
+   "via": "crew",
+   "film_zh": "黑球",
+   "film_en": "La bola negra",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 90
+  },
+  {
+   "name": "哈维尔·卡尔沃",
+   "via": "crew",
+   "film_zh": "黑球",
+   "film_en": "La bola negra",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 90
+  },
+  {
+   "name": "吉塔里卡·德拉富恩特",
+   "via": "crew",
+   "film_zh": "黑球",
+   "film_en": "La bola negra",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 90
+  },
+  {
+   "name": "米格尔·贝尔纳尔德阿尤",
+   "via": "crew",
+   "film_zh": "黑球",
+   "film_en": "La bola negra",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 90
+  },
+  {
+   "name": "米洛·基菲斯",
+   "via": "crew",
+   "film_zh": "黑球",
+   "film_en": "La bola negra",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 90
+  },
+  {
+   "name": "卡洛斯·冈萨雷斯",
+   "via": "crew",
+   "film_zh": "黑球",
+   "film_en": "La bola negra",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 90
   }
  ]
 }
