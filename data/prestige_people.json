@@ -1,6 +1,6 @@
 {
  "version": 4,
- "count": 62,
+ "count": 67,
  "people": [
   {
    "name": "巴勃罗·贝格尔",
@@ -559,6 +559,51 @@
    "film_year": 2026,
    "douban_rating": 8.3,
    "rt_score": 90
+  },
+  {
+   "name": "李沧东",
+   "via": "crew",
+   "film_zh": "可能的爱情",
+   "film_en": "Possible Love",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 100
+  },
+  {
+   "name": "全度妍",
+   "via": "crew",
+   "film_zh": "可能的爱情",
+   "film_en": "Possible Love",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 100
+  },
+  {
+   "name": "薛景求",
+   "via": "crew",
+   "film_zh": "可能的爱情",
+   "film_en": "Possible Love",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 100
+  },
+  {
+   "name": "赵寅成",
+   "via": "crew",
+   "film_zh": "可能的爱情",
+   "film_en": "Possible Love",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 100
+  },
+  {
+   "name": "赵汝贞",
+   "via": "crew",
+   "film_zh": "可能的爱情",
+   "film_en": "Possible Love",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 100
   }
  ]
 }
