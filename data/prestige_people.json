@@ -1,6 +1,6 @@
 {
  "version": 4,
- "count": 67,
+ "count": 72,
  "people": [
   {
    "name": "巴勃罗·贝格尔",
@@ -604,6 +604,51 @@
    "film_year": 2026,
    "douban_rating": 8.3,
    "rt_score": 100
+  },
+  {
+   "name": "伍思薇",
+   "via": "crew",
+   "film_zh": "真心半解",
+   "film_en": "The Half of It",
+   "film_year": 2020,
+   "douban_rating": 8.1,
+   "rt_score": 97
+  },
+  {
+   "name": "莉娅·刘易斯",
+   "via": "crew",
+   "film_zh": "真心半解",
+   "film_en": "The Half of It",
+   "film_year": 2020,
+   "douban_rating": 8.1,
+   "rt_score": 97
+  },
+  {
+   "name": "丹尼尔·迪默",
+   "via": "crew",
+   "film_zh": "真心半解",
+   "film_en": "The Half of It",
+   "film_year": 2020,
+   "douban_rating": 8.1,
+   "rt_score": 97
+  },
+  {
+   "name": "艾丽克西斯·勒梅尔",
+   "via": "crew",
+   "film_zh": "真心半解",
+   "film_en": "The Half of It",
+   "film_year": 2020,
+   "douban_rating": 8.1,
+   "rt_score": 97
+  },
+  {
+   "name": "沃尔夫冈·诺沃格拉茨",
+   "via": "crew",
+   "film_zh": "真心半解",
+   "film_en": "The Half of It",
+   "film_year": 2020,
+   "douban_rating": 8.1,
+   "rt_score": 97
   }
  ]
 }
