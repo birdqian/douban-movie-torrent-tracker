@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-04",
+  "checked": "2026-12-04",
+  "note": "2026-12-04 整理的补充片单，并非每周精选。播放权限因地区而异。",
+  "films": [
+    {
+      "title": "准备好了没2",
+      "original": "Ready or Not 2: Here I Come",
+      "year": 2026,
+      "director": "Matt Bettinelli-Olpin、Tyler Gillett",
+      "cast": "Samara Weaving、Kathryn Newton",
+      "summary": "幸存者再次被卷入致命游戏。",
+      "recommendation": "生存压力和黑色幽默并存，适合想看紧张娱乐片时选择。",
+      "status": "已上线；Hulu 订阅，地区限制",
+      "url": "https://www.hulu.com/movie/30e4c038-d7be-4e17-b19c-77aeed3fbd92",
+      "provider": "Hulu"
+    },
+    {
+      "title": "浴血黑帮：不朽之人",
+      "original": "Peaky Blinders: The Immortal Man",
+      "year": 2026,
+      "director": "Tom Harper",
+      "cast": "Cillian Murphy、Rebecca Ferguson、Barry Keoghan",
+      "summary": "二战期间，汤米·谢尔比重返伯明翰，保护家人。",
+      "recommendation": "犯罪人物与战争背景交织；看过剧集更有代入感。",
+      "status": "已上线；Netflix 订阅，地区限制",
+      "url": "https://www.netflix.com/title/81319485",
+      "provider": "Netflix"
+    },
+    {
+      "title": "家弑服务",
+      "original": "The Housemaid",
+      "year": 2025,
+      "director": "Paul Feig",
+      "cast": "Sydney Sweeney、Amanda Seyfried",
+      "summary": "一名住家女佣发现雇主家庭隐藏着危险秘密。",
+      "recommendation": "家庭关系与权力博弈不断变化，适合喜欢心理悬念的观众。",
+      "status": "已上线；HBO Max，地区限制",
+      "url": "https://www.hbomax.com/movie/807ab982-2ba2-490f-8170-b5f0f7b9a61e",
+      "provider": "HBO Max"
+    },
+    {
+      "title": "诗人",
+      "original": "A Poet",
+      "year": 2025,
+      "director": "Simón Mesa Soto",
+      "cast": "Ubeimar Rios、Rebeca Andrade",
+      "summary": "一位失意诗人在指导年轻学生的过程中面对自己的理想与现实。",
+      "recommendation": "哥伦比亚黑色喜剧，人物关系中的荒诞与悲伤值得细品。",
+      "status": "已上线；MUBI 部分地区订阅",
+      "url": "https://mubi.com/es/ar/films/a-poet-2025",
+      "provider": "MUBI"
+    },
+    {
+      "title": "嗜人之夜",
+      "original": "The Night Comes for Us",
+      "year": 2018,
+      "director": "提莫·塔哈亚托",
+      "cast": "Joe Taslim、Iko Uwais",
+      "summary": "一名杀手救下女孩后，遭到犯罪组织追杀。",
+      "recommendation": "近身搏斗密集，适合喜欢《突袭》动作风格的观众；暴力场面强烈。",
+      "status": "已上线；Netflix 订阅，地区限制",
+      "url": "https://www.netflix.com/title/80148162",
+      "provider": "Netflix"
+    },
+    {
+      "title": "爆头",
+      "original": "Headshot",
+      "year": 2016,
+      "director": "提莫·塔哈亚托、奇莫·斯坦波尔",
+      "cast": "Iko Uwais、Chelsea Islan",
+      "summary": "一名昏迷后苏醒的男子逐渐想起暴力过去，自己和医生陷入危险。",
+      "recommendation": "强调身体对抗与近身格斗，动作风格直接凌厉。",
+      "status": "已上线；Netflix 订阅，地区限制",
+      "url": "https://www.netflix.com/title/80109145",
+      "provider": "Netflix"
+    },
+    {
+      "title": "寄生虫",
+      "original": "Parasite",
+      "year": 2019,
+      "director": "奉俊昊",
+      "cast": "宋康昊、李善均、赵汝贞",
+      "summary": "贫困家庭的成员逐一进入富裕人家工作。",
+      "recommendation": "悬念、黑色幽默和社会观察结合，适合拓宽犯罪惊悚之外的观影口味。",
+      "status": "已发行；Netflix 部分地区提供",
+      "url": "https://www.netflix.com/title/81221938",
+      "provider": "Netflix"
+    },
+    {
+      "title": "最后的维京人",
+      "original": "The Last Viking",
+      "year": 2025,
+      "director": "Anders Thomas Jensen",
+      "cast": "Mads Mikkelsen、Nikolaj Lie Kaas",
+      "summary": "劫匪出狱后寻找赃款，却发现弟弟忘记了藏匿地点。",
+      "recommendation": "北欧犯罪故事与黑色幽默结合，人物关系比动作场面更突出。",
+      "status": "已发行；观看渠道及地区待确认",
+      "url": "https://www.thelastviking.film/",
+      "provider": "影片官网（查询渠道）"
+    }
+  ],
+  "kind": "collection"
+}

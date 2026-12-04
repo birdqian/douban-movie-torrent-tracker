@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>豆瓣高分电影 · torrent 片单</title>
+<title>我的私人电影库</title>
 <style>
   /* 深色影院风 — 放映室暖黑 + 灯箱琥珀. 离线单文件, 字体用系统 CJK 栈(自托管中文字体体积不可行). */
   :root{
@@ -120,13 +120,29 @@
     tbody td.name{padding-top:8px}
     .name .sub{max-width:100%}
   }
+  .library-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+  .library-tools label{color:var(--tint)} .library-tools select,.watch-status{background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:7px;padding:6px;font:inherit}
+  .library-tools .note{width:100%;color:var(--dim);font-size:.85rem;margin:0}
+  .weekly{margin:28px 0 38px;border-top:1px solid var(--line);padding-top:20px}
+  .weekly h2{font-size:1.35rem;margin:0 0 6px}.weekly p{margin:5px 0;color:var(--tint)}
+  .weekly details{border-bottom:1px solid var(--line);padding:12px 0}.weekly summary{cursor:pointer;color:var(--amber)}
+  .weekly article{padding:15px 0;border-bottom:1px solid var(--line)}.weekly h3{margin:0;font-size:1.05rem}
+  .weekly a{color:var(--amber);text-underline-offset:3px}.weekly .note{font-size:.85rem;color:var(--dim)}
 </style>
 </head>
 <body>
 <main>
-  <h1>豆瓣高分电影 · torrent 片单</h1>
+  <h1>我的私人电影库</h1>
   <p class="stats">共 <b>__TOTAL__</b> 部已就绪<span class="dot">·</span>4K <b>__N4K__</b> 部<span class="dot">·</span>1080p <b>__N1080__</b> 部<span class="dot">·</span>更新于 __GENERATED__</p>
 
+  <nav aria-label="页面导航"><a href="#original" style="color:var(--amber)">原有片单</a> · <a href="#weekly" style="color:var(--amber)">全球电影精选</a></nav>
+  <div class="library-tools">
+    <label>观影状态 <select id="status-filter"><option value="all">全部</option><option value="unmarked">未标记</option><option>想看</option><option>已看</option><option>喜欢</option><option>一般</option><option>不喜欢</option></select></label>
+    <label>年份 <select id="year-filter"><option value="all">全部</option></select></label>
+    <button class="btn" id="export-status" type="button">导出观影记录</button><label class="btn">导入记录<input id="import-status" type="file" accept="application/json,.json" hidden></label>
+    <p class="note" id="storage-note">记录保存在当前浏览器；更换浏览器或清除数据前请导出备份。</p>
+  </div>
+  <h2 id="original">豆瓣高分 · 原有片单</h2>
   <div class="controls">
     <div class="search">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
@@ -153,6 +169,7 @@
     </table>
   </div>
 
+  <section class="weekly" id="weekly"><h2>全球电影精选</h2><p class="note">往期精选与正版观看渠道；播放权限因地区而异。</p><div id="editions"></div></section>
   <footer>
     由 douban-movie-torrent-tracker 自动生成<span class="dot">·</span>数据 = 本地库 ∪ GitHub torrents 分支
     <br>本页只包含 .torrent/磁力元数据；下载与分享请遵守你所在地区的版权法规。
@@ -161,6 +178,41 @@
 
 <script>
 var DATA = __DATA__;
+var WEEKLY = __WEEKLY__;
+var STORAGE_KEY='dmt-private-library-v1', records={};
+try { records=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}'); if(!records || Array.isArray(records) || typeof records!=='object') records={}; }
+catch(e){records={}; document.getElementById('storage-note').textContent='浏览器无法读取本地记录，状态可能无法保存。';}
+var statusOptions=['未标记','想看','已看','喜欢','一般','不喜欢'];
+function filmKey(m){return (String(m.en||m.original||m.zh||m.title||'').trim().toLowerCase().replace(/[^a-z0-9\u4e00-\u9fff]+/g,'')+'|'+String(m.year||''));}
+function statusFor(m){return records[filmKey(m)]||'未标记';}
+function statusControl(m){
+  var sel=document.createElement('select'); sel.className='watch-status'; sel.setAttribute('aria-label','观影状态');
+  statusOptions.forEach(function(v){var o=document.createElement('option');o.value=v;o.textContent=v;sel.appendChild(o);});
+  sel.value=statusFor(m); sel.onchange=function(){
+    if(sel.value==='未标记') delete records[filmKey(m)]; else records[filmKey(m)]=sel.value;
+    try{localStorage.setItem(STORAGE_KEY,JSON.stringify(records));}catch(e){document.getElementById('storage-note').textContent='保存失败，请检查浏览器是否允许本地存储。';}
+    render(); renderWeekly();
+  }; return sel;
+}
+function matchesLibrary(m){var sf=document.getElementById('status-filter').value, yf=document.getElementById('year-filter').value;
+  return (sf==='all'||(sf==='unmarked'&&statusFor(m)==='未标记')||sf===statusFor(m)) && (yf==='all'||String(m.year||'')===yf);
+}
+function renderWeekly(){
+  var host=document.getElementById('editions'); host.textContent='';
+  function el(tag, text, parent){var n=document.createElement(tag); if(text) n.textContent=text; parent.appendChild(n); return n;}
+  if(!WEEKLY.length){el('p','暂无精选期刊。',host);return;}
+  WEEKLY.forEach(function(issue, i){
+    var d=el('details','',host); d.open=i===0; el('summary',(issue.kind==='collection'?'补充整理 · ':'每周精选 · ')+issue.date+' · '+issue.films.length+' 部',d);
+    el('p',issue.note,d).className='note';
+    issue.films.filter(matchesLibrary).forEach(function(f){
+      var a=el('article','',d); el('h3',f.title+' · '+f.original+' ('+f.year+')',a);
+      el('p','导演：'+f.director+'　主演：'+f.cast,a); el('p',f.summary,a);
+      el('p','推荐：'+f.recommendation,a); el('p','状态：'+f.status,a);
+      var label=el('p','观影状态：',a); label.appendChild(statusControl(f));
+      var p=el('p',(f.status.indexOf('待核实')>=0?'影片资料：':'观看渠道：'),a), link=el('a',f.provider,p); link.href=f.url; link.target='_blank'; link.rel='noopener noreferrer';
+    });
+  });
+}
 var state = {q:'', tier:'all', region:'all', sort:'rating', dir:-1};
 var ICON_MAGNET = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v7a6 6 0 0 0 12 0V4"/><path d="M6 4h4v4H6zM14 4h4v4h-4z"/></svg>';
 var ICON_COPY = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>';
@@ -192,6 +244,7 @@ function buildChips(host, list, key){
 function filtered(){
   var q = state.q.trim().toLowerCase();
   var out = DATA.filter(function(m){
+    if(!matchesLibrary(m)) return false;
     if(state.tier!=='all'){
       if(state.tier==='2160' && m.tier<2160) return false;
       if(state.tier==='1080' && m.tier!==1080) return false;
@@ -247,6 +300,7 @@ function render(){
     var cap = Math.min(list.length, 40);
     list.forEach(function(m,i){
       var tr = el('tr', null, rowHtml(m));
+      tr.querySelector('.name').appendChild(statusControl(m));
       tr.style.animationDelay = (i<cap? i*22 : 0)+'ms';
       tb.appendChild(tr);
     });
@@ -303,7 +357,14 @@ document.getElementById('q').addEventListener('input', function(e){
   };
 })();
 buildChips(document.getElementById('regions'), regions(), 'region');
-render();
+(function(){
+  var years={}; DATA.forEach(function(m){if(m.year)years[m.year]=true;}); WEEKLY.forEach(function(i){i.films.forEach(function(m){if(m.year)years[m.year]=true;});});
+  Object.keys(years).sort().reverse().forEach(function(y){var o=document.createElement('option');o.value=y;o.textContent=y;document.getElementById('year-filter').appendChild(o);});
+  ['status-filter','year-filter'].forEach(function(id){document.getElementById(id).addEventListener('change',function(){render();renderWeekly();});});
+  document.getElementById('export-status').onclick=function(){var blob=new Blob([JSON.stringify(records,null,2)],{type:'application/json'}), url=URL.createObjectURL(blob), a=document.createElement('a');a.href=url;a.download='电影库观影记录.json';a.click();setTimeout(function(){URL.revokeObjectURL(url);},1000);};
+  document.getElementById('import-status').onchange=function(e){var f=e.target.files[0]; if(!f)return; var reader=new FileReader();reader.onload=function(){try{var x=JSON.parse(reader.result);if(!x||typeof x!=='object'||Array.isArray(x)||Object.keys(x).some(function(k){return statusOptions.indexOf(x[k])<1;}))throw Error();var merged=Object.assign({},records,x);localStorage.setItem(STORAGE_KEY,JSON.stringify(merged));records=merged;render();renderWeekly();document.getElementById('storage-note').textContent='记录已导入并合并。';}catch(err){document.getElementById('storage-note').textContent='导入失败：文件格式不正确或浏览器不允许保存。';}e.target.value='';};reader.readAsText(f);};
+})();
+render(); renderWeekly();
 </script>
 </body>
 </html>

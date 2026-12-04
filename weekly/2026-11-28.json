@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-28",
+  "checked": "2026-12-04",
+  "kind": "weekly",
+  "note": "ChatGPT 全球电影精选第 9 期，2026-11-28 发布；渠道于 2026-12-04 核查，地区与权限以平台为准。资料链接不代表可播放。",
+  "films": [
+    {
+      "title": "你的母亲",
+      "original": "Your Mother Your Mother Your Mother",
+      "year": 2026,
+      "director": "巴萨姆·塔里克",
+      "cast": "马赫沙拉·阿里、约翰·赵、吉安卡罗·埃斯波西托",
+      "summary": "妻子去世后，一名职业杀手为保护孩子踏上危险旅程。",
+      "recommendation": "动作犯罪片兼具人物和情感张力。",
+      "status": "美国地区可查询数字观看",
+      "provider": "Prime Video",
+      "url": "https://www.primevideo.com/detail/0N78F19HM1D2ACD6ZE57AISN0A"
+    },
+    {
+      "title": "黑牢城",
+      "original": "The Samurai and the Prisoner",
+      "year": 2026,
+      "director": "黑泽清",
+      "cast": "本木雅弘、菅田将晖、吉高由里子",
+      "summary": "战国时期被围困的城堡内接连发生案件，城主向地牢中的谋士求助。",
+      "recommendation": "历史背景与悬疑推理交织。",
+      "status": "美国地区可查询数字观看",
+      "provider": "Apple TV",
+      "url": "https://tv.apple.com/us/movie/the-samurai-and-the-prisoner/umc.cmc.1b3hcig65adnxsa86u2v65o48"
+    },
+    {
+      "title": "繁育者",
+      "original": "Breeder",
+      "year": 2026,
+      "director": "Alex Goyette",
+      "cast": "Daniel Doheny、Dot-Marie Jones",
+      "summary": "大学生为研究来到偏远牧场，逐渐发现危险的秘密。",
+      "recommendation": "心理压力逐步升级，含身体恐怖元素。",
+      "status": "美国地区提供数字租购",
+      "provider": "影片官方观看渠道",
+      "url": "https://breedermovie.com/watch"
+    },
+    {
+      "title": "赎罪",
+      "original": "Atonement",
+      "year": 2026,
+      "director": "Reed Van Dyk",
+      "cast": "Boyd Holbrook、Hiam Abbass、Kenneth Branagh",
+      "summary": "伊拉克战争中的一次致命事件改变了一个家庭的命运。",
+      "recommendation": "以战争创伤和道德困境为主题。",
+      "status": "美国地区可查询数字观看",
+      "provider": "Prime Video",
+      "url": "https://www.primevideo.com/detail/0GBM2GNV3HW13KSF3HVISJC60F"
+    },
+    {
+      "title": "加州骗局",
+      "original": "California Schemin'",
+      "year": 2025,
+      "director": "詹姆斯·麦卡沃伊",
+      "cast": "未核实",
+      "summary": "两名苏格兰年轻人冒充加州说唱歌手，获得唱片合约。",
+      "recommendation": "根据真实事件改编的犯罪喜剧。",
+      "status": "观看渠道待核实",
+      "provider": "影片资料",
+      "url": "https://www.rottentomatoes.com/m/california_schemin"
+    },
+    {
+      "title": "菲律宾风情",
+      "original": "Filipiñana",
+      "year": 2026,
+      "director": "Rafael Manuel",
+      "cast": "Jorrybell Agoto、Teroy Guzman",
+      "summary": "一名少女进入高尔夫俱乐部工作，逐渐发现奢华背后的秘密。",
+      "recommendation": "用社会阶层矛盾营造不安氛围。",
+      "status": "观看渠道待核实",
+      "provider": "影片资料",
+      "url": "https://www.rottentomatoes.com/m/filipinana_2026"
+    },
+    {
+      "title": "外来者",
+      "original": "The Incomer",
+      "year": 2026,
+      "director": "Louis Paxton",
+      "cast": "多姆纳尔·格里森、盖尔·兰金",
+      "summary": "一名政府工作人员的到来打破了偏远岛屿上兄妹的生活。",
+      "recommendation": "英式荒诞幽默和人情味。",
+      "status": "观看渠道待核实",
+      "provider": "影片资料",
+      "url": "https://www.rottentomatoes.com/m/the_incomer"
+    },
+    {
+      "title": "勘景人",
+      "original": "The Scout",
+      "year": 2025,
+      "director": "Paula González-Nasser",
+      "cast": "未核实",
+      "summary": "一名勘景人在穿梭纽约不同场所时重新审视自己的处境。",
+      "recommendation": "细腻克制的都市现实主义。",
+      "status": "观看渠道待核实",
+      "provider": "影片资料",
+      "url": "https://www.rottentomatoes.com/m/the_scout_2025"
+    }
+  ]
+}

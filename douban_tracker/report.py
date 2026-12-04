@@ -101,8 +101,18 @@ def generate_report(cfg, store, out_path: Path) -> Path:
     tpl = (Path(__file__).parent / "report_template.html").read_text(encoding="utf-8")
     n4k = sum(1 for m in movies if m["tier"] >= 2160)
     n1080 = sum(1 for m in movies if m["tier"] == 1080)
+    weekly_dir = Path(__file__).resolve().parent.parent / "weekly"
+    editions = []
+    for path in sorted(weekly_dir.glob("*.json"), reverse=True):
+        try:
+            editions.append(json.loads(path.read_text(encoding="utf-8")))
+        except (OSError, ValueError) as e:
+            log.warning("weekly edition read fail %s: %s", path, e)
+    editions.sort(key=lambda issue: (issue.get("kind") != "collection", issue.get("date", "")), reverse=True)
+    weekly_payload = json.dumps(editions, ensure_ascii=False).replace("</", "<\\/")
     page = (tpl
             .replace("__DATA__", payload)
+            .replace("__WEEKLY__", weekly_payload)
             .replace("__GENERATED__", datetime.now().strftime("%Y-%m-%d %H:%M"))
             .replace("__TOTAL__", str(len(movies)))
             .replace("__N4K__", str(n4k))
