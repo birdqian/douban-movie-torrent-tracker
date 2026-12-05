@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Bird 电影库 · 全球精选与豆瓣高分</title>
+<style>
+:root{--bg:#0d1016;--panel:#151b25;--line:#2b3442;--txt:#f2f1ec;--muted:#a7b1c0;--amber:#f5c46b;--blue:#8ecaff;--green:#96d5ac}
+*{box-sizing:border-box}body{margin:0;color:var(--txt);background:radial-gradient(ellipse 80% 30% at 30% 0%,#293247 0%,transparent 80%),var(--bg);font:15px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif}
+a{color:var(--blue)}button,input,select{font:inherit}button{cursor:pointer}
+.wrap{max-width:1150px;margin:auto;padding:30px 20px 80px}
+header{display:flex;justify-content:space-between;gap:16px;align-items:start;margin-bottom:25px}
+h1{font-size:clamp(26px,4vw,40px);letter-spacing:-.035em;line-height:1.15;margin:0 0 8px}
+h2{font-size:22px;margin:0 0 12px}.eyebrow{color:var(--amber);font-weight:650;font-size:12px;letter-spacing:.15em;text-transform:uppercase}
+.sub,.hint{color:var(--muted)}.hint{font-size:12px}.toplink{flex-shrink:0;text-decoration:none;border:1px solid var(--line);border-radius:11px;padding:9px 13px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}
+nav button,.filters select,.filters input,.feedback button{border:1px solid var(--line);background:var(--panel);border-radius:10px;color:var(--txt);padding:9px 13px}
+nav button.active{background:var(--amber);color:#261a08;border-color:var(--amber);font-weight:700}
+.panel{background:rgba(21,27,37,.8);border:1px solid var(--line);border-radius:18px;padding:18px}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.metric{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:16px}
+.metric b{display:block;font-size:23px}.metric span{color:var(--muted);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.film{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:19px;display:flex;flex-direction:column;gap:9px}
+.film h3{margin:0;font-size:20px}.film small{color:var(--muted)}.film p{margin:0}.film .why{color:#d3dbdf}.pill{display:inline-flex;border:1px solid #645132;color:var(--amber);border-radius:30px;font-size:12px;padding:3px 8px;width:fit-content}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}.links a{font-size:13px;text-decoration:none;border:1px solid var(--line);border-radius:9px;padding:7px 10px}.links a:hover{border-color:var(--amber)}
+.feedback{display:flex;gap:6px;flex-wrap:wrap}.feedback button{font-size:12px;padding:5px 9px}.feedback button.on{background:var(--amber);color:#20180c;border-color:var(--amber)}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:10px 0 18px}
+.filters{display:flex;gap:9px;flex-wrap:wrap}.filters input{width:230px;max-width:90vw}.filters select{max-width:230px}
+.empty{padding:30px;color:var(--muted);text-align:center;border:1px dashed var(--line);border-radius:14px}
+.douban-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.douban{border:1px solid var(--line);border-radius:13px;background:var(--panel);padding:13px 15px;display:flex;align-items:start;justify-content:space-between;gap:10px}
+.douban b{font-size:16px}.douban .score{color:var(--amber);font-weight:800;font-size:20px;white-space:nowrap}
+footer{margin-top:30px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:12px}
+.notice{color:#e2bc77;background:#322b20;border:1px solid #51432c;padding:11px 14px;border-radius:12px;margin-bottom:16px;font-size:13px}
+.hidden{display:none!important}
+@media(max-width:720px){header{display:block}.toplink{display:inline-block;margin-top:15px}.grid,.douban-list{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.wrap{padding:22px 13px 60px}.film{padding:16px}}
+</style>
+</head>
+<body><main class="wrap">
+<header><div><div class="eyebrow">BIRD CINEMA / PERSONAL COLLECTION</div><h1>全球电影精选<span style="color:var(--amber)"> × </span>豆瓣高分</h1><div class="sub">质量优先 · 每周精选 · 正版观看渠道 · 电影收藏</div></div><a class="toplink" href="https://github.com/birdqian/douban-movie-torrent-tracker" rel="noopener noreferrer" target="_blank">GitHub 仓库 ↗</a></header>
+<div id="stale" class="notice hidden"></div>
+<div class="metrics"><div class="metric"><b id="weekCount">—</b><span>最近一期精选</span></div><div class="metric"><b id="totalCount">—</b><span>豆瓣追踪电影</span></div><div class="metric"><b id="issueDate">—</b><span>最新片单日期（北京时间）</span></div></div>
+<nav><button data-tab="weekly" class="active">🎬 本周全球精选</button><button data-tab="douban">⭐ 豆瓣高分</button><button data-tab="archive">📚 历期片单</button></nav>
+<section id="weekly"><div class="toolbar"><div><h2>本周值得看的电影</h2><div class="hint">含已上映、流媒体已上线与即将上映；不会将上映日期当作播放日期</div></div><div class="filters"><input id="weeklySearch" type="search" placeholder="搜索片名 / 主创 / 类型"></div></div><div id="weeklyFilms" class="grid"></div></section>
+<section id="douban" class="hidden"><div class="toolbar"><div><h2>豆瓣高分追踪</h2><div class="hint" id="doubanUpdated"></div></div><div class="filters"><input id="doubanSearch" type="search" placeholder="搜索片名 / 主创 / 地区"><select id="minRating"><option value="0">全部评分</option><option value="8">8.0 分以上</option><option value="8.5">8.5 分以上</option><option value="9">9.0 分以上</option></select></div></div><div id="doubanFilms" class="douban-list"></div></section>
+<section id="archive" class="hidden"><h2>历期精选</h2><div id="archiveList"></div><p class="hint">当前只收录已核实并写入仓库的期数；之前聊天中的片单不会自动从 ChatGPT 导入。</p></section>
+<footer>精选数据与豆瓣追踪数据分别维护。浏览器里的「已看／想看／喜欢／一般／不喜欢」仅保存在这台设备，不会写入 GitHub。此站不提供未经授权的影视下载。<br>片源因国家和地区而不同；显示平台名称不保证你的账号可以直接播放。本站「豆瓣高分」是原始项目的公开数据视图，Torrent 客户端与本地报告仍由原工具维护。</footer>
+</main>
+<script>
+"use strict";
+let weekly={issues:[]}, douban={movies:[]}, tab="weekly";
+const $=id=>document.getElementById(id);
+const e=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https:\/\//.test(u||"")?u:"#";
+function issue(){return [...(weekly.issues||[])].sort((a,b)=>b.issue_date.localeCompare(a.issue_date))[0]}
+function filmKey(m){return "bird-film-v1:"+m.original+":"+m.year}
+function rating(m){try{return localStorage.getItem(filmKey(m))||""}catch(_){return""}}
+function feedbackHtml(m){const v=rating(m),opts=["已看","喜欢","一般","不喜欢","想看"];return '<div class="feedback" aria-label="个人观影状态">'+opts.map(s=>'<button type="button" data-film="'+e(filmKey(m))+'" data-value="'+e(s)+'" class="'+(v===s?"on":"")+'">'+e(s)+'</button>').join("")+'</div>'}
+function weeklyCard(m){return '<article class="film"><span class="pill">'+e(m.genre)+'</span><div><h3>'+e(m.title)+'</h3><small>'+e(m.original)+' · '+e(m.year)+'</small></div><div><b>导演：</b>'+e(m.director||"待核实")+(m.cast?'<br><b>主演：</b>'+e(m.cast):"")+'</div><p>'+e(m.summary)+'</p><p class="why"><b>推荐理由：</b>'+e(m.why)+'</p><small>📺 '+e(m.status)+'</small>'+feedbackHtml(m)+'<div class="links"><a href="'+e(safeUrl(m.link))+'" target="_blank" rel="noopener noreferrer">正版渠道 / 影片资料 ↗</a><a href="'+e(safeUrl(m.source))+'" target="_blank" rel="noopener noreferrer">核查来源 ↗</a></div></article>'}
+function renderWeekly(){let x=issue();if(!x){$("weeklyFilms").innerHTML='<div class="empty">暂无已核实的精选片单</div>';return}let q=$("weeklySearch").value.toLowerCase().trim();let arr=(x.films||[]).filter(m=>[m.title,m.original,m.genre,m.director,m.cast].join(" ").toLowerCase().includes(q));$("weeklyFilms").innerHTML=arr.length?arr.map(weeklyCard).join(""):'<div class="empty">没有匹配的电影</div>'}
+function renderDouban(){const q=$("doubanSearch").value.toLowerCase().trim(),min=Number($("minRating").value);const arr=(douban.movies||[]).filter(m=>Number(m.rating||0)>=min&&[m.title,m.original,m.region,...(m.people||[])].join(" ").toLowerCase().includes(q));$("doubanFilms").innerHTML=arr.length?arr.map(m=>'<article class="douban"><div><b>'+e(m.title)+'</b><div class="hint">'+e(m.original||"")+' · '+e(m.year||"")+' · '+e(m.region||"")+'</div><div class="hint">'+e((m.genres||[]).join(" / "))+' · '+e((m.people||[]).slice(0,3).join("、"))+'</div><a target="_blank" rel="noopener noreferrer" href="'+e(safeUrl(m.source))+'">豆瓣详情 ↗</a></div><div class="score">'+e(m.rating||"—")+'</div></article>').join(""):'<div class="empty">没有匹配的电影</div>'}
+function renderArchives(){const issues=[...(weekly.issues||[])].sort((a,b)=>b.issue_date.localeCompare(a.issue_date));$("archiveList").innerHTML=issues.map((x,i)=>'<div class="panel" style="margin-bottom:12px"><b>第 '+(issues.length-i)+' 期 · '+e(x.issue_date)+'</b><p class="hint">'+e((x.films||[]).length)+' 部 · '+e((x.films||[]).map(m=>m.title).join("、"))+'</p></div>').join("")||'<div class="empty">暂无归档</div>'}
+function changeTab(next){tab=next;document.querySelectorAll('nav button').forEach(b=>b.classList.toggle("active",b.dataset.tab===next));["weekly","douban","archive"].forEach(s=>$(s).classList.toggle("hidden",s!==next))}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener("click",()=>changeTab(b.dataset.tab)));
+$("weeklySearch").addEventListener("input",renderWeekly);$("doubanSearch").addEventListener("input",renderDouban);$("minRating").addEventListener("change",renderDouban);
+document.addEventListener("click",ev=>{const b=ev.target.closest("button[data-film]");if(!b)return;try{const k=b.dataset.film;localStorage.setItem(k,localStorage.getItem(k)===b.dataset.value?"":b.dataset.value)}catch(_){}renderWeekly()});
+Promise.all([fetch("./weekly.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("weekly "+r.status);return r.json()}),fetch("./douban.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("douban "+r.status);return r.json()})]).then(([w,d])=>{weekly=w;douban=d;const x=issue();$("weekCount").textContent=x?(x.films||[]).length:"0";$("issueDate").textContent=x?x.issue_date:"—";$("totalCount").textContent=d.count||d.movies.length;$("doubanUpdated").textContent="数据更新时间："+(d.updated_at||"未知");if(x&&(Date.now()-new Date(x.issue_date+"T00:00:00+08:00").getTime())>8*86400000){$("stale").textContent="最新人工精选片单已超过 8 天。自动构建不等于自动撰写新片单；请检查本周编辑数据。";$("stale").classList.remove("hidden")}renderWeekly();renderDouban();renderArchives()}).catch(err=>{$("stale").textContent="电影数据加载失败："+err.message+"。请确认 GitHub Pages 发布的是 docs/ 文件夹。";$("stale").classList.remove("hidden");$("weeklyFilms").innerHTML='<div class="empty">无法读取片单数据</div>'});
+</script></body></html>
