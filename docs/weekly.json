@@ -1,0 +1,115 @@
+{
+  "issues": [
+    {
+      "issue_date": "2026-12-05",
+      "timezone": "Asia/Shanghai",
+      "editorial_status": "人工核实，非自动生成",
+      "films": [
+        {
+          "title": "黑色圆球",
+          "original": "La Bola Negra",
+          "year": 2026,
+          "genre": "西班牙 / 剧情",
+          "director": "Javier Calvo、Javier Ambrossi",
+          "cast": "",
+          "summary": "跨越数十年的三段人生，以洛尔迦未完成的戏剧为起点，呈现人物的情感与身份探索。",
+          "why": "电影节口碑突出，适合重视原创剧本和导演表达的观众。",
+          "status": "已上线 · Netflix（部分地区）",
+          "link": "https://www.netflix.com/search?q=La%20Bola%20Negra",
+          "source": "https://www.timeout.com/news/best-new-movies-to-stream-this-week-061926"
+        },
+        {
+          "title": "I Want Your Sex",
+          "original": "I Want Your Sex",
+          "year": 2026,
+          "genre": "美国 / 喜剧惊悚",
+          "director": "Gregg Araki",
+          "cast": "Cooper Hoffman、Olivia Wilde",
+          "summary": "一名年轻人成为前卫艺术家的灵感缪斯，随之卷入一段充满边界试探的关系。",
+          "why": "风格大胆、兼具黑色幽默与心理张力，本周新上线。",
+          "status": "已上线 · HBO Max（美国）",
+          "link": "https://www.hbomax.com/",
+          "source": "https://www.timeout.com/news/best-new-movies-to-stream-this-week-061926"
+        },
+        {
+          "title": "理智与情感",
+          "original": "Sense and Sensibility",
+          "year": 2026,
+          "genre": "英国 / 爱情剧情",
+          "director": "",
+          "cast": "Daisy Edgar-Jones、Frank Dillane、George MacKay",
+          "summary": "父亲去世后，三个姐妹在现实压力与个人情感之间寻找生活的出路。",
+          "why": "以表演与经典文学改编拓宽观影类型，属于轻一些的选项。",
+          "status": "已上线 · Peacock（美国）",
+          "link": "https://www.peacocktv.com/",
+          "source": "https://www.timeout.com/news/best-new-movies-to-stream-this-week-061926"
+        },
+        {
+          "title": "第十四修正案",
+          "original": "14th",
+          "year": 2026,
+          "genre": "美国 / 纪录片",
+          "director": "Ava DuVernay",
+          "cast": "",
+          "summary": "回顾美国宪法第十四修正案的意义及其在当代面临的争论。",
+          "why": "质量优先的纪录片选择，值得关注其历史资料和论证方式。",
+          "status": "已上线 · Netflix（部分地区）",
+          "link": "https://www.netflix.com/search?q=14th",
+          "source": "https://www.timeout.com/news/best-new-movies-to-stream-this-week-061926"
+        },
+        {
+          "title": "巨兽！",
+          "original": "Behemoth!",
+          "year": 2026,
+          "genre": "美国 / 剧情",
+          "director": "Tony Gilroy",
+          "cast": "Pedro Pascal、Olivia Wilde、Eva Victor",
+          "summary": "一位长期在外巡演的大提琴家回到洛杉矶，重新面对人生与音乐之间的关系。",
+          "why": "托尼·吉尔罗伊导演新作，主演阵容扎实，关注人物故事而非表面刺激。",
+          "status": "已上映 · 2026-12-04 美国院线",
+          "link": "https://www.rottentomatoes.com/m/behemoth_2026",
+          "source": "https://editorial.rottentomatoes.com/article/2026-holiday-movie-preview/"
+        },
+        {
+          "title": "雷·冈恩",
+          "original": "Ray Gunn",
+          "year": 2026,
+          "genre": "美国 / 动画、科幻、黑色侦探",
+          "director": "Brad Bird",
+          "cast": "Sam Rockwell、Scarlett Johansson（配音）",
+          "summary": "架空未来都市里，私人侦探卷入外星人、谋杀和阴谋交织的案件。",
+          "why": "原创科幻与黑色电影元素结合，评论表现突出。",
+          "status": "已上映 · 2026-12-04 美国院线",
+          "link": "https://www.rottentomatoes.com/m/ray_gunn",
+          "source": "https://editorial.rottentomatoes.com/article/2026-holiday-movie-preview/"
+        },
+        {
+          "title": "舞台初登场",
+          "original": "The Debut",
+          "year": 2026,
+          "genre": "美国 / 喜剧剧情",
+          "director": "Jesse Eisenberg",
+          "cast": "Julianne Moore、Paul Giamatti、Halle Bailey",
+          "summary": "一名羞怯的家庭主妇参与社区剧团，逐步投入表演并改变了原有生活。",
+          "why": "专业评价积极，演员阵容出色；列为即将上映的重点关注。",
+          "status": "待上映 · 2026-12-11 美国院线",
+          "link": "https://www.rottentomatoes.com/m/the_debut_2026",
+          "source": "https://editorial.rottentomatoes.com/article/2026-holiday-movie-preview/"
+        },
+        {
+          "title": "墨迹",
+          "original": "Ink",
+          "year": 2026,
+          "genre": "英国 / 媒体、剧情",
+          "director": "Danny Boyle",
+          "cast": "Jack O’Connell、Guy Pearce、Claire Foy",
+          "summary": "一群媒体从业者试图创造新的新闻形式，却逐步卷入商业野心与伦理冲突。",
+          "why": "丹尼·博伊尔的影像风格和媒体议题值得关注，提前收录但尚不能在线播放。",
+          "status": "待上映 · 2026-12-11 美国院线",
+          "link": "https://www.rottentomatoes.com/m/ink_2026",
+          "source": "https://editorial.rottentomatoes.com/article/2026-holiday-movie-preview/"
+        }
+      ]
+    }
+  ]
+}
