@@ -115,3 +115,13 @@ scripts/           run_local.sh / install_launchd.sh
 .github/workflows/ nightly.yml / connectivity.yml
 config.json        全部可调参数
 ```
+
+## 全球电影精选 + 豆瓣高分网页（2026-12）
+
+- 源数据：`data/weekly_recommendations.json`（人工核实的每周电影精选；每期 8–12 部；禁止跨期重复），以及 `data/watchlist.json`（原有豆瓣追踪数据）。
+- 网页：`docs/index.html`，使用 `docs/weekly.json`、`docs/douban.json`，有本周精选、豆瓣高分、历史片单、搜索、评分筛选。观影反馈仅存当前浏览器 localStorage，不跨设备同步。
+- 同步脚本：`python scripts/sync_site.py`，校验每期片单并根据豆瓣数据重建静态 JSON。
+- Actions：`.github/workflows/movie-site.yml`，在数据更新时以及每周六北京时间 10:15 重新构建和尝试发布网页。**重新构建并不自动产生新的电影精选**；需要审核后向 weekly_recommendations.json 添加新一期，页面只会显示真实日期。过期超过 8 天会明确警告。
+- **GitHub Pages 启用步骤**：进入 Settings → Pages，在 Build and deployment 中选择 **GitHub Actions** 作为来源；随后重跑 `movie-site` 工作流。此仓库为 private，Pages 可用性受 GitHub 套餐与仓库设置限制。不要在未检查源数据版权和个人隐私前直接把整个仓库设为 public。
+- 源码与静态文件已进入 GitHub 仓库，不代表 Pages 必然已上线；验证请查看 Actions 的 deploy job 是否成功。
+- 原有 Torrent 处理、nightly-torrents 和本地离线报告保持原样；新站仅展示豆瓣元数据和合法观看渠道，不公开磁力链接。
