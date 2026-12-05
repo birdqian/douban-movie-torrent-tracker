@@ -1,0 +1,57 @@
+name: movie-site
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/watchlist.json'
+      - 'data/weekly_recommendations.json'
+      - 'scripts/sync_site.py'
+      - 'docs/index.html'
+      - '.github/workflows/movie-site.yml'
+  schedule:
+    - cron: '15 2 * * 6'  # Saturday 10:15 Asia/Shanghai; build only, not AI editorial
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: movie-site-main
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate and generate website data
+        run: python scripts/sync_site.py
+      - name: Save refreshed website data
+        run: |
+          git config user.name "dmt-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/weekly.json docs/douban.json docs/.nojekyll
+          if ! git diff --cached --quiet; then
+            git commit -m "site: refresh published movie data"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push origin main && break
+              sleep 8
+            done
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
