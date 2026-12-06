@@ -218,14 +218,15 @@
             "year": 2001
           },
           "recent_verified_film": {
-            "title": "上流下等",
+            "title": "Highest 2 Lowest",
             "year": 2025,
             "source": "https://www.rogerebert.com/reviews/highest-2-lowest-spike-lee-film-review-2025"
           },
           "why": "极擅长高压对峙与道德灰度人物，适合以犯罪片质量为核心筛选。",
           "priority": 1,
           "monitor": "新片官宣／评价与上映／流媒体及正版下载",
-          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片"
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.rogerebert.com/reviews/highest-2-lowest-spike-lee-film-review-2025"
         },
         {
           "id": "usa-2",
@@ -249,7 +250,8 @@
           "why": "美式犯罪叙事代表；留意他与优质导演合作的正剧。",
           "priority": 1,
           "monitor": "新片官宣／评价与上映／流媒体及正版下载",
-          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片"
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.apple.com/tv-pr/originals/killers-of-the-flower-moon/"
         },
         {
           "id": "usa-3",
@@ -273,7 +275,8 @@
           "why": "选择导演与剧本较严格，持续关注近年的犯罪、心理、政治惊悚。",
           "priority": 1,
           "monitor": "新片官宣／评价与上映／流媒体及正版下载",
-          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片"
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.onebattleafteranothermovie.com/"
         },
         {
           "id": "usa-4",
@@ -297,7 +300,8 @@
           "why": "兼顾高质量角色片与沉浸式商业大片，重点筛选导演和剧本。",
           "priority": 2,
           "monitor": "新片官宣／评价与上映／流媒体及正版下载",
-          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片"
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.apple.com/tv-pr/originals/f1/"
         },
         {
           "id": "usa-5",
@@ -321,7 +325,8 @@
           "why": "以真实特技与强烈临场感见长，与你喜欢的高紧张度直接契合。",
           "priority": 1,
           "monitor": "新片官宣／评价与上映／流媒体及正版下载",
-          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片"
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.paramount.com/movies/mission-impossible-the-final-reckoning"
         },
         {
           "id": "usa-6",
@@ -345,7 +350,8 @@
           "why": "适合关注气氛独特的惊悚片，但作品质量起伏大，需要严格精选。",
           "priority": 2,
           "monitor": "新片官宣／评价与上映／流媒体及正版下载",
-          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片"
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.rottentomatoes.com/celebrity/nicolas_cage"
         },
         {
           "id": "usa-7",
@@ -369,7 +375,8 @@
           "why": "擅长人物心理和情绪张力，也与欧洲作者电影接轨。",
           "priority": 1,
           "monitor": "新片官宣／评价与上映／流媒体及正版下载",
-          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片"
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.sonypictures.com/movies/aprivatelife"
         },
         {
           "id": "usa-8",
@@ -393,7 +400,8 @@
           "why": "从微妙人物剧到高压心理惊悚跨度广，适合双向追踪。",
           "priority": 2,
           "monitor": "新片官宣／评价与上映／流媒体及正版下载",
-          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片"
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.universalpicturesathome.com/press-release/black-phone-2-press-release"
         },
         {
           "id": "usa-9",
@@ -418,7 +426,8 @@
           "why": "非常适合密度高、写实硬朗的犯罪题材，人物可信度强。",
           "priority": 1,
           "monitor": "新片官宣／评价与上映／流媒体及正版下载",
-          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片"
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.onebattleafteranothermovie.com/"
         },
         {
           "id": "usa-10",
@@ -442,7 +451,8 @@
           "why": "作者电影与不安气氛的代表演员，适合追踪高完成度偏锋作品。",
           "priority": 2,
           "monitor": "新片官宣／评价与上映／流媒体及正版下载",
-          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片"
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://press.disney.co.uk/news/official-tiff-selection-the-man-in-my-basement-debuts-trailer-starring-corey-hawkins%2C-willem-dafoe-and-anna-diop"
         },
         {
           "id": "usa-11",
@@ -466,7 +476,8 @@
           "why": "经典犯罪片重要人物；近年作品应逐部评价，不按巨星名气自动推荐。",
           "priority": 2,
           "monitor": "新片官宣／评价与上映／流媒体及正版下载",
-          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片"
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.xyzfilms.com/the-ritual"
         }
       ]
     }
