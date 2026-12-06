@@ -1,0 +1,292 @@
+{
+  "updated_at": "2026-12-06",
+  "window": {
+    "start": 2022,
+    "end": 2026,
+    "note": "近五年按2022—2026年计，今后由编辑按年份维护；不以豆瓣Top250为边界"
+  },
+  "groups": [
+    {
+      "id": "korea",
+      "label": "韩国电影",
+      "subtitle": "韩国本土成人题材 · 全球口碑剧情与动作",
+      "sections": [
+        {
+          "id": "kr-adult",
+          "label": "成人情欲与关系",
+          "description": "韩国本土评价优先；分级、爱情和情色不是同一概念，不承诺每部都属于限制级。",
+          "movies": [
+            {
+              "title": "隐藏的面孔",
+              "original": "Hidden Face",
+              "year": 2024,
+              "region": "韩国",
+              "director": "金大佑",
+              "cast": "宋承宪、曹汝贞、朴智炫",
+              "tags": [
+                "成人情欲",
+                "心理惊悚",
+                "限制级"
+              ],
+              "summary": "未婚妻离奇失踪后，一位指挥家和新来的大提琴手之间出现隐秘的情感与猜疑。",
+              "why": "成人情欲与密室心理悬疑结合，韩国本土实际观影评价有明确佐证。",
+              "evidence": "韩国 CGV Golden Egg 观众指数 92%（2024-11-22报道；历史数据，非实时值）",
+              "source": "https://news.nate.com/view/20241122n10025",
+              "detail": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20225184",
+              "watch": "",
+              "availability": "正版平台待核实"
+            },
+            {
+              "title": "解禁男女",
+              "original": "Love and Leashes",
+              "year": 2022,
+              "region": "韩国",
+              "director": "朴贤真",
+              "cast": "徐贤、李濬荣",
+              "tags": [
+                "成人关系",
+                "浪漫喜剧",
+                "权力关系"
+              ],
+              "summary": "两个同事因一项意外发现，开始探索彼此对亲密关系的不同想法。",
+              "why": "成人议题表达鲜明，但不是露骨情色片；海外影评较正面。",
+              "evidence": "Rotten Tomatoes 影评人新鲜度 89%（仅9篇评论）；韩国本土高分尚未核实",
+              "source": "https://www.rottentomatoes.com/m/love_and_leashes",
+              "detail": "https://www.rottentomatoes.com/m/love_and_leashes",
+              "watch": "https://www.netflix.com/title/81314328",
+              "availability": "Netflix 正版片目页面，地区可用性依账号而异"
+            }
+          ]
+        },
+        {
+          "id": "kr-drama-action",
+          "label": "全球口碑剧情与打斗",
+          "description": "优先叙事质量和真正有冲击力的动作场面，兼顾犯罪、政治悬疑。",
+          "movies": [
+            {
+              "title": "分手的决心",
+              "original": "Decision to Leave",
+              "year": 2022,
+              "region": "韩国",
+              "director": "朴赞郁",
+              "cast": "汤唯、朴海日",
+              "tags": [
+                "悬疑",
+                "爱情",
+                "剧情"
+              ],
+              "summary": "一名刑警调查山中死亡案件，逐渐被嫌疑人的复杂情感吸引。",
+              "why": "2022年戛纳电影节最佳导演奖，细节与情感张力突出。",
+              "evidence": "戛纳电影节2022最佳导演奖",
+              "source": "https://www.festival-cannes.com/en/f/heojil-kyolshim/",
+              "detail": "https://www.festival-cannes.com/en/f/heojil-kyolshim/",
+              "watch": "",
+              "availability": "正版平台待核实"
+            },
+            {
+              "title": "首尔之春",
+              "original": "12.12: The Day",
+              "year": 2023,
+              "region": "韩国",
+              "director": "金性洙",
+              "cast": "黄政民、郑雨盛",
+              "tags": [
+                "政治剧情",
+                "历史",
+                "高压悬疑"
+              ],
+              "summary": "1979年的首尔，军队内部的权力争夺在一夜之间急剧升级。",
+              "why": "高压叙事和群像表演出色，获选代表韩国角逐奥斯卡国际影片。",
+              "evidence": "韩国电影振兴委员会确认代表韩国申报第97届奥斯卡国际影片",
+              "source": "https://www.koreanfilm.or.kr/eng/news/news.jsp?blbdComCd=601006&mode=VIEW&pageRowSize=10&seq=6150",
+              "detail": "https://www.rottentomatoes.com/m/1212_the_day",
+              "watch": "",
+              "availability": "正版平台待核实"
+            },
+            {
+              "title": "贵公子",
+              "original": "The Childe",
+              "year": 2023,
+              "region": "韩国",
+              "director": "朴勋政",
+              "cast": "金宣虎、姜泰洙",
+              "tags": [
+                "动作",
+                "追逐",
+                "犯罪"
+              ],
+              "summary": "一名年轻拳手前往韩国寻找家人，却被身份不明的追踪者卷入危险争斗。",
+              "why": "动作密度较高，适合喜欢韩式杀手与追逐戏的观众。",
+              "evidence": "Rotten Tomatoes 影评人新鲜度 94%（16篇评论）",
+              "source": "https://www.rottentomatoes.com/m/the_childe",
+              "detail": "https://www.rottentomatoes.com/m/the_childe",
+              "watch": "",
+              "availability": "正版平台待核实"
+            },
+            {
+              "title": "犯罪都市4",
+              "original": "The Roundup: Punishment",
+              "year": 2024,
+              "region": "韩国",
+              "director": "许明行",
+              "cast": "马东锡、金武烈",
+              "tags": [
+                "近身格斗",
+                "动作",
+                "犯罪"
+              ],
+              "summary": "强力刑警追查跨境网络犯罪，接连与危险对手发生正面冲突。",
+              "why": "打击感直接、拳脚戏突出；质量评价因人而异，主要看动作设计。",
+              "evidence": "韩国电影振兴委员会作品记录；RogerEbert.com 有专业影评",
+              "source": "https://www.rogerebert.com/reviews/the-roundup-punishment-2024",
+              "detail": "https://www.rottentomatoes.com/m/the_roundup_punishment",
+              "watch": "https://tv.apple.com/kr/movie/the-roundup-punishment/umc.cmc.57839kfipievd0bwnyamqj0kq?l=en",
+              "availability": "Apple TV 韩国片目，是否可租售以当地页面为准"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "label": "欧洲电影",
+      "subtitle": "欧洲文艺高分 · 欧美影评认可",
+      "sections": [
+        {
+          "id": "eu-arthouse",
+          "label": "近五年欧洲文艺佳片",
+          "description": "以欧洲本土或核心欧洲制作的艺术电影为主，优先戛纳等电影节与国际影评依据。",
+          "movies": [
+            {
+              "title": "坠落的审判",
+              "original": "Anatomy of a Fall",
+              "year": 2023,
+              "region": "法国",
+              "director": "茹斯汀·特里耶",
+              "cast": "桑德拉·惠勒",
+              "tags": [
+                "家庭",
+                "法庭",
+                "悬疑"
+              ],
+              "summary": "一次家庭悲剧演变成一场公开审判，逼人重新审视亲密关系中的真相。",
+              "why": "对人物与叙事立场的处理极具层次。",
+              "evidence": "2023年戛纳电影节金棕榈奖",
+              "source": "https://www.festival-cannes.com/en/f/anatomie-d-une-chute/",
+              "detail": "https://www.festival-cannes.com/en/f/anatomie-d-une-chute/",
+              "watch": "",
+              "availability": "正版平台待核实"
+            },
+            {
+              "title": "奇美拉",
+              "original": "La Chimera",
+              "year": 2023,
+              "region": "意大利／法国／瑞士",
+              "director": "阿莉切·罗尔瓦赫尔",
+              "cast": "乔什·奥康纳",
+              "tags": [
+                "文艺",
+                "诗意现实主义",
+                "冒险"
+              ],
+              "summary": "一位神秘的外来者与盗掘古迹的人群同行，在过去与当下之间追寻失去的东西。",
+              "why": "影像质地独特，是有余韵的欧洲作者电影。",
+              "evidence": "Rotten Tomatoes 影评人新鲜度 95%（154篇评论）",
+              "source": "https://www.rottentomatoes.com/m/la_chimera",
+              "detail": "https://www.rottentomatoes.com/m/la_chimera",
+              "watch": "",
+              "availability": "正版平台待核实"
+            },
+            {
+              "title": "情感价值",
+              "original": "Sentimental Value",
+              "year": 2025,
+              "region": "挪威／德国／丹麦／法国等",
+              "director": "约阿希姆·提尔",
+              "cast": "雷娜特·赖因斯夫、斯特兰·斯卡斯加德",
+              "tags": [
+                "家庭",
+                "艺术",
+                "剧情"
+              ],
+              "summary": "多年疏离的父亲与女儿因一项新的电影计划再次面对彼此。",
+              "why": "家庭关系的复杂度和表演质量突出。",
+              "evidence": "2025年戛纳电影节评审团大奖",
+              "source": "https://www.festival-cannes.com/en/retrospective/2025/awards/",
+              "detail": "https://www.rottentomatoes.com/m/sentimental_value",
+              "watch": "",
+              "availability": "正版平台待核实"
+            },
+            {
+              "title": "利益区域",
+              "original": "The Zone of Interest",
+              "year": 2023,
+              "region": "英国／波兰／美国合拍",
+              "director": "乔纳森·格雷泽",
+              "cast": "克里斯蒂安·弗里德尔、桑德拉·惠勒",
+              "tags": [
+                "战争",
+                "历史",
+                "实验叙事"
+              ],
+              "summary": "一户看似平静的家庭生活，与墙外不可直视的历史现实并置。",
+              "why": "声音、空间与日常性的处理极具震撼力。",
+              "evidence": "Rotten Tomatoes 影评人新鲜度 93%（359篇评论）",
+              "source": "https://www.rottentomatoes.com/m/the_zone_of_interest",
+              "detail": "https://www.rottentomatoes.com/m/the_zone_of_interest",
+              "watch": "",
+              "availability": "正版平台待核实"
+            }
+          ]
+        },
+        {
+          "id": "western-critics",
+          "label": "欧美影评高分电影",
+          "description": "依欧美专业影评为核心标准，包含美国电影，不强行标为欧洲出品。",
+          "movies": [
+            {
+              "title": "罪人",
+              "original": "Sinners",
+              "year": 2025,
+              "region": "美国",
+              "director": "瑞恩·库格勒",
+              "cast": "迈克尔·B·乔丹",
+              "tags": [
+                "恐怖",
+                "犯罪",
+                "音乐"
+              ],
+              "summary": "兄弟二人回乡准备重新开始，却在夜色中遭遇超乎预期的威胁。",
+              "why": "类型融合完成度高，紧张气氛与角色塑造并重。",
+              "evidence": "Rotten Tomatoes 影评人新鲜度 97%（440篇评论）",
+              "source": "https://www.rottentomatoes.com/m/sinners_2025",
+              "detail": "https://www.rottentomatoes.com/m/sinners_2025",
+              "watch": "",
+              "availability": "正版平台待核实"
+            },
+            {
+              "title": "粗野派",
+              "original": "The Brutalist",
+              "year": 2024,
+              "region": "美国／英国／匈牙利",
+              "director": "布拉迪·科贝特",
+              "cast": "阿德里安·布罗迪、菲丽希缇·琼斯",
+              "tags": [
+                "史诗",
+                "艺术",
+                "剧情"
+              ],
+              "summary": "一名移民建筑师在战后美国追逐创作理想，面对权力、金钱与身份的冲突。",
+              "why": "格局宏大、视觉表达鲜明，适合愿意接受长篇铺垫的观众。",
+              "evidence": "Rotten Tomatoes 影评人新鲜度 93%（338篇评论）",
+              "source": "https://www.rottentomatoes.com/m/the_brutalist",
+              "detail": "https://www.rottentomatoes.com/m/the_brutalist",
+              "watch": "",
+              "availability": "正版平台待核实"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
