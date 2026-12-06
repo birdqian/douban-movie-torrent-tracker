@@ -20,7 +20,7 @@ DATA = ROOT / "data"
 
 
 def key(title, year):
-    return re.sub(r"\\s+", " ", str(title).strip()).casefold() + "|" + str(year)
+    return re.sub(r"\s+", " ", str(title).strip()).casefold() + "|" + str(year)
 
 
 def read(path, default):
@@ -84,7 +84,7 @@ def main():
             unique.setdefault(key(title, year), {"title": title, "year": year})
     posters = {k: v for k, v in existing.items() if k in unique and isinstance(v, dict) and str(v.get("url", "")).startswith("https://")}
     posters.update({k: v for k, v in overrides.items() if k in unique and isinstance(v, dict) and str(v.get("url", "")).startswith("https://")})
-    max_new = max(0, int(os.getenv("BIRD_MAX_NEW_POSTER_LOOKUPS", "25")))
+    max_new = max(0, int(os.getenv("BIRD_MAX_NEW_POSTER_LOOKUPS", "10")))
     attempts = 0
     for k, f in unique.items():
         if k in posters or attempts >= max_new:
