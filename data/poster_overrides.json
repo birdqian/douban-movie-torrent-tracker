@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-06",
-  "notes": "静态查证海报图源，单个图片加载失败时页面自动展示片名字卡；未经核实的图片不猜测",
+  "notes": "新增导演、演员代表作品海报，确认与片名、年份对应；外部图源如加载失败自动退回片名字卡，未核实作品不编造海报。",
   "posters": {
     "hidden face|2024": {
       "url": "https://www.moviexclusive.com/Files/sh-hiddenface-9january2025.jpg",
@@ -103,6 +103,102 @@
       "source": "verified poster image result",
       "title": "The Brutalist",
       "year": 2024
+    },
+    "havoc|2025": {
+      "title": "Havoc",
+      "year": 2025,
+      "url": "https://dnm.nflximg.net/api/v6/2DuQlx0fM4wd1nzqm5BFBi6ILa8/AAAAQWEyxz5Vtos-Bl4c62svQFJIl9z63LSMu1QUt4gdMsRcvHuQwGsQJsZeMWIzTf8qXeRjsTbgYcjjy9NsOwcRcXIqgF7cxiDlbIMZJxiZshDNSjcF18xrGMU2nYGuZ9AkXcQNRQzDDSU6fGTYL7Z2g5ED.jpg?r=f8a",
+      "source": "Netflix Tudum 官方《Havoc》海报"
+    },
+    "dune: part two|2024": {
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "url": "https://miro.medium.com/v2/resize%3Afit%3A1400/1%2AaV3DAzoKvBNg9S2UK6VMlw.jpeg",
+      "source": "电影海报报道《Dune Part Two》"
+    },
+    "ferrari|2023": {
+      "title": "Ferrari",
+      "year": 2023,
+      "url": "https://resizing.flixster.com/i9CeWWf69GItCAWYaYws0z92NSs%3D/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzFiM2FmYWMxLWIyMDEtNDQ3OC04YjU4LWYxNDg4N2MyOWI0YS5qcGc%3D",
+      "source": "Rotten Tomatoes《Ferrari》影片海报"
+    },
+    "the killer|2023": {
+      "title": "The Killer",
+      "year": 2023,
+      "url": "https://media.glamour.es/photos/655f7a796ee8f8bc90e693dc/master/w_1600%2Cc_limit/EN-US_The_Killer_FrontFacingFassbender_Vertical_27x40_RGB.jpg",
+      "source": "《The Killer》2023 Netflix 宣传海报"
+    },
+    "the fall guy|2024": {
+      "title": "The Fall Guy",
+      "year": 2024,
+      "url": "https://artofthemovies.co.uk/cdn/shop/files/fall_guy_may_style_teaser_EB27516_B.jpg?v=1723206447&width=1445",
+      "source": "《The Fall Guy》2024 院线海报"
+    },
+    "killers of the flower moon|2023": {
+      "title": "Killers of the Flower Moon",
+      "year": 2023,
+      "url": "https://www.flickeringmyth.com/wp-content/uploads/2023/08/Killers-of-the-Flower-Moon-posters-1.jpg",
+      "source": "《花月杀手》2023 院线海报"
+    },
+    "no other choice|2025": {
+      "title": "No Other Choice",
+      "year": 2025,
+      "url": "https://nickelodeon.org/wp-content/uploads/2025/12/No-Other-Choice-27x40-1.jpg",
+      "source": "《无可奈何》2025 韩国电影院线海报"
+    },
+    "frankenstein|2025": {
+      "title": "Frankenstein",
+      "year": 2025,
+      "url": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/340/2025/09/17100229/EN-US_FRNK_Teaser_Creator_LabBack_UBA_sRGB_PRE_filmnation.jpg",
+      "source": "《Frankenstein》2025 Netflix 院线预告海报"
+    },
+    "parasite|2019": {
+      "title": "Parasite",
+      "year": 2019,
+      "url": "https://web2-cf-image.cjenm.com/crop/660x950/public/share/metamng/programs/parasite-movie-poster-en-001-03.jpg?v=1677460950",
+      "source": "CJ ENM 电影官方海报"
+    },
+    "the night comes for us|2018": {
+      "title": "The Night Comes for Us",
+      "year": 2018,
+      "url": "https://m.media-amazon.com/images/M/MV5BMWFmYmE4MmEtNjgxNy00NjE1LWFmNzItNGRiMDJjYmFmZDU2XkEyXkFqcGc%40._V1_.jpg",
+      "source": "IMDb 剧照及海报页面"
+    },
+    "john wick: chapter 4|2023": {
+      "title": "John Wick: Chapter 4",
+      "year": 2023,
+      "url": "https://pixeldemonmg.co.uk/cdn/shop/files/JohnWick_1_-gigapixel-art-height-2480px.jpg?v=1711545910&width=1920",
+      "source": "John Wick Chapter 4 电影海报"
+    },
+    "avatar: fire and ash|2025": {
+      "title": "Avatar: Fire and Ash",
+      "year": 2025,
+      "url": "https://media.wdwnt.com/2025/09/avatar-fire-ash-poster.jpeg",
+      "source": "Avatar Fire and Ash 2025 宣传海报"
+    },
+    "accident man: hitman's holiday|2022": {
+      "title": "Accident Man: Hitman's Holiday",
+      "year": 2022,
+      "url": "https://s.movieinsider.com/images/p/658373_m1662646290.jpg",
+      "source": "Movie Insider 《意外杀手2》2022 海报"
+    },
+    "f1|2025": {
+      "title": "F1",
+      "year": 2025,
+      "url": "https://www.movieposters.com/cdn/shop/files/Messenger_creation_2012444122893799.jpg?v=1762980092&width=1024",
+      "source": "F1 The Movie 2025 原版电影海报"
+    },
+    "black phone 2|2025": {
+      "title": "Black Phone 2",
+      "year": 2025,
+      "url": "https://img.toy-people.com/member/174883048016.jpg",
+      "source": "Black Phone 2 2025 官方宣传海报"
+    },
+    "the ritual|2025": {
+      "title": "The Ritual",
+      "year": 2025,
+      "url": "https://cdn.sbisiali.com/news/images/9ae80585-6a65-46c3-ba20-c5ccc5d2c906.jpg",
+      "source": "The Ritual 2025 Al Pacino 电影海报"
     }
   }
 }
