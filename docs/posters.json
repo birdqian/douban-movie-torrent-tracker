@@ -179,9 +179,15 @@
       "title": "The World of Love",
       "year": 2025,
       "source": "IMDb suggestion; matched title and year"
+    },
+    "frankenstein|2025": {
+      "title": "Frankenstein",
+      "year": 2025,
+      "url": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/340/2025/09/17100229/EN-US_FRNK_Teaser_Creator_LabBack_UBA_sRGB_PRE_filmnation.jpg",
+      "source": "《Frankenstein》2025 Netflix 院线预告海报"
     }
   },
   "total_candidates": 367,
-  "verified_count": 30,
+  "verified_count": 31,
   "lookup_attempts": 10
 }
