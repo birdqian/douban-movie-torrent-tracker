@@ -14,7 +14,7 @@
         {
           "id": "kr-adult",
           "label": "成人情欲与关系",
-          "description": "只把有韩国本土观众评价证据的电影标为「本土口碑已核实」；其他成人题材作品显著标注「本土评分未核实」，不因题材相符而当作高分。历史快照不是实时评分。",
+          "description": "只展示韩国本土评价来源及历史时间点可核实的成人情欲题材电影；未核实本土高分者放入候选池，不展示为正式高分推荐。",
           "movies": [
             {
               "title": "隐藏的面孔",
@@ -47,34 +47,6 @@
                 "secondary_source": "https://www.topstarnews.net/news/articleView.html?idxno=15573143"
               },
               "local_rating_status": "verified_historical"
-            },
-            {
-              "title": "解禁男女",
-              "original": "Love and Leashes",
-              "year": 2022,
-              "region": "韩国",
-              "director": "朴贤真",
-              "cast": "徐贤、李濬荣",
-              "tags": [
-                "成人关系",
-                "浪漫喜剧",
-                "权力关系",
-                "本土评分待核实"
-              ],
-              "summary": "两个同事因一项意外发现，开始探索彼此对亲密关系的不同想法。",
-              "why": "成人议题表达鲜明，但不是露骨情色片；海外影评较正面。",
-              "evidence": "韩国本土高分未核实，不能按韩国本土高分选入；海外烂番茄影评为小样本，属于参考信息。",
-              "source": "https://www.rottentomatoes.com/m/love_and_leashes",
-              "detail": "https://www.rottentomatoes.com/m/love_and_leashes",
-              "watch": "https://www.netflix.com/title/81314328",
-              "availability": "Netflix 正版片目页面，地区可用性依账号而异",
-              "local_rating_status": "not_verified",
-              "local_rating": {
-                "platform": "韩国本土评价",
-                "status": "not_verified",
-                "as_of": "2026-12-06",
-                "source": ""
-              }
             }
           ],
           "editorial_policy": {
@@ -90,7 +62,16 @@
                 "source": "https://www.scmp.com/lifestyle/k-drama/k-movies/article/3299067/forbidden-fairytale-movie-review-korean-sex-comedy-park-ji-hyun-too-prudish"
               }
             ]
-          }
+          },
+          "unverified_candidates": [
+            {
+              "title": "解禁男女",
+              "original": "Love and Leashes",
+              "year": 2022,
+              "reason": "韩国本土高分无可靠证据；保留资料，不占正式推荐位",
+              "source": "https://www.rottentomatoes.com/m/love_and_leashes"
+            }
+          ]
         },
         {
           "id": "kr-drama-action",
