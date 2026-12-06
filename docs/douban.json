@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-04T02:18:51+00:00",
-  "count": 251,
+  "updated_at": "2026-12-05T09:32:03+00:00",
+  "count": 305,
   "movies": [
+    {
+      "id": "36787730",
+      "title": "万物生灵",
+      "original": "：2024圣诞特别集 All Creatures Great and Small: 2024 Christmas Special",
+      "year": 2024,
+      "rating": 9.5,
+      "region": "英国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "安迪·海伊",
+        "尼古拉斯·瑞夫"
+      ],
+      "source": "https://movie.douban.com/subject/36787730/",
+      "hasTorrent": false
+    },
     {
       "id": "35861791",
       "title": "初步举证",
@@ -54,6 +71,44 @@
       "hasTorrent": false
     },
     {
+      "id": "35730931",
+      "title": "万物生灵",
+      "original": "：2022圣诞特别集 All Creatures Great and Small: 2022 Christmas Special",
+      "year": 2022,
+      "rating": 9.3,
+      "region": "英国",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "people": [
+        "斯图尔特·斯瓦桑",
+        "尼古拉斯·瑞夫",
+        "卡勒姆·伍德豪斯"
+      ],
+      "source": "https://movie.douban.com/subject/35730931/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35729996",
+      "title": "万物生灵",
+      "original": "：2023圣诞特别集 All Creatures Great and Small: On a Wing and a Prayer",
+      "year": 2023,
+      "rating": 9.2,
+      "region": "英国",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "people": [
+        "乔丹·霍格",
+        "尼古拉斯·瑞夫",
+        "蕾切尔·申顿"
+      ],
+      "source": "https://movie.douban.com/subject/35729996/",
+      "hasTorrent": false
+    },
+    {
       "id": "30484534",
       "title": "摇滚红与黑",
       "original": "Le Rouge et le Noir",
@@ -84,6 +139,26 @@
         "贾斯汀·马丁"
       ],
       "source": "https://movie.douban.com/subject/37293378/",
+      "hasTorrent": false
+    },
+    {
+      "id": "26656728",
+      "title": "泳者之心",
+      "original": "Young Woman and the Sea",
+      "year": 2024,
+      "rating": 9.1,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "传记",
+        "运动"
+      ],
+      "people": [
+        "乔阿吉姆·罗恩尼",
+        "黛西·雷德利",
+        "蒂尔达·格哈姆-哈维"
+      ],
+      "source": "https://movie.douban.com/subject/26656728/",
       "hasTorrent": false
     },
     {
@@ -167,6 +242,23 @@
         "金珍妮"
       ],
       "source": "https://movie.douban.com/subject/35182972/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36787731",
+      "title": "万物生灵",
+      "original": "：2025圣诞特别集 All Creatures Great and Small: 2025 Christmas Special",
+      "year": 2025,
+      "rating": 8.9,
+      "region": "英国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "尼古拉斯·瑞夫",
+        "蕾切尔·申顿"
+      ],
+      "source": "https://movie.douban.com/subject/36787731/",
       "hasTorrent": false
     },
     {
@@ -537,6 +629,26 @@
       "hasTorrent": false
     },
     {
+      "id": "35056243",
+      "title": "十三条命",
+      "original": "Thirteen Lives",
+      "year": 2022,
+      "rating": 8.5,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "传记",
+        "惊悚"
+      ],
+      "people": [
+        "朗·霍华德",
+        "维果·莫腾森",
+        "科林·法瑞尔"
+      ],
+      "source": "https://movie.douban.com/subject/35056243/",
+      "hasTorrent": false
+    },
+    {
       "id": "35451044",
       "title": "邻居",
       "original": "Neighbours",
@@ -606,6 +718,25 @@
         "玛雅·霍克"
       ],
       "source": "https://movie.douban.com/subject/36090457/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36587123",
+      "title": "古宅老友记",
+      "original": "：2023圣诞特别集 Ghosts: 2023 Christmas Special",
+      "year": 2023,
+      "rating": 8.4,
+      "region": "英国",
+      "genres": [
+        "喜剧",
+        "奇幻"
+      ],
+      "people": [
+        "西蒙·海琳德",
+        "夏洛特·里奇",
+        "基尔·史密斯·拜诺"
+      ],
+      "source": "https://movie.douban.com/subject/36587123/",
       "hasTorrent": false
     },
     {
@@ -699,6 +830,46 @@
         "米格尔·贝尔纳尔德阿尤"
       ],
       "source": "https://movie.douban.com/subject/37215318/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36963105",
+      "title": "目击者约瑟芬",
+      "original": "Josephine",
+      "year": 2026,
+      "rating": 8.3,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "犯罪",
+        "惊悚"
+      ],
+      "people": [
+        "贝丝·德阿拉霍",
+        "查宁·塔图姆",
+        "陈静"
+      ],
+      "source": "https://movie.douban.com/subject/36963105/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35641228",
+      "title": "野马九号",
+      "original": "Wild Horse Nine",
+      "year": 2026,
+      "rating": 8.3,
+      "region": "英国",
+      "genres": [
+        "剧情",
+        "犯罪",
+        "惊悚"
+      ],
+      "people": [
+        "马丁·麦克唐纳",
+        "约翰·马尔科维奇",
+        "山姆·洛克威尔"
+      ],
+      "source": "https://movie.douban.com/subject/35641228/",
       "hasTorrent": false
     },
     {
@@ -865,6 +1036,26 @@
       "hasTorrent": false
     },
     {
+      "id": "36689857",
+      "title": "荒野机器人",
+      "original": "The Wild Robot",
+      "year": 2024,
+      "rating": 8.2,
+      "region": "美国",
+      "genres": [
+        "科幻",
+        "动画",
+        "冒险"
+      ],
+      "people": [
+        "克里斯·桑德斯",
+        "露皮塔·尼永奥",
+        "佩德罗·帕斯卡"
+      ],
+      "source": "https://movie.douban.com/subject/36689857/",
+      "hasTorrent": false
+    },
+    {
       "id": "36369460",
       "title": "郊游",
       "original": "",
@@ -953,6 +1144,25 @@
       "hasTorrent": false
     },
     {
+      "id": "35008440",
+      "title": "唐顿庄园",
+      "original": "2 Downton Abbey: A New Era",
+      "year": 2022,
+      "rating": 8.2,
+      "region": "英国",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "people": [
+        "西蒙·柯蒂斯",
+        "米歇尔·道克瑞",
+        "休·博纳维尔"
+      ],
+      "source": "https://movie.douban.com/subject/35008440/",
+      "hasTorrent": false
+    },
+    {
       "id": "35203204",
       "title": "对我来说非常珍贵的你",
       "original": "",
@@ -1003,6 +1213,26 @@
         "李星民"
       ],
       "source": "https://movie.douban.com/subject/30241298/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37496381",
+      "title": "夜店小子",
+      "original": "Club Kid",
+      "year": 2026,
+      "rating": 8.1,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "同性"
+      ],
+      "people": [
+        "乔丹·菲尔斯特曼",
+        "乔丹·菲尔斯特曼",
+        "雷吉·阿布索勒姆"
+      ],
+      "source": "https://movie.douban.com/subject/37496381/",
       "hasTorrent": false
     },
     {
@@ -1114,6 +1344,50 @@
         "克里斯托弗·邓汉"
       ],
       "source": "https://movie.douban.com/subject/35736202/",
+      "hasTorrent": false
+    },
+    {
+      "id": "25868125",
+      "title": "穿靴子的猫",
+      "original": "2 Puss in Boots: The Last Wish",
+      "year": 2022,
+      "rating": 8.1,
+      "region": "美国",
+      "genres": [
+        "喜剧",
+        "爱情",
+        "动画",
+        "悬疑",
+        "奇幻",
+        "冒险",
+        "歌舞"
+      ],
+      "people": [
+        "乔尔·克劳福德",
+        "贾努埃尔·梅尔卡多",
+        "安东尼奥·班德拉斯",
+        "萨尔玛·海耶克"
+      ],
+      "source": "https://movie.douban.com/subject/25868125/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35235813",
+      "title": "祝你好运",
+      "original": "，里奥·格兰德 Good Luck to You, Leo Grande",
+      "year": 2022,
+      "rating": 8.1,
+      "region": "英国",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "people": [
+        "苏菲·海德",
+        "艾玛·汤普森",
+        "达利尔·麦克科马克"
+      ],
+      "source": "https://movie.douban.com/subject/35235813/",
       "hasTorrent": false
     },
     {
@@ -1253,6 +1527,26 @@
       "hasTorrent": false
     },
     {
+      "id": "37344902",
+      "title": "小羊肖恩",
+      "original": "3：怪兽来袭 Shaun the Sheep: The Beast of Mossy Bottom",
+      "year": 2026,
+      "rating": 8.0,
+      "region": "英国",
+      "genres": [
+        "喜剧",
+        "动画"
+      ],
+      "people": [
+        "史蒂夫·考克斯",
+        "马修·沃克",
+        "贾斯汀·弗莱彻",
+        "约翰·斯帕克斯"
+      ],
+      "source": "https://movie.douban.com/subject/37344902/",
+      "hasTorrent": false
+    },
+    {
       "id": "36176155",
       "title": "一战再战",
       "original": "One Battle After Another",
@@ -1310,6 +1604,86 @@
       "hasTorrent": false
     },
     {
+      "id": "26087471",
+      "title": "俄罗斯方块",
+      "original": "Tetris",
+      "year": 2023,
+      "rating": 8.0,
+      "region": "英国",
+      "genres": [
+        "剧情",
+        "传记",
+        "历史",
+        "惊悚"
+      ],
+      "people": [
+        "乔·拜尔德",
+        "塔伦·埃哲顿",
+        "尼基塔·叶甫列莫夫"
+      ],
+      "source": "https://movie.douban.com/subject/26087471/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35284253",
+      "title": "青春变形记",
+      "original": "Turning Red",
+      "year": 2022,
+      "rating": 8.0,
+      "region": "美国",
+      "genres": [
+        "喜剧",
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "石之予",
+        "姜晋安",
+        "吴珊卓"
+      ],
+      "source": "https://movie.douban.com/subject/35284253/",
+      "hasTorrent": false
+    },
+    {
+      "id": "6893932",
+      "title": "壮志凌云",
+      "original": "2：独行侠 Top Gun: Maverick",
+      "year": 2022,
+      "rating": 8.0,
+      "region": "美国",
+      "genres": [
+        "动作"
+      ],
+      "people": [
+        "约瑟夫·科辛斯基",
+        "汤姆·克鲁斯",
+        "詹妮弗·康纳利"
+      ],
+      "source": "https://movie.douban.com/subject/6893932/",
+      "hasTorrent": false
+    },
+    {
+      "id": "34467461",
+      "title": "巴比伦",
+      "original": "Babylon",
+      "year": 2022,
+      "rating": 8.0,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "历史"
+      ],
+      "people": [
+        "达米恩·查泽雷",
+        "布拉德·皮特",
+        "玛格特·罗比"
+      ],
+      "source": "https://movie.douban.com/subject/34467461/",
+      "hasTorrent": false
+    },
+    {
       "id": "34982759",
       "title": "玫瑰岛的不可思议的历史",
       "original": "L'incredibile storia dell'Isola delle Rose",
@@ -1323,6 +1697,105 @@
         "希德尼·希比利亚"
       ],
       "source": "https://movie.douban.com/subject/34982759/",
+      "hasTorrent": false
+    },
+    {
+      "id": "34960078",
+      "title": "变形金刚",
+      "original": "：起源 Transformers One",
+      "year": 2024,
+      "rating": 7.9,
+      "region": "美国",
+      "genres": [
+        "动作",
+        "科幻",
+        "动画",
+        "冒险"
+      ],
+      "people": [
+        "乔什·库雷",
+        "克里斯·海姆斯沃斯",
+        "布莱恩·泰里·亨利"
+      ],
+      "source": "https://movie.douban.com/subject/34960078/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36960439",
+      "title": "昨日青春",
+      "original": "Happyend",
+      "year": 2024,
+      "rating": 7.9,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "空音央",
+        "栗原飒人",
+        "日高由起刀"
+      ],
+      "source": "https://movie.douban.com/subject/36960439/",
+      "hasTorrent": false
+    },
+    {
+      "id": "34795100",
+      "title": "网络谜踪",
+      "original": "2 Missing",
+      "year": 2023,
+      "rating": 7.9,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "惊悚"
+      ],
+      "people": [
+        "尼古拉斯·D·约翰逊",
+        "威尔·梅瑞克",
+        "蒂姆·格里芬",
+        "艾娃·扎里亚·李"
+      ],
+      "source": "https://movie.douban.com/subject/34795100/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35284237",
+      "title": "银河护卫队",
+      "original": "：假日特辑 The Guardians of the Galaxy Holiday Special",
+      "year": 2022,
+      "rating": 7.9,
+      "region": "美国",
+      "genres": [
+        "喜剧",
+        "动作",
+        "科幻",
+        "冒险"
+      ],
+      "people": [
+        "詹姆斯·古恩",
+        "克里斯·帕拉特",
+        "庞·克莱门捷夫"
+      ],
+      "source": "https://movie.douban.com/subject/35284237/",
+      "hasTorrent": false
+    },
+    {
+      "id": "34969348",
+      "title": "伊尼舍林的报丧女妖",
+      "original": "The Banshees of Inisherin",
+      "year": 2022,
+      "rating": 7.9,
+      "region": "爱尔兰",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "people": [
+        "马丁·麦克唐纳",
+        "科林·法瑞尔",
+        "布莱丹·格里森"
+      ],
+      "source": "https://movie.douban.com/subject/34969348/",
       "hasTorrent": false
     },
     {
@@ -1357,6 +1830,64 @@
         "克里斯蒂安·蒙吉"
       ],
       "source": "https://movie.douban.com/subject/37168181/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35765242",
+      "title": "茫然女王",
+      "original": "Queen At Sea",
+      "year": 2026,
+      "rating": 7.8,
+      "region": "英国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "兰斯·汉默",
+        "朱丽叶·比诺什",
+        "安娜·考尔德-马歇尔"
+      ],
+      "source": "https://movie.douban.com/subject/35765242/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36887293",
+      "title": "登峰传奇",
+      "original": "：丹增诺盖 Tenzing",
+      "year": 2026,
+      "rating": 7.8,
+      "region": "澳大利亚",
+      "genres": [
+        "剧情",
+        "传记",
+        "历史",
+        "冒险"
+      ],
+      "people": [
+        "詹妮弗·皮多姆",
+        "更登彭措",
+        "汤姆·希德勒斯顿"
+      ],
+      "source": "https://movie.douban.com/subject/36887293/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37005312",
+      "title": "幸运有八只触手",
+      "original": "Remarkably Bright Creatures",
+      "year": 2026,
+      "rating": 7.8,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "people": [
+        "奥利维亚·纽曼",
+        "莎莉·菲尔德",
+        "刘易斯·普尔曼"
+      ],
+      "source": "https://movie.douban.com/subject/37005312/",
       "hasTorrent": false
     },
     {
@@ -1448,6 +1979,167 @@
       "hasTorrent": false
     },
     {
+      "id": "36803039",
+      "title": "便衣警察",
+      "original": "Plainclothes",
+      "year": 2025,
+      "rating": 7.8,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "爱情",
+        "惊悚"
+      ],
+      "people": [
+        "卡门·艾米",
+        "汤姆·布莱斯",
+        "拉塞尔·托维"
+      ],
+      "source": "https://movie.douban.com/subject/36803039/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36399569",
+      "title": "查克的一生",
+      "original": "The Life of Chuck",
+      "year": 2024,
+      "rating": 7.8,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "科幻",
+        "奇幻"
+      ],
+      "people": [
+        "迈克·弗拉纳根",
+        "汤姆·希德勒斯顿",
+        "马克·哈米尔"
+      ],
+      "source": "https://movie.douban.com/subject/36399569/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37143090",
+      "title": "扯淡生命史",
+      "original": "Cunk on Life",
+      "year": 2024,
+      "rating": 7.8,
+      "region": "英国",
+      "genres": [
+        "喜剧"
+      ],
+      "people": [
+        "阿尔·坎贝尔",
+        "戴安·摩根",
+        "米歇尔·格里尼奇"
+      ],
+      "source": "https://movie.douban.com/subject/37143090/",
+      "hasTorrent": false
+    },
+    {
+      "id": "27199894",
+      "title": "超级马力欧兄弟大电影",
+      "original": "The Super Mario Bros. Movie",
+      "year": 2023,
+      "rating": 7.8,
+      "region": "美国",
+      "genres": [
+        "喜剧",
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "亚伦·霍瓦斯",
+        "迈克尔·杰勒尼克",
+        "克里斯·帕拉特",
+        "安雅·泰勒-乔伊"
+      ],
+      "source": "https://movie.douban.com/subject/27199894/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35496212",
+      "title": "留校联盟",
+      "original": "The Holdovers",
+      "year": 2023,
+      "rating": 7.8,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "people": [
+        "亚历山大·佩恩",
+        "保罗·吉亚玛提",
+        "多米尼克·塞萨"
+      ],
+      "source": "https://movie.douban.com/subject/35496212/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35900773",
+      "title": "小小恶信件",
+      "original": "Wicked Little Letters",
+      "year": 2023,
+      "rating": 7.8,
+      "region": "英国",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "历史",
+        "犯罪",
+        "悬疑"
+      ],
+      "people": [
+        "西娅·夏罗克",
+        "杰西·巴克利",
+        "奥利维娅·科尔曼"
+      ],
+      "source": "https://movie.douban.com/subject/35900773/",
+      "hasTorrent": false
+    },
+    {
+      "id": "4811774",
+      "title": "阿凡达",
+      "original": "：水之道 Avatar: The Way of Water",
+      "year": 2022,
+      "rating": 7.8,
+      "region": "美国",
+      "genres": [
+        "动作",
+        "科幻",
+        "冒险"
+      ],
+      "people": [
+        "詹姆斯·卡梅隆",
+        "萨姆·沃辛顿",
+        "佐伊·索尔达娜"
+      ],
+      "source": "https://movie.douban.com/subject/4811774/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35118954",
+      "title": "子弹列车",
+      "original": "Bullet Train",
+      "year": 2022,
+      "rating": 7.8,
+      "region": "美国",
+      "genres": [
+        "喜剧",
+        "动作",
+        "惊悚"
+      ],
+      "people": [
+        "大卫·雷奇",
+        "布拉德·皮特",
+        "乔伊·金"
+      ],
+      "source": "https://movie.douban.com/subject/35118954/",
+      "hasTorrent": false
+    },
+    {
       "id": "37342630",
       "title": "突如其来",
       "original": "Soudain",
@@ -1463,6 +2155,49 @@
         "冈本多绪"
       ],
       "source": "https://movie.douban.com/subject/37342630/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37383586",
+      "title": "童话继姐妹",
+      "original": "Steps",
+      "year": 2026,
+      "rating": 7.7,
+      "region": "美国",
+      "genres": [
+        "喜剧",
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "约翰·瑞帕",
+        "祖小云",
+        "黄阿丽",
+        "阿曼达·塞弗里德"
+      ],
+      "source": "https://movie.douban.com/subject/37383586/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37296243",
+      "title": "克里夫·布斯的惊险再冒险",
+      "original": "The Further Mis-Adventures of Cliff Booth",
+      "year": 2026,
+      "rating": 7.7,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "犯罪",
+        "惊悚"
+      ],
+      "people": [
+        "大卫·芬奇",
+        "布拉德·皮特",
+        "伊丽莎白·德比齐"
+      ],
+      "source": "https://movie.douban.com/subject/37296243/",
       "hasTorrent": false
     },
     {
@@ -1537,6 +2272,62 @@
       "hasTorrent": false
     },
     {
+      "id": "33406097",
+      "title": "星条红与皇室蓝",
+      "original": "Red, White & Royal Blue",
+      "year": 2023,
+      "rating": 7.7,
+      "region": "美国",
+      "genres": [
+        "喜剧",
+        "爱情",
+        "同性"
+      ],
+      "people": [
+        "马修·洛佩兹",
+        "泰勒·扎克哈尔·佩雷斯",
+        "尼古拉斯·加利齐纳"
+      ],
+      "source": "https://movie.douban.com/subject/33406097/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35361159",
+      "title": "一个人的朝圣",
+      "original": "The Unlikely Pilgrimage of Harold Fry",
+      "year": 2023,
+      "rating": 7.7,
+      "region": "英国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "希提·麦克唐纳",
+        "吉姆·布劳德本特",
+        "佩内洛普·威尔顿"
+      ],
+      "source": "https://movie.douban.com/subject/35361159/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35801819",
+      "title": "珀尔",
+      "original": "Pearl",
+      "year": 2022,
+      "rating": 7.7,
+      "region": "新西兰",
+      "genres": [
+        "恐怖"
+      ],
+      "people": [
+        "缇·威斯特",
+        "米娅·高斯",
+        "大卫·科伦斯韦"
+      ],
+      "source": "https://movie.douban.com/subject/35801819/",
+      "hasTorrent": false
+    },
+    {
       "id": "37487816",
       "title": "故土",
       "original": "Fatherland",
@@ -1551,6 +2342,25 @@
         "帕维乌·帕夫利科夫斯基"
       ],
       "source": "https://movie.douban.com/subject/37487816/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36772727",
+      "title": "500英里 500 Miles",
+      "original": "500英里 500 Miles",
+      "year": 2026,
+      "rating": 7.6,
+      "region": "英国",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "people": [
+        "摩根·马修斯",
+        "比尔·奈伊",
+        "罗曼·格里芬·戴维斯"
+      ],
+      "source": "https://movie.douban.com/subject/36772727/",
       "hasTorrent": false
     },
     {
@@ -1629,6 +2439,144 @@
       "hasTorrent": false
     },
     {
+      "id": "35882838",
+      "title": "某种物质",
+      "original": "The Substance",
+      "year": 2024,
+      "rating": 7.6,
+      "region": "法国",
+      "genres": [
+        "剧情",
+        "恐怖"
+      ],
+      "people": [
+        "科拉莉·法尔雅",
+        "黛米·摩尔",
+        "玛格丽特·库里"
+      ],
+      "source": "https://movie.douban.com/subject/35882838/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36299051",
+      "title": "夏日之书",
+      "original": "The Summer Book",
+      "year": 2024,
+      "rating": 7.6,
+      "region": "美国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "查理·麦克道威尔",
+        "格伦·克洛斯",
+        "英格瓦·埃盖特·西古德松"
+      ],
+      "source": "https://movie.douban.com/subject/36299051/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35948807",
+      "title": "秘密会议",
+      "original": "Conclave",
+      "year": 2024,
+      "rating": 7.6,
+      "region": "英国",
+      "genres": [
+        "剧情",
+        "惊悚"
+      ],
+      "people": [
+        "爱德华·贝尔格",
+        "拉尔夫·费因斯",
+        "斯坦利·图齐"
+      ],
+      "source": "https://movie.douban.com/subject/35948807/",
+      "hasTorrent": false
+    },
+    {
+      "id": "30433455",
+      "title": "碟中谍",
+      "original": "7：致命清算 Mission: Impossible – Dead Reckoning Part One",
+      "year": 2023,
+      "rating": 7.6,
+      "region": "美国",
+      "genres": [
+        "动作",
+        "惊悚",
+        "冒险"
+      ],
+      "people": [
+        "克里斯托弗·麦奎里",
+        "汤姆·克鲁斯",
+        "海莉·阿特维尔"
+      ],
+      "source": "https://movie.douban.com/subject/30433455/",
+      "hasTorrent": false
+    },
+    {
+      "id": "3011317",
+      "title": "闪电侠",
+      "original": "The Flash",
+      "year": 2023,
+      "rating": 7.6,
+      "region": "美国",
+      "genres": [
+        "动作",
+        "科幻",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "安德斯·穆斯切蒂",
+        "埃兹拉·米勒",
+        "本·阿弗莱克"
+      ],
+      "source": "https://movie.douban.com/subject/3011317/",
+      "hasTorrent": false
+    },
+    {
+      "id": "26584673",
+      "title": "龙与地下城",
+      "original": "：侠盗荣耀 Dungeons & Dragons: Honor Among Thieves",
+      "year": 2023,
+      "rating": 7.6,
+      "region": "美国",
+      "genres": [
+        "动作",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "约翰·弗朗西斯·戴利",
+        "乔纳森·戈尔茨坦",
+        "克里斯·派恩",
+        "米歇尔·罗德里格兹"
+      ],
+      "source": "https://movie.douban.com/subject/26584673/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35230876",
+      "title": "沼泽深处的女孩",
+      "original": "Where the Crawdads Sing",
+      "year": 2022,
+      "rating": 7.6,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "爱情",
+        "悬疑"
+      ],
+      "people": [
+        "奥利维亚·纽曼",
+        "黛西·埃德加-琼斯",
+        "泰勒·约翰·史密斯"
+      ],
+      "source": "https://movie.douban.com/subject/35230876/",
+      "hasTorrent": false
+    },
+    {
       "id": "36918069",
       "title": "绵羊侦探团",
       "original": "The Sheep Detectives",
@@ -1681,6 +2629,49 @@
         "瓦伦丁·坎帕涅"
       ],
       "source": "https://movie.douban.com/subject/37148241/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37317906",
+      "title": "忘却之岛",
+      "original": "Forgotten Island",
+      "year": 2026,
+      "rating": 7.5,
+      "region": "美国",
+      "genres": [
+        "喜剧",
+        "动作",
+        "动画",
+        "奇幻",
+        "冒险",
+        "歌舞"
+      ],
+      "people": [
+        "乔尔·克劳福德",
+        "贾努埃尔·梅尔卡多",
+        "加布里埃拉·威尔森",
+        "莉扎·索贝拉诺"
+      ],
+      "source": "https://movie.douban.com/subject/37317906/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36912404",
+      "title": "寻找艾米丽",
+      "original": "Finding Emily",
+      "year": 2026,
+      "rating": 7.5,
+      "region": "英国",
+      "genres": [
+        "喜剧",
+        "爱情"
+      ],
+      "people": [
+        "艾丽西娅·麦克唐纳",
+        "安格瑞·赖斯",
+        "斯派克·费恩"
+      ],
+      "source": "https://movie.douban.com/subject/36912404/",
       "hasTorrent": false
     },
     {
@@ -1792,6 +2783,85 @@
         "埃迪·沃勒"
       ],
       "source": "https://movie.douban.com/subject/36623663/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36899331",
+      "title": "危情蜻蜓",
+      "original": "Dragonfly",
+      "year": 2025,
+      "rating": 7.5,
+      "region": "英国",
+      "genres": [
+        "剧情",
+        "惊悚"
+      ],
+      "people": [
+        "保罗·安德鲁·威廉姆斯",
+        "安德丽娅·赖斯伯勒",
+        "布兰达·布莱斯"
+      ],
+      "source": "https://movie.douban.com/subject/36899331/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35722688",
+      "title": "盟约",
+      "original": "The Covenant",
+      "year": 2023,
+      "rating": 7.5,
+      "region": "英国",
+      "genres": [
+        "动作",
+        "战争",
+        "惊悚"
+      ],
+      "people": [
+        "盖·里奇",
+        "杰克·吉伦哈尔",
+        "达尔·萨利姆"
+      ],
+      "source": "https://movie.douban.com/subject/35722688/",
+      "hasTorrent": false
+    },
+    {
+      "id": "30314848",
+      "title": "瞬息全宇宙",
+      "original": "Everything Everywhere All at Once",
+      "year": 2022,
+      "rating": 7.5,
+      "region": "美国",
+      "genres": [
+        "喜剧",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "关家永",
+        "丹尼尔·施纳特",
+        "杨紫琼",
+        "许玮伦"
+      ],
+      "source": "https://movie.douban.com/subject/30314848/",
+      "hasTorrent": false
+    },
+    {
+      "id": "27066152",
+      "title": "悲情三角",
+      "original": "Triangle of Sadness",
+      "year": 2022,
+      "rating": 7.5,
+      "region": "瑞典",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "people": [
+        "鲁本·奥斯特伦德",
+        "哈里斯·迪金森",
+        "查尔比·迪恩·科里克"
+      ],
+      "source": "https://movie.douban.com/subject/27066152/",
       "hasTorrent": false
     },
     {
