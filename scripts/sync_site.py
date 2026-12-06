@@ -64,9 +64,19 @@ def main():
             "source": m.get("douban_url") or ("https://movie.douban.com/subject/" + str(m.get("douban_id")) + "/"),
             "hasTorrent": bool(m.get("torrent"))
         })
+    regional = json.loads((DATA / "regional_collections.json").read_text("utf-8"))
+    for group in regional.get("groups", []):
+        for section in group.get("sections", []):
+            for film in section.get("movies", []):
+                if not 2022 <= int(film.get("year", 0)) <= 2026:
+                    raise ValueError("Regional movie outside 2022-2026: " + str(film.get("title")))
+                for field in ("title", "original", "source", "evidence", "summary"):
+                    if not film.get(field):
+                        raise ValueError("Regional movie missing " + field + ": " + str(film))
     DOCS.mkdir(exist_ok=True)
     (DOCS / "weekly.json").write_text(json.dumps({"issues": sorted(issues, key=lambda i: i["issue_date"], reverse=True)}, ensure_ascii=False, indent=2) + "\n", "utf-8")
     (DOCS / "douban.json").write_text(json.dumps({"updated_at": watch.get("updated_at"), "count": len(movies), "movies": movies}, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    (DOCS / "collections.json").write_text(json.dumps(regional, ensure_ascii=False, indent=2) + "\n", "utf-8")
     (DOCS / ".nojekyll").touch()
     print(f"Built {len(issues)} editorial issue(s), {len(movies)} Douban entries")
     print("Editorial freshness remains tied to actual issue_date, NOT build time.")
