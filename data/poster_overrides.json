@@ -1,0 +1,72 @@
+{
+  "updated_at": "2026-12-06",
+  "notes": "静态查证海报图源，单个图片加载失败时页面自动展示片名字卡；未经核实的图片不猜测",
+  "posters": {
+    "hidden face|2024": {
+      "url": "https://www.moviexclusive.com/Files/sh-hiddenface-9january2025.jpg",
+      "source": "verified poster image result",
+      "title": "Hidden Face",
+      "year": 2024
+    },
+    "love and leashes|2022": {
+      "url": "https://cdn.medcom.id/images/library/img/hiburan/2024/love%20and%20leashes.jpg",
+      "source": "verified poster image result",
+      "title": "Love and Leashes",
+      "year": 2022
+    },
+    "decision to leave|2022": {
+      "url": "https://www.impawards.com/intl/south_korea/2022/posters/decision_to_leave_xlg.jpg",
+      "source": "verified poster image result",
+      "title": "Decision to Leave",
+      "year": 2022
+    },
+    "the childe|2023": {
+      "url": "https://theseoulstory.com/wp-content/uploads/2023/07/The-Childe_Teaser_IG-Poster_28-Jun.jpg",
+      "source": "verified poster image result",
+      "title": "The Childe",
+      "year": 2023
+    },
+    "the roundup: punishment|2024": {
+      "url": "https://www.elle.vn/app/uploads/2024/11/27/621452/poster-phim-han-vay-ham-ke-trung-phat.jpg",
+      "source": "verified poster image result",
+      "title": "The Roundup: Punishment",
+      "year": 2024
+    },
+    "anatomy of a fall|2023": {
+      "url": "https://media2.firstshowing.net/firstshowing/img15/AnatomyofaFallPosterRedmainimg599.jpg",
+      "source": "verified poster image result",
+      "title": "Anatomy of a Fall",
+      "year": 2023
+    },
+    "la chimera|2023": {
+      "url": "https://www.cinema.de/sites/default/files/styles/schema_org/public/sync/img.tvspielfilm.de/9b/3e/b0/6552305756a8eb1d3bb03e9b.jpeg?itok=BzuHsB8i",
+      "source": "verified poster image result",
+      "title": "La Chimera",
+      "year": 2023
+    },
+    "sentimental value|2025": {
+      "url": "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/122/2025/09/09122440/MV5BNTMwMTk0Y2QtY2VhNy00OGYwLThkMjMtZjkwMGI3MTJiMjAyXkEyXkFqcGc%40._V1_-scaled.jpg",
+      "source": "verified poster image result",
+      "title": "Sentimental Value",
+      "year": 2025
+    },
+    "close|2022": {
+      "url": "https://resizing.flixster.com/Vp4WsWzXgyhPKlv5co0hQOfEoUY%3D/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzkzMzFiNGQ4LTY3Y2ItNDVlNy1iN2YxLWRhM2FhM2JmM2UwNC5wbmc%3D",
+      "source": "verified poster image result",
+      "title": "Close",
+      "year": 2022
+    },
+    "the girl with the needle|2024": {
+      "url": "https://resizing.flixster.com/1T8IA0wiy1ugg2njG4QxaHhzrVw%3D/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzM5YjMwMDI4LTczNmYtNGQwMC1iY2EzLTRhMThjYjIxMGVjMi5qcGc%3D",
+      "source": "verified poster image result",
+      "title": "The Girl with the Needle",
+      "year": 2024
+    },
+    "sound of falling|2025": {
+      "url": "https://resizing.flixster.com/ep0noWpvD4Cm3y5Rwj_OvsrTpWg%3D/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzU3YjI1MzVhLTQ0ZTctNDdkMC04YjQyLTdhMTZmYzA3NmE1Zi5qcGc%3D",
+      "source": "verified poster image result",
+      "title": "Sound of Falling",
+      "year": 2025
+    }
+  }
+}
