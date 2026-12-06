@@ -29,7 +29,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Validate and generate website data
-        run: |\n          python scripts/sync_site.py\n          python scripts/export_offline_site.py --out docs/bird-cinema-offline.html
+        run: |
+          python scripts/sync_site.py
+          python scripts/export_offline_site.py --out docs/bird-cinema-offline.html
       - name: Save refreshed website data
         run: |
           git config user.name "dmt-bot"
