@@ -1,6 +1,6 @@
 {
  "version": 4,
- "count": 72,
+ "count": 95,
  "people": [
   {
    "name": "巴勃罗·贝格尔",
@@ -648,6 +648,213 @@
    "film_en": "The Half of It",
    "film_year": 2020,
    "douban_rating": 8.1,
+   "rt_score": 97
+  },
+  {
+   "name": "安迪·海伊",
+   "via": "crew",
+   "film_zh": "万物生灵",
+   "film_en": "：2024圣诞特别集 All Creatures Great and Small: 2024 Christmas Special",
+   "film_year": 2024,
+   "douban_rating": 9.5,
+   "rt_score": 99
+  },
+  {
+   "name": "尼古拉斯·瑞夫",
+   "via": "crew",
+   "film_zh": "万物生灵",
+   "film_en": "：2024圣诞特别集 All Creatures Great and Small: 2024 Christmas Special",
+   "film_year": 2024,
+   "douban_rating": 9.5,
+   "rt_score": 99
+  },
+  {
+   "name": "斯图尔特·斯瓦桑",
+   "via": "crew",
+   "film_zh": "万物生灵",
+   "film_en": "：2022圣诞特别集 All Creatures Great and Small: 2022 Christmas Special",
+   "film_year": 2022,
+   "douban_rating": 9.3,
+   "rt_score": 99
+  },
+  {
+   "name": "卡勒姆·伍德豪斯",
+   "via": "crew",
+   "film_zh": "万物生灵",
+   "film_en": "：2022圣诞特别集 All Creatures Great and Small: 2022 Christmas Special",
+   "film_year": 2022,
+   "douban_rating": 9.3,
+   "rt_score": 99
+  },
+  {
+   "name": "萨缪尔·韦斯特",
+   "via": "crew",
+   "film_zh": "万物生灵",
+   "film_en": "：2022圣诞特别集 All Creatures Great and Small: 2022 Christmas Special",
+   "film_year": 2022,
+   "douban_rating": 9.3,
+   "rt_score": 99
+  },
+  {
+   "name": "蕾切尔·申顿",
+   "via": "crew",
+   "film_zh": "万物生灵",
+   "film_en": "：2022圣诞特别集 All Creatures Great and Small: 2022 Christmas Special",
+   "film_year": 2022,
+   "douban_rating": 9.3,
+   "rt_score": 99
+  },
+  {
+   "name": "乔丹·霍格",
+   "via": "crew",
+   "film_zh": "万物生灵",
+   "film_en": "：2023圣诞特别集 All Creatures Great and Small: On a Wing and a Prayer",
+   "film_year": 2023,
+   "douban_rating": 9.2,
+   "rt_score": 99
+  },
+  {
+   "name": "安娜·梅德利",
+   "via": "crew",
+   "film_zh": "万物生灵",
+   "film_en": "：2023圣诞特别集 All Creatures Great and Small: On a Wing and a Prayer",
+   "film_year": 2023,
+   "douban_rating": 9.2,
+   "rt_score": 99
+  },
+  {
+   "name": "贝丝·德阿拉霍",
+   "via": "crew",
+   "film_zh": "目击者约瑟芬",
+   "film_en": "Josephine",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 97
+  },
+  {
+   "name": "查宁·塔图姆",
+   "via": "crew",
+   "film_zh": "目击者约瑟芬",
+   "film_en": "Josephine",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 97
+  },
+  {
+   "name": "陈静",
+   "via": "crew",
+   "film_zh": "目击者约瑟芬",
+   "film_en": "Josephine",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 97
+  },
+  {
+   "name": "梅森·里夫斯",
+   "via": "crew",
+   "film_zh": "目击者约瑟芬",
+   "film_en": "Josephine",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 97
+  },
+  {
+   "name": "菲利普·埃廷格",
+   "via": "crew",
+   "film_zh": "目击者约瑟芬",
+   "film_en": "Josephine",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 97
+  },
+  {
+   "name": "马丁·麦克唐纳",
+   "via": "crew",
+   "film_zh": "野马九号",
+   "film_en": "Wild Horse Nine",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 93
+  },
+  {
+   "name": "约翰·马尔科维奇",
+   "via": "crew",
+   "film_zh": "野马九号",
+   "film_en": "Wild Horse Nine",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 93
+  },
+  {
+   "name": "山姆·洛克威尔",
+   "via": "crew",
+   "film_zh": "野马九号",
+   "film_en": "Wild Horse Nine",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 93
+  },
+  {
+   "name": "史蒂夫·布西密",
+   "via": "crew",
+   "film_zh": "野马九号",
+   "film_en": "Wild Horse Nine",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 93
+  },
+  {
+   "name": "玛丽安娜·迪·吉拉莫",
+   "via": "crew",
+   "film_zh": "野马九号",
+   "film_en": "Wild Horse Nine",
+   "film_year": 2026,
+   "douban_rating": 8.3,
+   "rt_score": 93
+  },
+  {
+   "name": "克里斯·桑德斯",
+   "via": "crew",
+   "film_zh": "荒野机器人",
+   "film_en": "The Wild Robot",
+   "film_year": 2024,
+   "douban_rating": 8.2,
+   "rt_score": 97
+  },
+  {
+   "name": "露皮塔·尼永奥",
+   "via": "crew",
+   "film_zh": "荒野机器人",
+   "film_en": "The Wild Robot",
+   "film_year": 2024,
+   "douban_rating": 8.2,
+   "rt_score": 97
+  },
+  {
+   "name": "佩德罗·帕斯卡",
+   "via": "crew",
+   "film_zh": "荒野机器人",
+   "film_en": "The Wild Robot",
+   "film_year": 2024,
+   "douban_rating": 8.2,
+   "rt_score": 97
+  },
+  {
+   "name": "基特·康纳",
+   "via": "crew",
+   "film_zh": "荒野机器人",
+   "film_en": "The Wild Robot",
+   "film_year": 2024,
+   "douban_rating": 8.2,
+   "rt_score": 97
+  },
+  {
+   "name": "凯瑟琳·奥哈拉",
+   "via": "crew",
+   "film_zh": "荒野机器人",
+   "film_en": "The Wild Robot",
+   "film_year": 2024,
+   "douban_rating": 8.2,
    "rt_score": 97
   }
  ]
