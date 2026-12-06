@@ -14,7 +14,7 @@
         {
           "id": "kr-adult",
           "label": "成人情欲与关系",
-          "description": "韩国本土评价优先；分级、爱情和情色不是同一概念，不承诺每部都属于限制级。",
+          "description": "只把有韩国本土观众评价证据的电影标为「本土口碑已核实」；其他成人题材作品显著标注「本土评分未核实」，不因题材相符而当作高分。历史快照不是实时评分。",
           "movies": [
             {
               "title": "隐藏的面孔",
@@ -29,12 +29,24 @@
                 "限制级"
               ],
               "summary": "未婚妻离奇失踪后，一位指挥家和新来的大提琴手之间出现隐秘的情感与猜疑。",
-              "why": "成人情欲与密室心理悬疑结合，韩国本土实际观影评价有明确佐证。",
-              "evidence": "韩国 CGV Golden Egg 观众指数 92%（2024-11-22报道；历史数据，非实时值）",
+              "why": "韩国本土 CGV 观众指数有新闻记录，但不能把不同日期的数值视为稳定实时评分；影片将成人情欲与心理惊悚结合。",
+              "evidence": "CGV Golden Egg 韩国购票观众指数：2024-11-20 开映报道 96%；2024-11-22 报道为 92%。不同时间快照，均非今日实时值。",
               "source": "https://news.nate.com/view/20241122n10025",
               "detail": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20225184",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "local_rating": {
+                "platform": "CGV Golden Egg",
+                "market": "韩国",
+                "value": 92,
+                "unit": "%",
+                "as_of": "2024-11-22",
+                "status": "historical_snapshot",
+                "comparison_note": "2024-11-20 新闻报道为 96%，上映初期指数会变动",
+                "source": "https://news.nate.com/view/20241122n10025",
+                "secondary_source": "https://www.topstarnews.net/news/articleView.html?idxno=15573143"
+              },
+              "local_rating_status": "verified_historical"
             },
             {
               "title": "解禁男女",
@@ -46,17 +58,39 @@
               "tags": [
                 "成人关系",
                 "浪漫喜剧",
-                "权力关系"
+                "权力关系",
+                "本土评分待核实"
               ],
               "summary": "两个同事因一项意外发现，开始探索彼此对亲密关系的不同想法。",
               "why": "成人议题表达鲜明，但不是露骨情色片；海外影评较正面。",
-              "evidence": "Rotten Tomatoes 影评人新鲜度 89%（仅9篇评论）；韩国本土高分尚未核实",
+              "evidence": "韩国本土高分未核实，不能按韩国本土高分选入；海外烂番茄影评为小样本，属于参考信息。",
               "source": "https://www.rottentomatoes.com/m/love_and_leashes",
               "detail": "https://www.rottentomatoes.com/m/love_and_leashes",
               "watch": "https://www.netflix.com/title/81314328",
-              "availability": "Netflix 正版片目页面，地区可用性依账号而异"
+              "availability": "Netflix 正版片目页面，地区可用性依账号而异",
+              "local_rating_status": "not_verified",
+              "local_rating": {
+                "platform": "韩国本土评价",
+                "status": "not_verified",
+                "as_of": "2026-12-06",
+                "source": ""
+              }
             }
-          ]
+          ],
+          "editorial_policy": {
+            "required_for_high_local_rating": "有可追溯韩国本土观众平台、历史日期及具体分数的证据",
+            "verified_local_count": 1,
+            "unverified_count": 1,
+            "rejected_candidates": [
+              {
+                "title": "禁忌童话",
+                "original": "Forbidden Fairytale",
+                "year": 2025,
+                "reason": "题材契合，但未查到足够可靠的韩国本土高分证据，且2025-02-18《南华早报》影评为2/5，不因情色题材强行入榜",
+                "source": "https://www.scmp.com/lifestyle/k-drama/k-movies/article/3299067/forbidden-fairytale-movie-review-korean-sex-comedy-park-ji-hyun-too-prudish"
+              }
+            ]
+          }
         },
         {
           "id": "kr-drama-action",
@@ -236,6 +270,106 @@
               "detail": "https://www.rottentomatoes.com/m/the_zone_of_interest",
               "watch": "",
               "availability": "正版平台待核实"
+            },
+            {
+              "title": "亲密",
+              "original": "Close",
+              "year": 2022,
+              "region": "比利时／法国／荷兰",
+              "director": "卢卡斯·德霍特",
+              "cast": "伊登·丹布林、古斯塔夫·德瓦埃勒",
+              "tags": [
+                "文艺",
+                "成长",
+                "友谊"
+              ],
+              "summary": "两个亲密少年的关系在校园压力与外界目光下产生微妙变化。",
+              "why": "情绪克制而后劲强烈，深入探讨成长中难以言说的亲密与责任。",
+              "evidence": "2022 年戛纳电影节评审团大奖（Grand Prix，并列）",
+              "source": "https://www.festival-cannes.com/en/f/close/",
+              "detail": "https://www.festival-cannes.com/en/f/close/",
+              "watch": "",
+              "availability": "正版平台待核实"
+            },
+            {
+              "title": "夏日悄悄话",
+              "original": "The Quiet Girl",
+              "year": 2022,
+              "region": "爱尔兰",
+              "director": "柯尔姆·拜瑞德",
+              "cast": "凯瑟琳·克林奇、嘉莉·克劳利",
+              "tags": [
+                "文艺",
+                "家庭",
+                "成长"
+              ],
+              "summary": "一名沉默寡言的小女孩在夏日寄居于亲戚家，逐渐体会到不同的亲情。",
+              "why": "安静而精准的视听语言和儿童视角，使其成为近年来出色的爱尔兰剧情长片。",
+              "evidence": "2022 年爱尔兰电影电视学院（IFTA）最佳影片；都柏林影展观众奖",
+              "source": "https://www.ifta.ie/awards/news/QUIETGIRLOSCARS.html",
+              "detail": "https://www.europeanfilmawards.eu/efa-movie/the-quiet-girl/",
+              "watch": "",
+              "availability": "正版平台待核实"
+            },
+            {
+              "title": "拿针的女孩",
+              "original": "The Girl with the Needle",
+              "year": 2024,
+              "region": "丹麦／波兰／瑞典",
+              "director": "马格努斯·冯·霍恩",
+              "cast": "维多利亚·卡门·索内、崔娜·蒂虹",
+              "tags": [
+                "黑白影像",
+                "社会剧情",
+                "哥特"
+              ],
+              "summary": "第一次世界大战后的哥本哈根，一名困境中的女工努力寻找活下去的出路。",
+              "why": "黑白摄影与历史社会题材融合，在影像与道德困境方面均有鲜明作者性。",
+              "evidence": "2024 年欧洲电影奖：欧洲制作设计与原创配乐奖",
+              "source": "https://www.europeanfilmawards.eu/efa-movie/the-girl-with-the-needle/",
+              "detail": "https://www.festival-cannes.com/en/f/pigen-med-nalen/",
+              "watch": "",
+              "availability": "正版平台待核实"
+            },
+            {
+              "title": "落日余晖",
+              "original": "Sound of Falling",
+              "year": 2025,
+              "region": "德国",
+              "director": "玛莎·希林斯基",
+              "cast": "汉娜·赫克特、莉娜·乌尔岑多夫斯基",
+              "tags": [
+                "文艺",
+                "女性",
+                "跨代记忆"
+              ],
+              "summary": "一座德国乡村农庄承载着不同年代女性的生活，四代命运彼此回响。",
+              "why": "非线性记忆结构、影像氛围与女性视角高度统一，艺术表达鲜明。",
+              "evidence": "2025 年戛纳电影节评审团奖（Jury Prize，并列）",
+              "source": "https://www.festival-cannes.com/en/f/sound-of-falling/",
+              "detail": "https://www.festival-cannes.com/en/f/sound-of-falling/",
+              "watch": "",
+              "availability": "正版平台待核实"
+            },
+            {
+              "title": "朝圣之路",
+              "original": "Sirât",
+              "year": 2025,
+              "region": "西班牙／法国",
+              "director": "奥利维尔·拉克谢",
+              "cast": "塞尔希·洛佩斯",
+              "tags": [
+                "公路",
+                "文艺",
+                "心理惊悚"
+              ],
+              "summary": "一位父亲带着儿子深入摩洛哥荒野，在电子音乐派对间寻找失联的家人。",
+              "why": "以公路故事呈现强烈的身体感受和存在主义危机，兼具压迫感与艺术探索。",
+              "evidence": "2025 年戛纳电影节评审团奖（Jury Prize，并列）",
+              "source": "https://www.festival-cannes.com/en/f/sirat/",
+              "detail": "https://www.cultura.gob.es/ca/cultura/areas/cine/mc/spanish-kaleidoscope/films/spring-summer-2025/sirat.html",
+              "watch": "",
+              "availability": "正版平台待核实"
             }
           ]
         },
@@ -288,5 +422,10 @@
         }
       ]
     }
+  ],
+  "editorial_notes": [
+    "韩国成人题材的本土评分是独立核验维度；无法核实不填高分。",
+    "欧洲文艺组主要依据戛纳电影节、欧洲电影学院等获奖记录，获奖不能等同豆瓣评分。",
+    "未确认正版观看地区时，不填写猜测的平台链接。"
   ]
 }
