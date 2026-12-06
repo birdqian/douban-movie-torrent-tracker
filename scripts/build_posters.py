@@ -75,7 +75,7 @@ def main():
         for person in group.get("people", []):
             for field in ("notable_film", "recent_verified_film"):
                 if isinstance(person.get(field), dict):
-                    films.append(dict(person[field], original=person[field].get("title")))
+                    films.append(dict(person[field]))
     unique = {}
     for f in films:
         title = f.get("original") or f.get("title")
