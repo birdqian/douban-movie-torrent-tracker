@@ -277,6 +277,132 @@
           "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
           "source_status": "代表作与公开资料，不代表所有新片质量稳定",
           "why": "高质量欧洲剧情，已在原名单"
+        },
+        {
+          "id": "director-14",
+          "name": "马丁·斯科塞斯",
+          "original": "Martin Scorsese",
+          "region": "美国",
+          "role": "导演",
+          "focus": [
+            "黑帮犯罪",
+            "历史剧情",
+            "复杂人物"
+          ],
+          "notable_film": {
+            "title": "花月杀手",
+            "year": 2023
+          },
+          "evidence_url": "https://www.apple.com/tv-pr/originals/killers-of-the-flower-moon/",
+          "why": "《盗亦有道》《无间道风云》《花月杀手》，犯罪与复杂人物描写是其优势",
+          "priority": 1,
+          "monitor": "新片官宣／首映／全球影评及观众口碑／正版上线",
+          "source_status": "导演与作品有公开来源；对尚未上映影片不得预设评分"
+        },
+        {
+          "id": "director-15",
+          "name": "史蒂文·斯皮尔伯格",
+          "original": "Steven Spielberg",
+          "region": "美国",
+          "role": "导演",
+          "focus": [
+            "高质量冒险",
+            "悬疑",
+            "科幻"
+          ],
+          "notable_film": {
+            "title": "揭露日",
+            "year": 2026
+          },
+          "evidence_url": "https://amblin.com/movie/disclosure-day/",
+          "why": "《大白鲨》《拯救大兵瑞恩》，强场面调度和紧张代入感",
+          "priority": 1,
+          "monitor": "新片官宣／首映／全球影评及观众口碑／正版上线",
+          "source_status": "导演与作品有公开来源；对尚未上映影片不得预设评分"
+        },
+        {
+          "id": "director-16",
+          "name": "奉俊昊",
+          "original": "Bong Joon-ho",
+          "region": "韩国",
+          "role": "导演",
+          "focus": [
+            "犯罪惊悚",
+            "黑色喜剧",
+            "社会剧情"
+          ],
+          "notable_film": {
+            "title": "寄生虫",
+            "year": 2019
+          },
+          "evidence_url": "https://www.festival-cannes.com/en/f/gisaengchung/",
+          "why": "《杀人回忆》《寄生虫》把类型张力与社会观察结合",
+          "priority": 1,
+          "monitor": "新片官宣／首映／全球影评及观众口碑／正版上线",
+          "source_status": "导演与作品有公开来源；对尚未上映影片不得预设评分"
+        },
+        {
+          "id": "director-17",
+          "name": "保罗·托马斯·安德森",
+          "original": "Paul Thomas Anderson",
+          "region": "美国",
+          "role": "导演",
+          "focus": [
+            "作者电影",
+            "高压剧情",
+            "人物关系"
+          ],
+          "notable_film": {
+            "title": "一战再战",
+            "year": 2025
+          },
+          "evidence_url": "https://www.onebattleafteranothermovie.com/synopsis/",
+          "why": "《血色将至》《魅影缝匠》《一战再战》，作者表达和复杂人物并重",
+          "priority": 1,
+          "monitor": "新片官宣／首映／全球影评及观众口碑／正版上线",
+          "source_status": "导演与作品有公开来源；对尚未上映影片不得预设评分"
+        },
+        {
+          "id": "director-18",
+          "name": "吉尔莫·德尔·托罗",
+          "original": "Guillermo del Toro",
+          "region": "墨西哥",
+          "role": "导演",
+          "focus": [
+            "哥特惊悚",
+            "奇幻",
+            "心理剧情"
+          ],
+          "notable_film": {
+            "title": "弗兰肯斯坦",
+            "year": 2025
+          },
+          "evidence_url": "https://www.labiennale.org/en/cinema/2025/venezia-82-competition/frankenstein",
+          "why": "奇幻寓言与暗色心理张力，2025《弗兰肯斯坦》经威尼斯正式参展",
+          "priority": 2,
+          "monitor": "新片官宣／首映／全球影评及观众口碑／正版上线",
+          "source_status": "导演与作品有公开来源；对尚未上映影片不得预设评分"
+        },
+        {
+          "id": "director-19",
+          "name": "詹姆斯·卡梅隆",
+          "original": "James Cameron",
+          "region": "加拿大",
+          "role": "导演",
+          "focus": [
+            "沉浸式科幻",
+            "实拍动作",
+            "视觉奇观"
+          ],
+          "notable_film": {
+            "title": "阿凡达：火与烬",
+            "year": 2025
+          },
+          "evidence_url": "https://www.20thcenturystudios.com/movies/avatar-fire-and-ash",
+          "why": "《终结者2》《异形2》《阿凡达》，极强沉浸感与动作场面",
+          "priority": 1,
+          "monitor": "新片官宣／首映／全球影评及观众口碑／正版上线",
+          "source_status": "导演与作品有公开来源；对尚未上映影片不得预设评分"
         }
       ]
     },
