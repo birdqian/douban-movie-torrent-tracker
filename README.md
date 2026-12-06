@@ -133,3 +133,24 @@ config.json        全部可调参数
 - 网站「豆瓣高分」默认按近五年、评分 ≥7.5 展示，按年份降序、同年评分降序，可切换近三年、当年或全部年份，并可按评分筛选。
 - 保留原有近一年热门、题材和高分经典等采集频道以及原有 Torrent 元数据流程，不会删除旧记录。新频道首次运行后才会逐步扩充数据，**前端筛选变更不等于豆瓣已采集完成**。
 - 全球电影精选与豆瓣数据保持独立：精选是人工核实的每周 8–12 部；豆瓣是自动采集的高分候选，两者会有交集但不互相覆盖。
+
+
+### Mac 本地 index.html 自动同步（2026-12-06）
+
+**目标 URL**：`file:///Users/qianyifeng/douban-movie-torrent-tracker/movies/watch/index.html`。
+
+GitHub Actions 成功部署后，Pages 发布完整离线版本 `bird-cinema-offline.html`。Mac 通过独立 `launchd` 每 900 秒（15 分钟）检查最新版本，将其**原子替换**为上述本机 `index.html`（运行中、登录后及唤醒后均可按系统调度同步）。断网时保留旧版，日志写入 `data/cinema-sync.log`。不需要一直开着浏览器，也不需要常驻服务器。
+
+Mac **仅需安装一次**（目录必须是本机实际克隆位置）：
+
+```bash
+cd /Users/qianyifeng/douban-movie-torrent-tracker
+git pull --ff-only origin main
+bash scripts/install_cinema_sync.sh
+bash scripts/sync_cinema_html.sh
+open movies/watch/index.html
+```
+
+`scripts/install_cinema_sync.sh` 只安装网页同步，不改变已有的每日 Torrent 定时任务。`scripts/run_local.sh` 以后把 Torrent 传统清单写到 `movies/watch/torrent-index.html`，不再覆盖新的电影网站 `index.html`。首次同步会对旧 `index.html` 自动备份为 `torrent-index.html`（如果此前不存在）。旧版内容与 magnet 数据不会无意丢失。
+
+**注意**：GitHub Pages 无法主动向关机/离线的 Mac 推送文件；Mac 必须开机联网且一次性安装本地 Agent 才能完成自动同步。GitHub 重新生成并成功部署后，Mac 下次检测才会更新。同步读取的是 GitHub Pages 发布成果，而非尚未部署成功的源文件。每周精选的人工编辑仍需独立写入 `data/weekly_recommendations.json`。
