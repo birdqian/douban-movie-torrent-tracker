@@ -305,9 +305,45 @@
       "year": 2024,
       "url": "https://www.movieposters.com/cdn/shop/files/scan_777c29d6-990d-4004-a93b-60c8e06a13bf_1024x1024.jpg?v=1762976772",
       "source": "MoviePosters 2024 《Longlegs》发行海报"
+    },
+    "the odyssey|2026": {
+      "title": "The Odyssey",
+      "year": 2026,
+      "url": "https://dx35vtwkllhj9.cloudfront.net/universalstudios/the-odyssey/images/regions/ca/onesheet.jpg",
+      "source": "环球影业 The Odyssey 官方加拿大版海报"
+    },
+    "once upon a time in hollywood|2019": {
+      "title": "Once Upon a Time in Hollywood",
+      "year": 2019,
+      "url": "https://www.kinonews.ru/insimgs/2019/poster/poster88226_2.jpg",
+      "source": "《好莱坞往事》2019 正式电影海报"
+    },
+    "disclosure day|2026": {
+      "title": "Disclosure Day",
+      "year": 2026,
+      "url": "https://dx35vtwkllhj9.cloudfront.net/universalstudios/disclosure-day/images/regions/us/onesheet.jpg",
+      "source": "环球影业《Disclosure Day》官方美国海报"
+    },
+    "one battle after another|2025": {
+      "title": "One Battle After Another",
+      "year": 2025,
+      "url": "https://www.impawards.com/2025/posters/one_battle_after_another_ver11_xxlg.jpg",
+      "source": "IMP Awards《一战再战》院线正式海报"
+    },
+    "the killer|2022": {
+      "title": "The Killer",
+      "year": 2022,
+      "url": "https://media.gq.com.tw/photos/62d6d495daafbb5d2b04d9b0/master/w_1600%2Cc_limit/%25E9%259D%259E%25E5%25B8%25B8%25E6%25AE%25BA%25E6%2589%258B_%25E5%2589%258D%25E5%25B0%258E%25E6%25B5%25B7%25E5%25A0%25B13_7%25E6%259C%258822%25E6%2597%25A5%25E5%259C%25A8%25E8%2587%25BA%25E4%25B8%258A%25E6%2598%25A0.jpg",
+      "source": "GQ Taiwan 2022 张赫主演韩国《杀手》海报（不同于2023年芬奇《杀手》）"
+    },
+    "mission: impossible - the final reckoning|2025": {
+      "title": "Mission: Impossible - The Final Reckoning",
+      "year": 2025,
+      "url": "https://www.impawards.com/2025/posters/mission_impossible__the_final_reckoning_ver2_xxlg.jpg",
+      "source": "IMP Awards 2025《碟中谍：最终清算》院线正式海报"
     }
   },
   "total_candidates": 358,
-  "verified_count": 51,
+  "verified_count": 57,
   "lookup_attempts": 10
 }
