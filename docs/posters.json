@@ -173,9 +173,15 @@
       "title": "Robot Dreams",
       "year": 2023,
       "source": "IMDb suggestion; matched title and year"
+    },
+    "the world of love|2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZjU5NmQ3MGQtMWY4Zi00YmU1LWIxMDgtODNjMTBmNTEwZWQ0XkEyXkFqcGc@._V1_.jpg",
+      "title": "The World of Love",
+      "year": 2025,
+      "source": "IMDb suggestion; matched title and year"
     }
   },
   "total_candidates": 367,
-  "verified_count": 29,
-  "lookup_attempts": 25
+  "verified_count": 30,
+  "lookup_attempts": 10
 }
