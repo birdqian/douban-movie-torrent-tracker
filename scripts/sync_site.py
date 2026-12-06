@@ -73,10 +73,19 @@ def main():
                 for field in ("title", "original", "source", "evidence", "summary"):
                     if not film.get(field):
                         raise ValueError("Regional movie missing " + field + ": " + str(film))
+    creators = json.loads((DATA / "creators_watchlist.json").read_text("utf-8"))
+    for group in creators.get("groups", []):
+        for person in group.get("people", []):
+            for field in ("name", "original", "role", "focus", "evidence_url"):
+                if not person.get(field):
+                    raise ValueError("Creator missing " + field + ": " + str(person))
+            if not person["evidence_url"].startswith("https://"):
+                raise ValueError("Invalid creator source: " + person["name"])
     DOCS.mkdir(exist_ok=True)
     (DOCS / "weekly.json").write_text(json.dumps({"issues": sorted(issues, key=lambda i: i["issue_date"], reverse=True)}, ensure_ascii=False, indent=2) + "\n", "utf-8")
     (DOCS / "douban.json").write_text(json.dumps({"updated_at": watch.get("updated_at"), "count": len(movies), "movies": movies}, ensure_ascii=False, indent=2) + "\n", "utf-8")
     (DOCS / "collections.json").write_text(json.dumps(regional, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    (DOCS / "creators.json").write_text(json.dumps(creators, ensure_ascii=False, indent=2) + "\n", "utf-8")
     (DOCS / ".nojekyll").touch()
     print(f"Built {len(issues)} editorial issue(s), {len(movies)} Douban entries")
     print("Editorial freshness remains tied to actual issue_date, NOT build time.")
