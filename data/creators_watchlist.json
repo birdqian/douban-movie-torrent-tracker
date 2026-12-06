@@ -20,7 +20,8 @@
           ],
           "notable_film": {
             "title": "奥德赛",
-            "year": 2026
+            "year": 2026,
+            "original": "The Odyssey"
           },
           "evidence_url": "https://www.universalpicturesathome.com/movies/the-odyssey-2026",
           "why": "构思严谨、IMAX沉浸感强，符合高质量与紧张刺激优先",
@@ -41,7 +42,8 @@
           ],
           "notable_film": {
             "title": "好莱坞往事",
-            "year": 2019
+            "year": 2019,
+            "original": "Once Upon a Time in Hollywood"
           },
           "evidence_url": "https://au.variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-43068",
           "why": "标志性对白、叙事和黑色犯罪气质；下一部自导电影档期尚未明确",
@@ -62,7 +64,8 @@
           ],
           "notable_film": {
             "title": "杀手",
-            "year": 2023
+            "year": 2023,
+            "original": "The Killer"
           },
           "evidence_url": "https://www.labiennale.org/en/cinema/2023/venezia-80-competition/killer",
           "why": "擅长精密叙事、冷感视听和逐渐升级的心理压力",
@@ -83,7 +86,8 @@
           ],
           "notable_film": {
             "title": "沙丘2",
-            "year": 2024
+            "year": 2024,
+            "original": "Dune: Part Two"
           },
           "evidence_url": "https://www.legendary.com/film/dune-part-two/",
           "why": "宏大规模与作者性并存，科幻和紧张情绪控制出色",
@@ -104,7 +108,8 @@
           ],
           "notable_film": {
             "title": "法拉利",
-            "year": 2023
+            "year": 2023,
+            "original": "Ferrari"
           },
           "evidence_url": "https://www.labiennale.org/en/cinema/2023/venezia-80-competition/ferrari",
           "why": "《盗火线》式枪战、职业人物和夜间都市美学，持续关注《盗火线》相关新项目",
@@ -125,7 +130,8 @@
           ],
           "notable_film": {
             "title": "浩劫",
-            "year": 2025
+            "year": 2025,
+            "original": "Havoc"
           },
           "evidence_url": "https://media.netflix.com/en/only-on-netflix/81330790",
           "why": "《突袭》导演，动作设计与压迫感直接契合",
@@ -146,7 +152,8 @@
           ],
           "notable_film": {
             "title": "贵公子",
-            "year": 2023
+            "year": 2023,
+            "original": "The Childe"
           },
           "evidence_url": "https://www.koreanfilm.or.kr/eng/films/index/peopleView2.jsp?peopleCd=10029578",
           "why": "《新世界》《魔女》《贵公子》导演，韩国类型片重点追踪",
@@ -167,7 +174,8 @@
           ],
           "notable_film": {
             "title": "首尔之春",
-            "year": 2023
+            "year": 2023,
+            "original": "12.12: The Day"
           },
           "evidence_url": "https://www.koreanfilm.or.kr/eng/news/news.jsp?mode=VIEW&seq=6019",
           "why": "《阿修罗》《首尔之春》的导演，群像和紧张局势节奏突出",
@@ -188,7 +196,8 @@
           ],
           "notable_film": {
             "title": "特技狂人",
-            "year": 2024
+            "year": 2024,
+            "original": "The Fall Guy"
           },
           "evidence_url": "https://www.fandango.com/people/david-leitch-385699/film-credits",
           "why": "《子弹列车》《特技狂人》，侧重动作完成度；剧情质量需单独筛选",
@@ -209,7 +218,8 @@
           ],
           "notable_film": {
             "title": "分手的决心",
-            "year": 2022
+            "year": 2022,
+            "original": "Decision to Leave"
           },
           "evidence_url": "https://www.festival-cannes.com/en/f/heojil-kyolshim/",
           "priority": 1,
@@ -230,7 +240,8 @@
           ],
           "notable_film": {
             "title": "情感价值",
-            "year": 2025
+            "year": 2025,
+            "original": "Sentimental Value"
           },
           "evidence_url": "https://www.festival-cannes.com/en/retrospective/2025/awards/",
           "priority": 1,
@@ -250,7 +261,8 @@
           ],
           "notable_film": {
             "title": "奇美拉",
-            "year": 2023
+            "year": 2023,
+            "original": "La Chimera"
           },
           "evidence_url": "https://www.rottentomatoes.com/m/la_chimera",
           "priority": 2,
@@ -270,7 +282,8 @@
           ],
           "notable_film": {
             "title": "坠落的审判",
-            "year": 2023
+            "year": 2023,
+            "original": "Anatomy of a Fall"
           },
           "evidence_url": "https://www.festival-cannes.com/en/f/anatomie-d-une-chute/",
           "priority": 2,
@@ -291,7 +304,8 @@
           ],
           "notable_film": {
             "title": "花月杀手",
-            "year": 2023
+            "year": 2023,
+            "original": "Killers of the Flower Moon"
           },
           "evidence_url": "https://www.apple.com/tv-pr/originals/killers-of-the-flower-moon/",
           "why": "《盗亦有道》《无间道风云》《花月杀手》，犯罪与复杂人物描写是其优势",
@@ -312,7 +326,8 @@
           ],
           "notable_film": {
             "title": "揭露日",
-            "year": 2026
+            "year": 2026,
+            "original": "Disclosure Day"
           },
           "evidence_url": "https://amblin.com/movie/disclosure-day/",
           "why": "《大白鲨》《拯救大兵瑞恩》，强场面调度和紧张代入感",
@@ -333,7 +348,8 @@
           ],
           "notable_film": {
             "title": "寄生虫",
-            "year": 2019
+            "year": 2019,
+            "original": "Parasite"
           },
           "evidence_url": "https://www.festival-cannes.com/en/f/gisaengchung/",
           "why": "《杀人回忆》《寄生虫》把类型张力与社会观察结合",
@@ -354,7 +370,8 @@
           ],
           "notable_film": {
             "title": "一战再战",
-            "year": 2025
+            "year": 2025,
+            "original": "One Battle After Another"
           },
           "evidence_url": "https://www.onebattleafteranothermovie.com/synopsis/",
           "why": "《血色将至》《魅影缝匠》《一战再战》，作者表达和复杂人物并重",
@@ -375,7 +392,8 @@
           ],
           "notable_film": {
             "title": "弗兰肯斯坦",
-            "year": 2025
+            "year": 2025,
+            "original": "Frankenstein"
           },
           "evidence_url": "https://www.labiennale.org/en/cinema/2025/venezia-82-competition/frankenstein",
           "why": "奇幻寓言与暗色心理张力，2025《弗兰肯斯坦》经威尼斯正式参展",
@@ -396,7 +414,8 @@
           ],
           "notable_film": {
             "title": "阿凡达：火与烬",
-            "year": 2025
+            "year": 2025,
+            "original": "Avatar: Fire and Ash"
           },
           "evidence_url": "https://www.20thcenturystudios.com/movies/avatar-fire-and-ash",
           "why": "《终结者2》《异形2》《阿凡达》，极强沉浸感与动作场面",
@@ -422,7 +441,8 @@
           ],
           "notable_film": {
             "title": "突袭2",
-            "year": 2014
+            "year": 2014,
+            "original": "The Raid 2"
           },
           "evidence_url": "https://www.imdb.com/title/tt2265171/",
           "priority": 1,
@@ -441,7 +461,8 @@
           ],
           "notable_film": {
             "title": "无可奈何",
-            "year": 2025
+            "year": 2025,
+            "original": "No Other Choice"
           },
           "evidence_url": "https://www.imdb.com/find/?q=No%20Other%20Choice%202025",
           "priority": 1,
@@ -460,7 +481,8 @@
           ],
           "notable_film": {
             "title": "犯罪都市4",
-            "year": 2024
+            "year": 2024,
+            "original": "The Roundup: Punishment"
           },
           "evidence_url": "https://www.rottentomatoes.com/m/the_roundup_punishment",
           "priority": 1,
@@ -479,7 +501,8 @@
           ],
           "notable_film": {
             "title": "首尔之春",
-            "year": 2023
+            "year": 2023,
+            "original": "12.12: The Day"
           },
           "evidence_url": "https://www.rottentomatoes.com/m/1212_the_day",
           "priority": 2,
@@ -498,7 +521,8 @@
           ],
           "notable_film": {
             "title": "嗜人之夜",
-            "year": 2018
+            "year": 2018,
+            "original": "The Night Comes for Us"
           },
           "evidence_url": "https://www.imdb.com/title/tt6116856/",
           "priority": 2,
@@ -518,7 +542,8 @@
           ],
           "notable_film": {
             "title": "杀手",
-            "year": 2022
+            "year": 2022,
+            "original": "The Killer"
           },
           "evidence_url": "https://www.koreanfilm.or.kr/eng/news/news.jsp?mode=VIEW&pageIndex=1&seq=5729",
           "why": "《杀手》《剑客》动作设计与实战感突出",
@@ -537,7 +562,8 @@
           ],
           "notable_film": {
             "title": "首尔之春",
-            "year": 2023
+            "year": 2023,
+            "original": "12.12: The Day"
           },
           "evidence_url": "https://www.koreanfilm.or.kr/eng/news/news.jsp?mode=VIEW&seq=6009",
           "why": "《首尔之春》《保护者》，动作和角色张力兼顾",
@@ -557,7 +583,8 @@
           ],
           "notable_film": {
             "title": "疾速追杀4",
-            "year": 2023
+            "year": 2023,
+            "original": "John Wick: Chapter 4"
           },
           "evidence_url": "https://investors.lionsgatestudios.com/static-files/b4070ada-7e59-4a53-9755-a50fb51edbdf",
           "why": "精准动作设计与电影动作表演，建议关注《疾速追杀》后续",
@@ -576,7 +603,8 @@
           ],
           "notable_film": {
             "title": "意外杀手2",
-            "year": 2022
+            "year": 2022,
+            "original": "Accident Man: Hitman's Holiday"
           },
           "evidence_url": "https://www.samuelgoldwynfilms.com/accident-man-hitmans-holiday/",
           "why": "动作完成度好，但剧情质量波动较大",
@@ -601,7 +629,8 @@
           ],
           "notable_film": {
             "title": "情感价值",
-            "year": 2025
+            "year": 2025,
+            "original": "Sentimental Value"
           },
           "evidence_url": "https://www.rottentomatoes.com/m/sentimental_value",
           "priority": 2,
@@ -650,7 +679,8 @@
           "recent_verified_film": {
             "title": "花月杀手",
             "year": 2023,
-            "source": "https://www.apple.com/tv-pr/originals/killers-of-the-flower-moon/"
+            "source": "https://www.apple.com/tv-pr/originals/killers-of-the-flower-moon/",
+            "original": "Killers of the Flower Moon"
           },
           "why": "美式犯罪叙事代表；留意他与优质导演合作的正剧。",
           "priority": 1,
@@ -675,7 +705,8 @@
           "recent_verified_film": {
             "title": "一战再战",
             "year": 2025,
-            "source": "https://www.onebattleafteranothermovie.com/"
+            "source": "https://www.onebattleafteranothermovie.com/",
+            "original": "One Battle After Another"
           },
           "why": "选择导演与剧本较严格，持续关注近年的犯罪、心理、政治惊悚。",
           "priority": 1,
@@ -700,7 +731,8 @@
           "recent_verified_film": {
             "title": "F1：狂飙飞车",
             "year": 2025,
-            "source": "https://www.apple.com/tv-pr/originals/f1/"
+            "source": "https://www.apple.com/tv-pr/originals/f1/",
+            "original": "F1"
           },
           "why": "兼顾高质量角色片与沉浸式商业大片，重点筛选导演和剧本。",
           "priority": 2,
@@ -725,7 +757,8 @@
           "recent_verified_film": {
             "title": "碟中谍8：最终清算",
             "year": 2025,
-            "source": "https://www.paramount.com/movies/mission-impossible-the-final-reckoning"
+            "source": "https://www.paramount.com/movies/mission-impossible-the-final-reckoning",
+            "original": "Mission: Impossible - The Final Reckoning"
           },
           "why": "以真实特技与强烈临场感见长，与你喜欢的高紧张度直接契合。",
           "priority": 1,
@@ -750,7 +783,8 @@
           "recent_verified_film": {
             "title": "长腿怪",
             "year": 2024,
-            "source": "https://www.rottentomatoes.com/celebrity/nicolas_cage"
+            "source": "https://www.rottentomatoes.com/celebrity/nicolas_cage",
+            "original": "Longlegs"
           },
           "why": "适合关注气氛独特的惊悚片，但作品质量起伏大，需要严格精选。",
           "priority": 2,
@@ -775,7 +809,8 @@
           "recent_verified_film": {
             "title": "私人生活",
             "year": 2025,
-            "source": "https://www.sonypictures.com/movies/aprivatelife"
+            "source": "https://www.sonypictures.com/movies/aprivatelife",
+            "original": "A Private Life"
           },
           "why": "擅长人物心理和情绪张力，也与欧洲作者电影接轨。",
           "priority": 1,
@@ -800,7 +835,8 @@
           "recent_verified_film": {
             "title": "黑色电话2",
             "year": 2025,
-            "source": "https://www.universalpicturesathome.com/press-release/black-phone-2-press-release"
+            "source": "https://www.universalpicturesathome.com/press-release/black-phone-2-press-release",
+            "original": "Black Phone 2"
           },
           "why": "从微妙人物剧到高压心理惊悚跨度广，适合双向追踪。",
           "priority": 2,
@@ -826,7 +862,8 @@
           "recent_verified_film": {
             "title": "一战再战",
             "year": 2025,
-            "source": "https://www.onebattleafteranothermovie.com/"
+            "source": "https://www.onebattleafteranothermovie.com/",
+            "original": "One Battle After Another"
           },
           "why": "非常适合密度高、写实硬朗的犯罪题材，人物可信度强。",
           "priority": 1,
@@ -851,7 +888,8 @@
           "recent_verified_film": {
             "title": "我地下室里的男人",
             "year": 2025,
-            "source": "https://press.disney.co.uk/news/official-tiff-selection-the-man-in-my-basement-debuts-trailer-starring-corey-hawkins%2C-willem-dafoe-and-anna-diop"
+            "source": "https://press.disney.co.uk/news/official-tiff-selection-the-man-in-my-basement-debuts-trailer-starring-corey-hawkins%2C-willem-dafoe-and-anna-diop",
+            "original": "The Man in My Basement"
           },
           "why": "作者电影与不安气氛的代表演员，适合追踪高完成度偏锋作品。",
           "priority": 2,
@@ -876,7 +914,8 @@
           "recent_verified_film": {
             "title": "仪式",
             "year": 2025,
-            "source": "https://www.xyzfilms.com/the-ritual"
+            "source": "https://www.xyzfilms.com/the-ritual",
+            "original": "The Ritual"
           },
           "why": "经典犯罪片重要人物；近年作品应逐部评价，不按巨星名气自动推荐。",
           "priority": 2,
