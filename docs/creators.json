@@ -1,0 +1,490 @@
+{
+  "updated_at": "2026-12-06",
+  "title": "持续关注的电影人",
+  "purpose": "精选电影人而非明星新闻；结合用户喜欢的高压悬疑、真实打斗、心理剧情和欧洲文艺",
+  "groups": [
+    {
+      "id": "international",
+      "title": "韩国、亚洲与欧洲电影人",
+      "people": [
+        {
+          "id": "intl-1",
+          "name": "朴赞郁",
+          "original": "Park Chan-wook",
+          "region": "韩国",
+          "role": "导演",
+          "focus": [
+            "成人心理",
+            "犯罪悬疑"
+          ],
+          "notable_film": {
+            "title": "分手的决心",
+            "year": 2022
+          },
+          "evidence_url": "https://www.festival-cannes.com/en/f/heojil-kyolshim/",
+          "priority": 1,
+          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
+          "source_status": "代表作参考，不意味着每部影片质量获背书"
+        },
+        {
+          "id": "intl-2",
+          "name": "伊科·乌艾斯",
+          "original": "Iko Uwais",
+          "region": "印度尼西亚",
+          "role": "演员／动作设计",
+          "focus": [
+            "硬派近身格斗",
+            "动作"
+          ],
+          "notable_film": {
+            "title": "突袭2",
+            "year": 2014
+          },
+          "evidence_url": "https://www.imdb.com/title/tt2265171/",
+          "priority": 1,
+          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
+          "source_status": "代表作参考，不意味着每部影片质量获背书"
+        },
+        {
+          "id": "intl-3",
+          "name": "李炳宪",
+          "original": "Lee Byung-hun",
+          "region": "韩国",
+          "role": "演员",
+          "focus": [
+            "犯罪惊悚",
+            "心理剧情"
+          ],
+          "notable_film": {
+            "title": "无可奈何",
+            "year": 2025
+          },
+          "evidence_url": "https://www.imdb.com/find/?q=No%20Other%20Choice%202025",
+          "priority": 1,
+          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
+          "source_status": "代表作参考，不意味着每部影片质量获背书"
+        },
+        {
+          "id": "intl-4",
+          "name": "马东锡",
+          "original": "Ma Dong-seok",
+          "region": "韩国",
+          "role": "演员",
+          "focus": [
+            "拳脚动作",
+            "犯罪"
+          ],
+          "notable_film": {
+            "title": "犯罪都市4",
+            "year": 2024
+          },
+          "evidence_url": "https://www.rottentomatoes.com/m/the_roundup_punishment",
+          "priority": 1,
+          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
+          "source_status": "代表作参考，不意味着每部影片质量获背书"
+        },
+        {
+          "id": "intl-5",
+          "name": "约阿希姆·提尔",
+          "original": "Joachim Trier",
+          "region": "挪威",
+          "role": "导演",
+          "focus": [
+            "欧洲文艺",
+            "人物心理"
+          ],
+          "notable_film": {
+            "title": "情感价值",
+            "year": 2025
+          },
+          "evidence_url": "https://www.festival-cannes.com/en/retrospective/2025/awards/",
+          "priority": 1,
+          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
+          "source_status": "代表作参考，不意味着每部影片质量获背书"
+        },
+        {
+          "id": "intl-6",
+          "name": "雷娜特·赖因斯夫",
+          "original": "Renate Reinsve",
+          "region": "挪威",
+          "role": "演员",
+          "focus": [
+            "欧洲文艺",
+            "人物心理"
+          ],
+          "notable_film": {
+            "title": "情感价值",
+            "year": 2025
+          },
+          "evidence_url": "https://www.rottentomatoes.com/m/sentimental_value",
+          "priority": 2,
+          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
+          "source_status": "代表作参考，不意味着每部影片质量获背书"
+        },
+        {
+          "id": "intl-7",
+          "name": "黄政民",
+          "original": "Hwang Jung-min",
+          "region": "韩国",
+          "role": "演员",
+          "focus": [
+            "高压犯罪",
+            "剧情"
+          ],
+          "notable_film": {
+            "title": "首尔之春",
+            "year": 2023
+          },
+          "evidence_url": "https://www.rottentomatoes.com/m/1212_the_day",
+          "priority": 2,
+          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
+          "source_status": "代表作参考，不意味着每部影片质量获背书"
+        },
+        {
+          "id": "intl-8",
+          "name": "乔·塔斯利姆",
+          "original": "Joe Taslim",
+          "region": "印度尼西亚",
+          "role": "演员",
+          "focus": [
+            "硬派动作",
+            "格斗"
+          ],
+          "notable_film": {
+            "title": "嗜人之夜",
+            "year": 2018
+          },
+          "evidence_url": "https://www.imdb.com/title/tt6116856/",
+          "priority": 2,
+          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
+          "source_status": "代表作参考，不意味着每部影片质量获背书"
+        },
+        {
+          "id": "intl-9",
+          "name": "阿莉切·罗尔瓦赫尔",
+          "original": "Alice Rohrwacher",
+          "region": "意大利",
+          "role": "导演",
+          "focus": [
+            "欧洲文艺",
+            "现实主义"
+          ],
+          "notable_film": {
+            "title": "奇美拉",
+            "year": 2023
+          },
+          "evidence_url": "https://www.rottentomatoes.com/m/la_chimera",
+          "priority": 2,
+          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
+          "source_status": "代表作参考，不意味着每部影片质量获背书"
+        },
+        {
+          "id": "intl-10",
+          "name": "茹斯汀·特里耶",
+          "original": "Justine Triet",
+          "region": "法国",
+          "role": "导演",
+          "focus": [
+            "人物心理",
+            "法庭悬疑"
+          ],
+          "notable_film": {
+            "title": "坠落的审判",
+            "year": 2023
+          },
+          "evidence_url": "https://www.festival-cannes.com/en/f/anatomie-d-une-chute/",
+          "priority": 2,
+          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
+          "source_status": "代表作参考，不意味着每部影片质量获背书"
+        }
+      ]
+    },
+    {
+      "id": "usa-veterans",
+      "title": "美国资深电影明星",
+      "people": [
+        {
+          "id": "usa-1",
+          "name": "丹泽尔·华盛顿",
+          "original": "Denzel Washington",
+          "region": "美国",
+          "role": "演员",
+          "focus": [
+            "犯罪惊悚",
+            "硬派剧情"
+          ],
+          "notable_film": {
+            "title": "训练日",
+            "year": 2001
+          },
+          "recent_verified_film": {
+            "title": "Highest 2 Lowest",
+            "year": 2025,
+            "source": "https://www.rogerebert.com/reviews/highest-2-lowest-spike-lee-film-review-2025"
+          },
+          "why": "极擅长高压对峙与道德灰度人物，适合以犯罪片质量为核心筛选。",
+          "priority": 1,
+          "monitor": "新片官宣／评价与上映／流媒体及正版下载",
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.rogerebert.com/reviews/highest-2-lowest-spike-lee-film-review-2025"
+        },
+        {
+          "id": "usa-2",
+          "name": "罗伯特·德尼罗",
+          "original": "Robert De Niro",
+          "region": "美国",
+          "role": "演员",
+          "focus": [
+            "犯罪史诗",
+            "复杂反派"
+          ],
+          "notable_film": {
+            "title": "盗火线",
+            "year": 1995
+          },
+          "recent_verified_film": {
+            "title": "花月杀手",
+            "year": 2023,
+            "source": "https://www.apple.com/tv-pr/originals/killers-of-the-flower-moon/"
+          },
+          "why": "美式犯罪叙事代表；留意他与优质导演合作的正剧。",
+          "priority": 1,
+          "monitor": "新片官宣／评价与上映／流媒体及正版下载",
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.apple.com/tv-pr/originals/killers-of-the-flower-moon/"
+        },
+        {
+          "id": "usa-3",
+          "name": "莱昂纳多·迪卡普里奥",
+          "original": "Leonardo DiCaprio",
+          "region": "美国",
+          "role": "演员",
+          "focus": [
+            "高压剧情",
+            "犯罪惊悚"
+          ],
+          "notable_film": {
+            "title": "禁闭岛",
+            "year": 2010
+          },
+          "recent_verified_film": {
+            "title": "一战再战",
+            "year": 2025,
+            "source": "https://www.onebattleafteranothermovie.com/"
+          },
+          "why": "选择导演与剧本较严格，持续关注近年的犯罪、心理、政治惊悚。",
+          "priority": 1,
+          "monitor": "新片官宣／评价与上映／流媒体及正版下载",
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.onebattleafteranothermovie.com/"
+        },
+        {
+          "id": "usa-4",
+          "name": "布拉德·皮特",
+          "original": "Brad Pitt",
+          "region": "美国",
+          "role": "演员",
+          "focus": [
+            "动作沉浸",
+            "犯罪剧情"
+          ],
+          "notable_film": {
+            "title": "七宗罪",
+            "year": 1995
+          },
+          "recent_verified_film": {
+            "title": "F1：狂飙飞车",
+            "year": 2025,
+            "source": "https://www.apple.com/tv-pr/originals/f1/"
+          },
+          "why": "兼顾高质量角色片与沉浸式商业大片，重点筛选导演和剧本。",
+          "priority": 2,
+          "monitor": "新片官宣／评价与上映／流媒体及正版下载",
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.apple.com/tv-pr/originals/f1/"
+        },
+        {
+          "id": "usa-5",
+          "name": "汤姆·克鲁斯",
+          "original": "Tom Cruise",
+          "region": "美国",
+          "role": "演员",
+          "focus": [
+            "实拍特技",
+            "动作惊险"
+          ],
+          "notable_film": {
+            "title": "碟中谍6：全面瓦解",
+            "year": 2018
+          },
+          "recent_verified_film": {
+            "title": "碟中谍8：最终清算",
+            "year": 2025,
+            "source": "https://www.paramount.com/movies/mission-impossible-the-final-reckoning"
+          },
+          "why": "以真实特技与强烈临场感见长，与你喜欢的高紧张度直接契合。",
+          "priority": 1,
+          "monitor": "新片官宣／评价与上映／流媒体及正版下载",
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.paramount.com/movies/mission-impossible-the-final-reckoning"
+        },
+        {
+          "id": "usa-6",
+          "name": "尼古拉斯·凯奇",
+          "original": "Nicolas Cage",
+          "region": "美国",
+          "role": "演员",
+          "focus": [
+            "心理恐怖",
+            "黑色惊悚"
+          ],
+          "notable_film": {
+            "title": "曼蒂",
+            "year": 2018
+          },
+          "recent_verified_film": {
+            "title": "长腿怪",
+            "year": 2024,
+            "source": "https://www.rottentomatoes.com/celebrity/nicolas_cage"
+          },
+          "why": "适合关注气氛独特的惊悚片，但作品质量起伏大，需要严格精选。",
+          "priority": 2,
+          "monitor": "新片官宣／评价与上映／流媒体及正版下载",
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.rottentomatoes.com/celebrity/nicolas_cage"
+        },
+        {
+          "id": "usa-7",
+          "name": "朱迪·福斯特",
+          "original": "Jodie Foster",
+          "region": "美国",
+          "role": "演员",
+          "focus": [
+            "心理悬疑",
+            "高质量剧情"
+          ],
+          "notable_film": {
+            "title": "沉默的羔羊",
+            "year": 1991
+          },
+          "recent_verified_film": {
+            "title": "私人生活",
+            "year": 2025,
+            "source": "https://www.sonypictures.com/movies/aprivatelife"
+          },
+          "why": "擅长人物心理和情绪张力，也与欧洲作者电影接轨。",
+          "priority": 1,
+          "monitor": "新片官宣／评价与上映／流媒体及正版下载",
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.sonypictures.com/movies/aprivatelife"
+        },
+        {
+          "id": "usa-8",
+          "name": "伊桑·霍克",
+          "original": "Ethan Hawke",
+          "region": "美国",
+          "role": "演员",
+          "focus": [
+            "心理恐怖",
+            "人物剧情"
+          ],
+          "notable_film": {
+            "title": "险恶",
+            "year": 2012
+          },
+          "recent_verified_film": {
+            "title": "黑色电话2",
+            "year": 2025,
+            "source": "https://www.universalpicturesathome.com/press-release/black-phone-2-press-release"
+          },
+          "why": "从微妙人物剧到高压心理惊悚跨度广，适合双向追踪。",
+          "priority": 2,
+          "monitor": "新片官宣／评价与上映／流媒体及正版下载",
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.universalpicturesathome.com/press-release/black-phone-2-press-release"
+        },
+        {
+          "id": "usa-9",
+          "name": "本尼西奥·德尔·托罗",
+          "original": "Benicio del Toro",
+          "region": "美国",
+          "role": "演员",
+          "focus": [
+            "犯罪",
+            "危险感",
+            "黑色幽默"
+          ],
+          "notable_film": {
+            "title": "边境杀手",
+            "year": 2015
+          },
+          "recent_verified_film": {
+            "title": "一战再战",
+            "year": 2025,
+            "source": "https://www.onebattleafteranothermovie.com/"
+          },
+          "why": "非常适合密度高、写实硬朗的犯罪题材，人物可信度强。",
+          "priority": 1,
+          "monitor": "新片官宣／评价与上映／流媒体及正版下载",
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.onebattleafteranothermovie.com/"
+        },
+        {
+          "id": "usa-10",
+          "name": "威廉·达福",
+          "original": "Willem Dafoe",
+          "region": "美国",
+          "role": "演员",
+          "focus": [
+            "文艺惊悚",
+            "心理剧情"
+          ],
+          "notable_film": {
+            "title": "灯塔",
+            "year": 2019
+          },
+          "recent_verified_film": {
+            "title": "我地下室里的男人",
+            "year": 2025,
+            "source": "https://press.disney.co.uk/news/official-tiff-selection-the-man-in-my-basement-debuts-trailer-starring-corey-hawkins%2C-willem-dafoe-and-anna-diop"
+          },
+          "why": "作者电影与不安气氛的代表演员，适合追踪高完成度偏锋作品。",
+          "priority": 2,
+          "monitor": "新片官宣／评价与上映／流媒体及正版下载",
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://press.disney.co.uk/news/official-tiff-selection-the-man-in-my-basement-debuts-trailer-starring-corey-hawkins%2C-willem-dafoe-and-anna-diop"
+        },
+        {
+          "id": "usa-11",
+          "name": "阿尔·帕西诺",
+          "original": "Al Pacino",
+          "region": "美国",
+          "role": "演员",
+          "focus": [
+            "犯罪经典",
+            "复杂人物"
+          ],
+          "notable_film": {
+            "title": "盗火线",
+            "year": 1995
+          },
+          "recent_verified_film": {
+            "title": "仪式",
+            "year": 2025,
+            "source": "https://www.xyzfilms.com/the-ritual"
+          },
+          "why": "经典犯罪片重要人物；近年作品应逐部评价，不按巨星名气自动推荐。",
+          "priority": 2,
+          "monitor": "新片官宣／评价与上映／流媒体及正版下载",
+          "source_status": "近期作品已核查，个别作品可能评价不佳；不等于推荐该片",
+          "evidence_url": "https://www.xyzfilms.com/the-ritual"
+        }
+      ]
+    }
+  ],
+  "editorial_rules": [
+    "关注新作品质量、导演与剧本，不因为电影人出名就把新片列为必看",
+    "电影人收录不限近五年，但影片页面仍以各栏目自身年份过滤条件为准",
+    "新上映/平台发行日期、评分和合法片源更新时需要再核实"
+  ]
+}
