@@ -9,12 +9,12 @@
     {
       "id": "korea",
       "label": "韩国电影",
-      "subtitle": "韩国本土成人题材 · 全球口碑剧情与动作",
+      "subtitle": "成人关系题材全球口碑 · 剧情与高质量动作",
       "sections": [
         {
           "id": "kr-adult",
-          "label": "成人情欲与关系",
-          "description": "只展示韩国本土评价来源及历史时间点可核实的成人情欲题材电影；未核实本土高分者放入候选池，不展示为正式高分推荐。",
+          "label": "成人情欲与关系 · 全球口碑",
+          "description": "不限韩国本土评分，综合全球专业影评、观众评价、国际电影节及韩国本土口碑。每条写明平台、日期与样本量；小样本或分歧明显的作品如实标注。",
           "movies": [
             {
               "title": "隐藏的面孔",
@@ -30,7 +30,7 @@
               ],
               "summary": "未婚妻离奇失踪后，一位指挥家和新来的大提琴手之间出现隐秘的情感与猜疑。",
               "why": "韩国本土 CGV 观众指数有新闻记录，但不能把不同日期的数值视为稳定实时评分；影片将成人情欲与心理惊悚结合。",
-              "evidence": "CGV Golden Egg 韩国购票观众指数：2024-11-20 开映报道 96%；2024-11-22 报道为 92%。不同时间快照，均非今日实时值。",
+              "evidence": "韩国 CGV Golden Egg 历史观众指数（2024-11-22 报道 92%）；全球影评有分歧，不能直接推断全球高分",
               "source": "https://news.nate.com/view/20241122n10025",
               "detail": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20225184",
               "watch": "",
@@ -46,13 +46,43 @@
                 "source": "https://news.nate.com/view/20241122n10025",
                 "secondary_source": "https://www.topstarnews.net/news/articleView.html?idxno=15573143"
               },
-              "local_rating_status": "verified_historical"
+              "local_rating_status": "verified_historical",
+              "global_rating_status": "mixed_or_insufficient",
+              "rating_basis": "domestic_audience_historical"
+            },
+            {
+              "title": "解禁男女",
+              "original": "Love and Leashes",
+              "year": 2022,
+              "region": "韩国",
+              "director": "朴贤真",
+              "cast": "徐贤、李濬荣",
+              "tags": [
+                "成人关系",
+                "浪漫喜剧",
+                "权力关系"
+              ],
+              "summary": "两名同事在一次意外发现后探索亲密关系中的彼此信任、约定与边界。",
+              "why": "成人关系题材的轻喜剧，国际专业评价偏正面；影评样本少，不将其与广泛公认的高分佳作等同。",
+              "evidence": "Rotten Tomatoes 影评人新鲜度 89%（9篇评论，样本较小）；韩国本土分数非必要条件",
+              "source": "https://www.rottentomatoes.com/m/love_and_leashes",
+              "detail": "https://www.rottentomatoes.com/m/love_and_leashes",
+              "watch": "https://www.netflix.com/title/81314328",
+              "availability": "Netflix 正版片目；实际播放依地区而异",
+              "global_rating": {
+                "platform": "Rotten Tomatoes",
+                "score": 89,
+                "unit": "%",
+                "review_count": 9,
+                "score_type": "critics_positive",
+                "source": "https://www.rottentomatoes.com/m/love_and_leashes"
+              },
+              "rating_basis": "international_critics_small_sample"
             }
           ],
           "editorial_policy": {
-            "required_for_high_local_rating": "有可追溯韩国本土观众平台、历史日期及具体分数的证据",
-            "verified_local_count": 1,
-            "unverified_count": 1,
+            "criteria": "韩国本土评分或全球有出处的专业影评、观众反馈和国际影展；不设本土评分硬性门槛",
+            "small_sample_rule": "专业评论数量少时明示，不能将其等同稳定高口碑",
             "rejected_candidates": [
               {
                 "title": "禁忌童话",
@@ -62,16 +92,7 @@
                 "source": "https://www.scmp.com/lifestyle/k-drama/k-movies/article/3299067/forbidden-fairytale-movie-review-korean-sex-comedy-park-ji-hyun-too-prudish"
               }
             ]
-          },
-          "unverified_candidates": [
-            {
-              "title": "解禁男女",
-              "original": "Love and Leashes",
-              "year": 2022,
-              "reason": "韩国本土高分无可靠证据；保留资料，不占正式推荐位",
-              "source": "https://www.rottentomatoes.com/m/love_and_leashes"
-            }
-          ]
+          }
         },
         {
           "id": "kr-drama-action",
@@ -405,8 +426,9 @@
     }
   ],
   "editorial_notes": [
-    "韩国成人题材的本土评分是独立核验维度；无法核实不填高分。",
-    "欧洲文艺组主要依据戛纳电影节、欧洲电影学院等获奖记录，获奖不能等同豆瓣评分。",
-    "未确认正版观看地区时，不填写猜测的平台链接。"
+    "韩国成人题材不再强制要求韩国本土评分，全球专业影评及观众口碑均可参考；不同平台评分不可直接等值比较。",
+    "仅以题材匹配、不具备支持性评价依据的电影不强行加入。",
+    "欧洲文艺片以可信的获奖记录和专业评论为主要凭据，获奖并非等于豆瓣评分。",
+    "正版平台与评价来源保留原始链接，未核实不填。"
   ]
 }
