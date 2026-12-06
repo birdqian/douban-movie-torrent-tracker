@@ -48,7 +48,16 @@
               },
               "local_rating_status": "verified_historical",
               "global_rating_status": "mixed_or_insufficient",
-              "rating_basis": "domestic_audience_historical"
+              "rating_basis": "domestic_audience_historical",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/hidden-face-2025",
+                "verified_provider_note": "美国区查到 Prime Video、带广告免费渠道；实际可用性随时间变化",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             },
             {
               "title": "解禁男女",
@@ -77,7 +86,16 @@
                 "score_type": "critics_positive",
                 "source": "https://www.rottentomatoes.com/m/love_and_leashes"
               },
-              "rating_basis": "international_critics_small_sample"
+              "rating_basis": "international_critics_small_sample",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/love-and-leashes",
+                "verified_provider_note": "美国区渠道详情；正版 Netflix 影片页已收录",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             }
           ],
           "editorial_policy": {
@@ -117,7 +135,16 @@
               "source": "https://www.festival-cannes.com/en/f/heojil-kyolshim/",
               "detail": "https://www.festival-cannes.com/en/f/heojil-kyolshim/",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/decision-to-leave",
+                "verified_provider_note": "美国区查到 MUBI 订阅或 Apple TV、Amazon 等租售",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             },
             {
               "title": "首尔之春",
@@ -137,7 +164,16 @@
               "source": "https://www.koreanfilm.or.kr/eng/news/news.jsp?blbdComCd=601006&mode=VIEW&pageRowSize=10&seq=6150",
               "detail": "https://www.rottentomatoes.com/m/1212_the_day",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/12-12-the-day",
+                "verified_provider_note": "美国区查到 Prime Video、Rakuten Viki 及部分免费广告观看渠道",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             },
             {
               "title": "贵公子",
@@ -157,7 +193,16 @@
               "source": "https://www.rottentomatoes.com/m/the_childe",
               "detail": "https://www.rottentomatoes.com/m/the_childe",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/the-childe",
+                "verified_provider_note": "美国区查到 Prime Video、Rakuten Viki、Tubi 等渠道",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             },
             {
               "title": "犯罪都市4",
@@ -177,7 +222,16 @@
               "source": "https://www.rogerebert.com/reviews/the-roundup-punishment-2024",
               "detail": "https://www.rottentomatoes.com/m/the_roundup_punishment",
               "watch": "https://tv.apple.com/kr/movie/the-roundup-punishment/umc.cmc.57839kfipievd0bwnyamqj0kq?l=en",
-              "availability": "Apple TV 韩国片目，是否可租售以当地页面为准"
+              "availability": "Apple TV 韩国片目，是否可租售以当地页面为准",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/the-roundup-punishment",
+                "verified_provider_note": "美国区影片渠道详情；Apple TV 韩国区片目另列",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             }
           ]
         }
@@ -211,7 +265,16 @@
               "source": "https://www.festival-cannes.com/en/f/anatomie-d-une-chute/",
               "detail": "https://www.festival-cannes.com/en/f/anatomie-d-une-chute/",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/anatomie-dune-chute",
+                "verified_provider_note": "美国区查到 HBO Max、Kanopy 等渠道",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             },
             {
               "title": "奇美拉",
@@ -231,7 +294,16 @@
               "source": "https://www.rottentomatoes.com/m/la_chimera",
               "detail": "https://www.rottentomatoes.com/m/la_chimera",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/la-chimera",
+                "verified_provider_note": "美国区有租购与部分图书馆渠道",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             },
             {
               "title": "情感价值",
@@ -251,7 +323,16 @@
               "source": "https://www.festival-cannes.com/en/retrospective/2025/awards/",
               "detail": "https://www.rottentomatoes.com/m/sentimental_value",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/sentimental-value",
+                "verified_provider_note": "美国区影片观看方式详情；请以页面实时显示为准",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             },
             {
               "title": "利益区域",
@@ -271,7 +352,16 @@
               "source": "https://www.rottentomatoes.com/m/the_zone_of_interest",
               "detail": "https://www.rottentomatoes.com/m/the_zone_of_interest",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/the-zone-of-interest",
+                "verified_provider_note": "美国区可查租售／平台观看；可用性可能变动",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             },
             {
               "title": "亲密",
@@ -291,7 +381,16 @@
               "source": "https://www.festival-cannes.com/en/f/close/",
               "detail": "https://www.festival-cannes.com/en/f/close/",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/close-2022",
+                "verified_provider_note": "美国区影片观看方式详情，注意不要与其他同名影片混淆",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             },
             {
               "title": "夏日悄悄话",
@@ -311,7 +410,16 @@
               "source": "https://www.ifta.ie/awards/news/QUIETGIRLOSCARS.html",
               "detail": "https://www.europeanfilmawards.eu/efa-movie/the-quiet-girl/",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/the-quiet-girl",
+                "verified_provider_note": "美国区影片观看方式详情",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             },
             {
               "title": "拿针的女孩",
@@ -331,7 +439,16 @@
               "source": "https://www.europeanfilmawards.eu/efa-movie/the-girl-with-the-needle/",
               "detail": "https://www.festival-cannes.com/en/f/pigen-med-nalen/",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/the-girl-with-the-needle",
+                "verified_provider_note": "美国区影片观看方式详情",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             },
             {
               "title": "落日余晖",
@@ -351,7 +468,16 @@
               "source": "https://www.festival-cannes.com/en/f/sound-of-falling/",
               "detail": "https://www.festival-cannes.com/en/f/sound-of-falling/",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/sound-of-falling",
+                "verified_provider_note": "美国区影片观看方式详情",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             },
             {
               "title": "朝圣之路",
@@ -371,7 +497,16 @@
               "source": "https://www.festival-cannes.com/en/f/sirat/",
               "detail": "https://www.cultura.gob.es/ca/cultura/areas/cine/mc/spanish-kaleidoscope/films/spring-summer-2025/sirat.html",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/sirat",
+                "verified_provider_note": "美国区查到 Apple TV、Amazon、Fandango 等租售",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             }
           ]
         },
@@ -398,7 +533,16 @@
               "source": "https://www.rottentomatoes.com/m/sinners_2025",
               "detail": "https://www.rottentomatoes.com/m/sinners_2025",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/sinners-2025",
+                "verified_provider_note": "美国区查到 HBO Max 订阅及数字租售",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             },
             {
               "title": "粗野派",
@@ -418,7 +562,16 @@
               "source": "https://www.rottentomatoes.com/m/the_brutalist",
               "detail": "https://www.rottentomatoes.com/m/the_brutalist",
               "watch": "",
-              "availability": "正版平台待核实"
+              "availability": "正版平台待核实",
+              "resources": {
+                "territory": "US",
+                "checked_on": "2026-12-06",
+                "aggregator": "JustWatch",
+                "movie_page": "https://www.justwatch.com/us/movie/the-brutalist",
+                "verified_provider_note": "美国区查到 HBO Max 订阅及数字租售",
+                "download_kind": "平台官方 App 内离线缓存/数字购买（以服务条款与设备为准），非独立视频文件",
+                "torrent_status": "未发现可核实授权 BT 种子"
+              }
             }
           ]
         }
@@ -430,5 +583,15 @@
     "仅以题材匹配、不具备支持性评价依据的电影不强行加入。",
     "欧洲文艺片以可信的获奖记录和专业评论为主要凭据，获奖并非等于豆瓣评分。",
     "正版平台与评价来源保留原始链接，未核实不填。"
-  ]
+  ],
+  "resource_policy": {
+    "territory_default": "US",
+    "legal_only": true,
+    "updated_at": "2026-12-06",
+    "notes": [
+      "每部提供专属 JustWatch 电影页，而非平台首页；可能存在地区差异。",
+      "JustWatch 展示的租购下载一般为平台内数字权利或缓存，不能推断为自由保存 MP4。",
+      "不得将海盗湾未核实的版权资源伪装为官方授权；合法 Torrent 可以核实后单独加入。"
+    ]
+  }
 }
