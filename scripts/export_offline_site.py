@@ -21,15 +21,16 @@ def main():
     page = (DOCS / "index.html").read_text(encoding="utf-8")
     weekly = json.loads((DOCS / "weekly.json").read_text(encoding="utf-8"))
     douban = json.loads((DOCS / "douban.json").read_text(encoding="utf-8"))
+    collections = json.loads((DOCS / "collections.json").read_text(encoding="utf-8"))
     # Avoid script end-tag injection and keep all film data inside one HTML file.
     def js(data):
         return json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    original = 'let weekly={issues:[]}, douban={movies:[]}, tab="weekly";'
-    replacement = 'const INLINE_WEEKLY=' + js(weekly) + ';\nconst INLINE_DOUBAN=' + js(douban) + ';\n' + original
+    original = 'let weekly={issues:[]}, douban={movies:[]}, collections={groups:[]}, tab="weekly";'
+    replacement = 'const INLINE_WEEKLY=' + js(weekly) + ';\nconst INLINE_DOUBAN=' + js(douban) + ';\nconst INLINE_COLLECTIONS=' + js(collections) + ';\n' + original
     if page.count(original) != 1:
         raise RuntimeError("Unable to locate dashboard state initialization")
     page = page.replace(original, replacement)
-    for file, variable in (("weekly.json", "INLINE_WEEKLY"), ("douban.json", "INLINE_DOUBAN")):
+    for file, variable in (("weekly.json", "INLINE_WEEKLY"), ("douban.json", "INLINE_DOUBAN"), ("collections.json", "INLINE_COLLECTIONS")):
         old = 'fetch("./' + file + '",{cache:"no-store"})'
         new = 'Promise.resolve({ok:true,json:()=>Promise.resolve(' + variable + ')})'
         if page.count(old) != 1:
