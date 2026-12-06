@@ -5,7 +5,9 @@ on:
     paths:
       - 'data/watchlist.json'
       - 'data/weekly_recommendations.json'
+      - 'data/regional_collections.json'
       - 'scripts/sync_site.py'
+      - 'scripts/export_offline_site.py'
       - 'docs/index.html'
       - '.github/workflows/movie-site.yml'
   schedule:
@@ -36,7 +38,7 @@ jobs:
         run: |
           git config user.name "dmt-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/weekly.json docs/douban.json docs/.nojekyll docs/bird-cinema-offline.html
+          git add docs/weekly.json docs/douban.json docs/collections.json docs/.nojekyll docs/bird-cinema-offline.html
           if ! git diff --cached --quiet; then
             git commit -m "site: refresh published movie data"
             for i in 1 2 3; do
