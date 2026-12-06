@@ -1,12 +1,201 @@
 {
   "updated_at": "2026-12-06",
-  "title": "持续关注的电影人",
-  "purpose": "精选电影人而非明星新闻；结合用户喜欢的高压悬疑、真实打斗、心理剧情和欧洲文艺",
+  "title": "关注导演与实力派演员",
+  "purpose": "长期关注诺兰、昆汀、芬奇、加雷斯·埃文斯等导演，以及马东锡、黄政民、张赫和写实动作实力派演员；以作品质量优先",
   "groups": [
     {
-      "id": "international",
-      "title": "韩国、亚洲与欧洲电影人",
+      "id": "directors",
+      "title": "重点关注导演",
       "people": [
+        {
+          "id": "director-1",
+          "name": "克里斯托弗·诺兰",
+          "original": "Christopher Nolan",
+          "region": "英国／美国",
+          "role": "导演",
+          "focus": [
+            "高概念悬疑",
+            "沉浸式科幻",
+            "惊险"
+          ],
+          "notable_film": {
+            "title": "奥德赛",
+            "year": 2026
+          },
+          "evidence_url": "https://www.universalpicturesathome.com/movies/the-odyssey-2026",
+          "why": "构思严谨、IMAX沉浸感强，符合高质量与紧张刺激优先",
+          "priority": 1,
+          "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
+          "source_status": "代表作与公开资料，不代表所有新片质量稳定"
+        },
+        {
+          "id": "director-2",
+          "name": "昆汀·塔伦蒂诺",
+          "original": "Quentin Tarantino",
+          "region": "美国",
+          "role": "导演",
+          "focus": [
+            "犯罪",
+            "黑色幽默",
+            "暴力美学"
+          ],
+          "notable_film": {
+            "title": "好莱坞往事",
+            "year": 2019
+          },
+          "evidence_url": "https://au.variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-43068",
+          "why": "标志性对白、叙事和黑色犯罪气质；下一部自导电影档期尚未明确",
+          "priority": 1,
+          "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
+          "source_status": "代表作与公开资料，不代表所有新片质量稳定"
+        },
+        {
+          "id": "director-3",
+          "name": "大卫·芬奇",
+          "original": "David Fincher",
+          "region": "美国",
+          "role": "导演",
+          "focus": [
+            "心理惊悚",
+            "冷峻犯罪",
+            "悬疑"
+          ],
+          "notable_film": {
+            "title": "杀手",
+            "year": 2023
+          },
+          "evidence_url": "https://www.labiennale.org/en/cinema/2023/venezia-80-competition/killer",
+          "why": "擅长精密叙事、冷感视听和逐渐升级的心理压力",
+          "priority": 1,
+          "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
+          "source_status": "代表作与公开资料，不代表所有新片质量稳定"
+        },
+        {
+          "id": "director-4",
+          "name": "丹尼斯·维伦纽瓦",
+          "original": "Denis Villeneuve",
+          "region": "加拿大",
+          "role": "导演",
+          "focus": [
+            "科幻",
+            "压迫感",
+            "高质量剧情"
+          ],
+          "notable_film": {
+            "title": "沙丘2",
+            "year": 2024
+          },
+          "evidence_url": "https://www.legendary.com/film/dune-part-two/",
+          "why": "宏大规模与作者性并存，科幻和紧张情绪控制出色",
+          "priority": 1,
+          "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
+          "source_status": "代表作与公开资料，不代表所有新片质量稳定"
+        },
+        {
+          "id": "director-5",
+          "name": "迈克尔·曼",
+          "original": "Michael Mann",
+          "region": "美国",
+          "role": "导演",
+          "focus": [
+            "写实犯罪",
+            "枪战",
+            "都市夜色"
+          ],
+          "notable_film": {
+            "title": "法拉利",
+            "year": 2023
+          },
+          "evidence_url": "https://www.labiennale.org/en/cinema/2023/venezia-80-competition/ferrari",
+          "why": "《盗火线》式枪战、职业人物和夜间都市美学，持续关注《盗火线》相关新项目",
+          "priority": 1,
+          "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
+          "source_status": "代表作与公开资料，不代表所有新片质量稳定"
+        },
+        {
+          "id": "director-6",
+          "name": "加雷斯·埃文斯",
+          "original": "Gareth Evans",
+          "region": "英国／威尔士",
+          "role": "导演",
+          "focus": [
+            "硬核近身格斗",
+            "犯罪动作",
+            "暴力惊悚"
+          ],
+          "notable_film": {
+            "title": "浩劫",
+            "year": 2025
+          },
+          "evidence_url": "https://media.netflix.com/en/only-on-netflix/81330790",
+          "why": "《突袭》导演，动作设计与压迫感直接契合",
+          "priority": 1,
+          "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
+          "source_status": "代表作与公开资料，不代表所有新片质量稳定"
+        },
+        {
+          "id": "director-7",
+          "name": "朴勋政",
+          "original": "Park Hoon-jung",
+          "region": "韩国",
+          "role": "导演",
+          "focus": [
+            "黑帮",
+            "高强度动作",
+            "黑色犯罪"
+          ],
+          "notable_film": {
+            "title": "贵公子",
+            "year": 2023
+          },
+          "evidence_url": "https://www.koreanfilm.or.kr/eng/films/index/peopleView2.jsp?peopleCd=10029578",
+          "why": "《新世界》《魔女》《贵公子》导演，韩国类型片重点追踪",
+          "priority": 1,
+          "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
+          "source_status": "代表作与公开资料，不代表所有新片质量稳定"
+        },
+        {
+          "id": "director-8",
+          "name": "金性洙",
+          "original": "Kim Sung-su",
+          "region": "韩国",
+          "role": "导演",
+          "focus": [
+            "政治惊悚",
+            "高压剧情",
+            "犯罪"
+          ],
+          "notable_film": {
+            "title": "首尔之春",
+            "year": 2023
+          },
+          "evidence_url": "https://www.koreanfilm.or.kr/eng/news/news.jsp?mode=VIEW&seq=6019",
+          "why": "《阿修罗》《首尔之春》的导演，群像和紧张局势节奏突出",
+          "priority": 1,
+          "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
+          "source_status": "代表作与公开资料，不代表所有新片质量稳定"
+        },
+        {
+          "id": "director-9",
+          "name": "大卫·雷奇",
+          "original": "David Leitch",
+          "region": "美国",
+          "role": "导演",
+          "focus": [
+            "动作设计",
+            "打斗",
+            "商业惊险"
+          ],
+          "notable_film": {
+            "title": "特技狂人",
+            "year": 2024
+          },
+          "evidence_url": "https://www.fandango.com/people/david-leitch-385699/film-credits",
+          "why": "《子弹列车》《特技狂人》，侧重动作完成度；剧情质量需单独筛选",
+          "priority": 2,
+          "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
+          "source_status": "代表作与公开资料，不代表所有新片质量稳定"
+        },
         {
           "id": "intl-1",
           "name": "朴赞郁",
@@ -15,7 +204,8 @@
           "role": "导演",
           "focus": [
             "成人心理",
-            "犯罪悬疑"
+            "犯罪悬疑",
+            "黑色讽刺"
           ],
           "notable_film": {
             "title": "分手的决心",
@@ -23,9 +213,77 @@
           },
           "evidence_url": "https://www.festival-cannes.com/en/f/heojil-kyolshim/",
           "priority": 1,
-          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
-          "source_status": "代表作参考，不意味着每部影片质量获背书"
+          "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
+          "source_status": "代表作与公开资料，不代表所有新片质量稳定",
+          "why": "《小姐》《分手的决心》兼具心理与欲望叙事，已在原名单"
         },
+        {
+          "id": "intl-5",
+          "name": "约阿希姆·提尔",
+          "original": "Joachim Trier",
+          "region": "挪威",
+          "role": "导演",
+          "focus": [
+            "欧洲文艺",
+            "心理剧情",
+            "家庭"
+          ],
+          "notable_film": {
+            "title": "情感价值",
+            "year": 2025
+          },
+          "evidence_url": "https://www.festival-cannes.com/en/retrospective/2025/awards/",
+          "priority": 1,
+          "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
+          "source_status": "代表作与公开资料，不代表所有新片质量稳定",
+          "why": "高质量人物叙事，已在原名单"
+        },
+        {
+          "id": "intl-9",
+          "name": "阿莉切·罗尔瓦赫尔",
+          "original": "Alice Rohrwacher",
+          "region": "意大利",
+          "role": "导演",
+          "focus": [
+            "欧洲文艺",
+            "诗意现实主义"
+          ],
+          "notable_film": {
+            "title": "奇美拉",
+            "year": 2023
+          },
+          "evidence_url": "https://www.rottentomatoes.com/m/la_chimera",
+          "priority": 2,
+          "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
+          "source_status": "代表作与公开资料，不代表所有新片质量稳定",
+          "why": "欧洲作者电影，已在原名单"
+        },
+        {
+          "id": "intl-10",
+          "name": "茹斯汀·特里耶",
+          "original": "Justine Triet",
+          "region": "法国",
+          "role": "导演",
+          "focus": [
+            "法庭悬疑",
+            "人物心理"
+          ],
+          "notable_film": {
+            "title": "坠落的审判",
+            "year": 2023
+          },
+          "evidence_url": "https://www.festival-cannes.com/en/f/anatomie-d-une-chute/",
+          "priority": 2,
+          "monitor": "新作立项／电影节首映／影评与观众口碑／上线和正版观看",
+          "source_status": "代表作与公开资料，不代表所有新片质量稳定",
+          "why": "高质量欧洲剧情，已在原名单"
+        }
+      ]
+    },
+    {
+      "id": "action-actors",
+      "title": "硬派动作与犯罪实力派演员",
+      "people": [
         {
           "id": "intl-2",
           "name": "伊科·乌艾斯",
@@ -84,44 +342,6 @@
           "source_status": "代表作参考，不意味着每部影片质量获背书"
         },
         {
-          "id": "intl-5",
-          "name": "约阿希姆·提尔",
-          "original": "Joachim Trier",
-          "region": "挪威",
-          "role": "导演",
-          "focus": [
-            "欧洲文艺",
-            "人物心理"
-          ],
-          "notable_film": {
-            "title": "情感价值",
-            "year": 2025
-          },
-          "evidence_url": "https://www.festival-cannes.com/en/retrospective/2025/awards/",
-          "priority": 1,
-          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
-          "source_status": "代表作参考，不意味着每部影片质量获背书"
-        },
-        {
-          "id": "intl-6",
-          "name": "雷娜特·赖因斯夫",
-          "original": "Renate Reinsve",
-          "region": "挪威",
-          "role": "演员",
-          "focus": [
-            "欧洲文艺",
-            "人物心理"
-          ],
-          "notable_film": {
-            "title": "情感价值",
-            "year": 2025
-          },
-          "evidence_url": "https://www.rottentomatoes.com/m/sentimental_value",
-          "priority": 2,
-          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
-          "source_status": "代表作参考，不意味着每部影片质量获背书"
-        },
-        {
           "id": "intl-7",
           "name": "黄政民",
           "original": "Hwang Jung-min",
@@ -160,49 +380,108 @@
           "source_status": "代表作参考，不意味着每部影片质量获背书"
         },
         {
-          "id": "intl-9",
-          "name": "阿莉切·罗尔瓦赫尔",
-          "original": "Alice Rohrwacher",
-          "region": "意大利",
-          "role": "导演",
+          "id": "action-actor-1",
+          "name": "张赫",
+          "original": "Jang Hyuk",
+          "region": "韩国",
+          "role": "演员",
           "focus": [
-            "欧洲文艺",
-            "现实主义"
+            "近身格斗",
+            "硬派动作",
+            "犯罪"
           ],
           "notable_film": {
-            "title": "奇美拉",
-            "year": 2023
+            "title": "杀手",
+            "year": 2022
           },
-          "evidence_url": "https://www.rottentomatoes.com/m/la_chimera",
-          "priority": 2,
-          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
-          "source_status": "代表作参考，不意味着每部影片质量获背书"
+          "evidence_url": "https://www.koreanfilm.or.kr/eng/news/news.jsp?mode=VIEW&pageIndex=1&seq=5729",
+          "why": "《杀手》《剑客》动作设计与实战感突出",
+          "priority": 1,
+          "monitor": "动作电影新片／导演与动作指导／影评／合法片源"
         },
         {
-          "id": "intl-10",
-          "name": "茹斯汀·特里耶",
-          "original": "Justine Triet",
-          "region": "法国",
-          "role": "导演",
+          "id": "action-actor-2",
+          "name": "郑雨盛",
+          "original": "Jung Woo-sung",
+          "region": "韩国",
+          "role": "演员",
           "focus": [
-            "人物心理",
-            "法庭悬疑"
+            "高压剧情",
+            "动作犯罪"
           ],
           "notable_film": {
-            "title": "坠落的审判",
+            "title": "首尔之春",
             "year": 2023
           },
-          "evidence_url": "https://www.festival-cannes.com/en/f/anatomie-d-une-chute/",
+          "evidence_url": "https://www.koreanfilm.or.kr/eng/news/news.jsp?mode=VIEW&seq=6009",
+          "why": "《首尔之春》《保护者》，动作和角色张力兼顾",
           "priority": 2,
-          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
-          "source_status": "代表作参考，不意味着每部影片质量获背书"
+          "monitor": "动作电影新片／导演与动作指导／影评／合法片源"
+        },
+        {
+          "id": "action-actor-3",
+          "name": "甄子丹",
+          "original": "Donnie Yen",
+          "region": "中国香港",
+          "role": "演员",
+          "focus": [
+            "写实格斗",
+            "武术动作",
+            "枪战"
+          ],
+          "notable_film": {
+            "title": "疾速追杀4",
+            "year": 2023
+          },
+          "evidence_url": "https://investors.lionsgatestudios.com/static-files/b4070ada-7e59-4a53-9755-a50fb51edbdf",
+          "why": "精准动作设计与电影动作表演，建议关注《疾速追杀》后续",
+          "priority": 1,
+          "monitor": "动作电影新片／导演与动作指导／影评／合法片源"
+        },
+        {
+          "id": "action-actor-4",
+          "name": "斯科特·阿金斯",
+          "original": "Scott Adkins",
+          "region": "英国",
+          "role": "演员",
+          "focus": [
+            "格斗",
+            "硬派动作"
+          ],
+          "notable_film": {
+            "title": "意外杀手2",
+            "year": 2022
+          },
+          "evidence_url": "https://www.samuelgoldwynfilms.com/accident-man-hitmans-holiday/",
+          "why": "动作完成度好，但剧情质量波动较大",
+          "priority": 2,
+          "monitor": "动作电影新片／导演与动作指导／影评／合法片源"
         }
       ]
     },
     {
-      "id": "usa-veterans",
-      "title": "美国资深电影明星",
+      "id": "dramatic-actors",
+      "title": "欧洲与美国实力派演员",
       "people": [
+        {
+          "id": "intl-6",
+          "name": "雷娜特·赖因斯夫",
+          "original": "Renate Reinsve",
+          "region": "挪威",
+          "role": "演员",
+          "focus": [
+            "欧洲文艺",
+            "人物心理"
+          ],
+          "notable_film": {
+            "title": "情感价值",
+            "year": 2025
+          },
+          "evidence_url": "https://www.rottentomatoes.com/m/sentimental_value",
+          "priority": 2,
+          "monitor": "新电影正式公布／影评或影展口碑／正版上线",
+          "source_status": "代表作参考，不意味着每部影片质量获背书"
+        },
         {
           "id": "usa-1",
           "name": "丹泽尔·华盛顿",
@@ -483,8 +762,8 @@
     }
   ],
   "editorial_rules": [
-    "关注新作品质量、导演与剧本，不因为电影人出名就把新片列为必看",
-    "电影人收录不限近五年，但影片页面仍以各栏目自身年份过滤条件为准",
-    "新上映/平台发行日期、评分和合法片源更新时需要再核实"
+    "导演与演员分组，不因名气而自动推片",
+    "关注重点：犯罪惊悚、近身格斗、高压剧情、欧洲文艺和高质量科幻",
+    "追踪新片的独立评价、影展、上映及正版上线；不编造未公布档期"
   ]
 }
