@@ -1,6 +1,6 @@
 {
  "version": 4,
- "count": 95,
+ "count": 99,
  "people": [
   {
    "name": "巴勃罗·贝格尔",
@@ -856,6 +856,42 @@
    "film_year": 2024,
    "douban_rating": 8.2,
    "rt_score": 97
+  },
+  {
+   "name": "乔丹·菲尔斯特曼",
+   "via": "crew",
+   "film_zh": "夜店小子",
+   "film_en": "Club Kid",
+   "film_year": 2026,
+   "douban_rating": 8.1,
+   "rt_score": 98
+  },
+  {
+   "name": "雷吉·阿布索勒姆",
+   "via": "crew",
+   "film_zh": "夜店小子",
+   "film_en": "Club Kid",
+   "film_year": 2026,
+   "douban_rating": 8.1,
+   "rt_score": 98
+  },
+  {
+   "name": "卡拉·迪瓦伊",
+   "via": "crew",
+   "film_zh": "夜店小子",
+   "film_en": "Club Kid",
+   "film_year": 2026,
+   "douban_rating": 8.1,
+   "rt_score": 98
+  },
+  {
+   "name": "迭戈·卡尔瓦",
+   "via": "crew",
+   "film_zh": "夜店小子",
+   "film_en": "Club Kid",
+   "film_year": 2026,
+   "douban_rating": 8.1,
+   "rt_score": 98
   }
  ]
 }
