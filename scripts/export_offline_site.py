@@ -24,15 +24,16 @@ def main():
     collections = json.loads((DOCS / "collections.json").read_text(encoding="utf-8"))
     creators = json.loads((DOCS / "creators.json").read_text(encoding="utf-8"))
     posters = json.loads((DOCS / "posters.json").read_text(encoding="utf-8"))
+    source_status = json.loads((DOCS / "source_status.json").read_text(encoding="utf-8"))
     # Avoid script end-tag injection and keep all film data inside one HTML file.
     def js(data):
         return json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    original = 'let weekly={issues:[]}, douban={movies:[]}, collections={groups:[]}, creators={groups:[]}, posters={posters:{}}, tab="weekly";'
-    replacement = 'const INLINE_WEEKLY=' + js(weekly) + ';\nconst INLINE_DOUBAN=' + js(douban) + ';\nconst INLINE_COLLECTIONS=' + js(collections) + ';\nconst INLINE_CREATORS=' + js(creators) + ';\nconst INLINE_POSTERS=' + js(posters) + ';\n' + original
+    original = 'let weekly={issues:[]}, douban={movies:[]}, collections={groups:[]}, creators={groups:[]}, posters={posters:{}}, sourceStatus={checks:{}}, tab="weekly";'
+    replacement = 'const INLINE_WEEKLY=' + js(weekly) + ';\nconst INLINE_DOUBAN=' + js(douban) + ';\nconst INLINE_COLLECTIONS=' + js(collections) + ';\nconst INLINE_CREATORS=' + js(creators) + ';\nconst INLINE_POSTERS=' + js(posters) + ';\nconst INLINE_SOURCE_STATUS=' + js(source_status) + ';\n' + original
     if page.count(original) != 1:
         raise RuntimeError("Unable to locate dashboard state initialization")
     page = page.replace(original, replacement)
-    for file, variable in (("weekly.json", "INLINE_WEEKLY"), ("douban.json", "INLINE_DOUBAN"), ("collections.json", "INLINE_COLLECTIONS"), ("creators.json", "INLINE_CREATORS"), ("posters.json", "INLINE_POSTERS")):
+    for file, variable in (("weekly.json", "INLINE_WEEKLY"), ("douban.json", "INLINE_DOUBAN"), ("collections.json", "INLINE_COLLECTIONS"), ("creators.json", "INLINE_CREATORS"), ("posters.json", "INLINE_POSTERS"), ("source_status.json", "INLINE_SOURCE_STATUS")):
         old = 'fetch("./' + file + '",{cache:"no-store"})'
         new = 'Promise.resolve({ok:true,json:()=>Promise.resolve(' + variable + ')})'
         if page.count(old) != 1:
