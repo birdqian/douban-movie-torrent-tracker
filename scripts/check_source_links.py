@@ -8,13 +8,17 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
-from urllib.parse import urlparse
+from urllib.parse import urlparse, quote_plus
 from urllib.error import HTTPError, URLError
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = "thepiratebay10.info"
 BASE = "https://" + DOMAIN + "/"
-CHECKS = {"homepage": BASE, "search": BASE + "search.php?q=The%20Raid%202%202014"}
+# Old-style TPB mirrors use /search/<urlencoded query>/0/7/0.
+# https://gist.github.com/paskal/1835957ac91770808deeb9ed62c7de1e
+QUERY = "The Raid 2 2014"
+SEARCH_PATH = "search/" + quote_plus(QUERY) + "/0/7/0"
+CHECKS = {"homepage": BASE, "search": BASE + SEARCH_PATH}
 
 def probe(url):
     try:
@@ -23,7 +27,11 @@ def probe(url):
             final = resp.geturl()
             content_type = resp.headers.get("Content-Type", "")
             valid = resp.status == 200 and urlparse(final).hostname == DOMAIN and "text/html" in content_type.lower()
-            resp.read(2000)
+            body = resp.read(240000).decode("utf-8", errors="ignore").lower()
+            if url != BASE:
+                # A search deep link must show a results-like page, not just return HTTP 200.
+                results_page = any(t in body for t in ('/torrent/', 'search result', 'no hits', 'no results', 'search torrents'))
+                valid = valid and results_page
             return {"verified": bool(valid), "http_status": resp.status, "same_host": urlparse(final).hostname == DOMAIN}
     except HTTPError as ex:
         return {"verified": False, "http_status": ex.code}
@@ -31,7 +39,7 @@ def probe(url):
         return {"verified": False, "http_status": None}
 
 def main():
-    result = {"site": BASE, "checked_at_utc": datetime.now(timezone.utc).isoformat(), "scope": "network reachability only", "checks": {name: probe(url) for name, url in CHECKS.items()}}
+    result = {"site": BASE, "checked_at_utc": datetime.now(timezone.utc).isoformat(), "scope": "reachability and search page structure, not safety or title-specific results", "search_path_template": "/search/{query}/0/7/0", "checks": {name: probe(url) for name, url in CHECKS.items()}}
     path = ROOT / "docs" / "source_status.json"
     path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
