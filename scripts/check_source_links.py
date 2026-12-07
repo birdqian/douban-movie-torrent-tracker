@@ -8,7 +8,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
-from urllib.parse import urlparse, quote_plus
+from urllib.parse import urlparse, quote
 from urllib.error import HTTPError, URLError
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,7 +17,7 @@ BASE = "https://" + DOMAIN + "/"
 # Old-style TPB mirrors use /search/<urlencoded query>/0/7/0.
 # https://gist.github.com/paskal/1835957ac91770808deeb9ed62c7de1e
 QUERY = "The Raid 2 2014"
-SEARCH_PATH = "search/" + quote_plus(QUERY) + "/0/7/0"
+SEARCH_PATH = "search/" + quote(QUERY, safe="") + "/0/7/0"
 CHECKS = {"homepage": BASE, "search": BASE + SEARCH_PATH}
 
 def probe(url):
