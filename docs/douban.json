@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T09:32:03+00:00",
-  "count": 305,
+  "updated_at": "2026-12-07T10:20:27+00:00",
+  "count": 328,
   "movies": [
     {
       "id": "36787730",
@@ -950,6 +950,24 @@
       "hasTorrent": false
     },
     {
+      "id": "36094219",
+      "title": "NCT DREAM第二次演唱会 NCT Dream Tour \"The Dream Show 2 : In A DREAM\"",
+      "original": "NCT DREAM第二次演唱会 NCT Dream Tour \"The Dream Show 2 : In A DREAM\"",
+      "year": 2022,
+      "rating": 8.3,
+      "region": "韩国",
+      "genres": [
+        "纪录片"
+      ],
+      "people": [
+        "李艺知",
+        "李马克",
+        "黄仁俊"
+      ],
+      "source": "https://movie.douban.com/subject/36094219/",
+      "hasTorrent": false
+    },
+    {
       "id": "1920141",
       "title": "指挥大师卡拉扬传",
       "original": "Herbert von Karajan 1908-1989",
@@ -1584,6 +1602,28 @@
       "hasTorrent": false
     },
     {
+      "id": "37046047",
+      "title": "我独自升级",
+      "original": "：二次觉醒 俺だけレベルアップな件 -ReAwakening-",
+      "year": 2024,
+      "rating": 8.0,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "动作",
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "中重俊祐",
+        "坂泰斗",
+        "中村源太"
+      ],
+      "source": "https://movie.douban.com/subject/37046047/",
+      "hasTorrent": false
+    },
+    {
       "id": "4058939",
       "title": "芭比",
       "original": "Barbie",
@@ -1736,6 +1776,27 @@
         "日高由起刀"
       ],
       "source": "https://movie.douban.com/subject/36960439/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36171172",
+      "title": "大都市的爱情法",
+      "original": "",
+      "year": 2024,
+      "rating": 7.9,
+      "region": "韩国",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "爱情",
+        "同性"
+      ],
+      "people": [
+        "李彦禧",
+        "金高银",
+        "鲁尚炫"
+      ],
+      "source": "https://movie.douban.com/subject/36171172/",
       "hasTorrent": false
     },
     {
@@ -2100,6 +2161,25 @@
       "hasTorrent": false
     },
     {
+      "id": "34880019",
+      "title": "3天的休假 3일의 휴가",
+      "original": "",
+      "year": 2023,
+      "rating": 7.8,
+      "region": "韩国",
+      "genres": [
+        "剧情",
+        "奇幻"
+      ],
+      "people": [
+        "尹尚孝",
+        "金海淑",
+        "申敏儿"
+      ],
+      "source": "https://movie.douban.com/subject/34880019/",
+      "hasTorrent": false
+    },
+    {
       "id": "4811774",
       "title": "阿凡达",
       "original": "：水之道 Avatar: The Way of Water",
@@ -2137,6 +2217,25 @@
         "乔伊·金"
       ],
       "source": "https://movie.douban.com/subject/35118954/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35160926",
+      "title": "狩猎",
+      "original": "",
+      "year": 2022,
+      "rating": 7.8,
+      "region": "韩国",
+      "genres": [
+        "剧情",
+        "动作"
+      ],
+      "people": [
+        "李政宰",
+        "李政宰",
+        "郑雨盛"
+      ],
+      "source": "https://movie.douban.com/subject/35160926/",
       "hasTorrent": false
     },
     {
@@ -2272,6 +2371,24 @@
       "hasTorrent": false
     },
     {
+      "id": "37233515",
+      "title": "肉票同盟",
+      "original": "",
+      "year": 2025,
+      "rating": 7.7,
+      "region": "韩国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "梁钟贤",
+        "朴根滢",
+        "张勇"
+      ],
+      "source": "https://movie.douban.com/subject/37233515/",
+      "hasTorrent": false
+    },
+    {
       "id": "33406097",
       "title": "星条红与皇室蓝",
       "original": "Red, White & Royal Blue",
@@ -2310,6 +2427,25 @@
       "hasTorrent": false
     },
     {
+      "id": "34963356",
+      "title": "过往人生",
+      "original": "Past Lives",
+      "year": 2023,
+      "rating": 7.7,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "people": [
+        "席琳·宋",
+        "格蕾塔·李",
+        "刘台午"
+      ],
+      "source": "https://movie.douban.com/subject/34963356/",
+      "hasTorrent": false
+    },
+    {
       "id": "35801819",
       "title": "珀尔",
       "original": "Pearl",
@@ -2325,6 +2461,45 @@
         "大卫·科伦斯韦"
       ],
       "source": "https://movie.douban.com/subject/35801819/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35441582",
+      "title": "6/45 육사오",
+      "original": "",
+      "year": 2022,
+      "rating": 7.7,
+      "region": "韩国",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "people": [
+        "朴奎泰",
+        "高庚杓",
+        "李伊庚"
+      ],
+      "source": "https://movie.douban.com/subject/35441582/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35744720",
+      "title": "孝子",
+      "original": "",
+      "year": 2022,
+      "rating": 7.7,
+      "region": "韩国",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "惊悚",
+        "家庭"
+      ],
+      "people": [
+        "金雷夏",
+        "朴孝俊"
+      ],
+      "source": "https://movie.douban.com/subject/35744720/",
       "hasTorrent": false
     },
     {
@@ -2557,6 +2732,62 @@
       "hasTorrent": false
     },
     {
+      "id": "36554107",
+      "title": "没事",
+      "original": "",
+      "year": 2023,
+      "rating": 7.6,
+      "region": "韩国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "金惠英",
+        "李来",
+        "陈瑞妍"
+      ],
+      "source": "https://movie.douban.com/subject/36554107/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36544580",
+      "title": "关于女儿",
+      "original": "",
+      "year": 2023,
+      "rating": 7.6,
+      "region": "韩国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "李美朗",
+        "吴敏爱",
+        "林世美"
+      ],
+      "source": "https://movie.douban.com/subject/36544580/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36375221",
+      "title": "那个夏天",
+      "original": "",
+      "year": 2023,
+      "rating": 7.6,
+      "region": "韩国",
+      "genres": [
+        "剧情",
+        "爱情",
+        "动画"
+      ],
+      "people": [
+        "韩知媛",
+        "尹雅英",
+        "宋河琳"
+      ],
+      "source": "https://movie.douban.com/subject/36375221/",
+      "hasTorrent": false
+    },
+    {
       "id": "35230876",
       "title": "沼泽深处的女孩",
       "original": "Where the Crawdads Sing",
@@ -2574,6 +2805,45 @@
         "泰勒·约翰·史密斯"
       ],
       "source": "https://movie.douban.com/subject/35230876/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35073886",
+      "title": "分手的决心",
+      "original": "",
+      "year": 2022,
+      "rating": 7.6,
+      "region": "韩国",
+      "genres": [
+        "剧情",
+        "犯罪",
+        "悬疑"
+      ],
+      "people": [
+        "朴赞郁",
+        "汤唯",
+        "朴海日"
+      ],
+      "source": "https://movie.douban.com/subject/35073886/",
+      "hasTorrent": false
+    },
+    {
+      "id": "30267287",
+      "title": "犯罪都市",
+      "original": "",
+      "year": 2022,
+      "rating": 7.6,
+      "region": "韩国",
+      "genres": [
+        "动作",
+        "犯罪"
+      ],
+      "people": [
+        "李相龙",
+        "马东锡",
+        "孙锡求"
+      ],
+      "source": "https://movie.douban.com/subject/30267287/",
       "hasTorrent": false
     },
     {
@@ -2805,6 +3075,61 @@
       "hasTorrent": false
     },
     {
+      "id": "36890035",
+      "title": "在溪边",
+      "original": "",
+      "year": 2024,
+      "rating": 7.5,
+      "region": "韩国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "洪常秀",
+        "金敏喜",
+        "权海骁"
+      ],
+      "source": "https://movie.douban.com/subject/36890035/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36409554",
+      "title": "听说",
+      "original": "",
+      "year": 2024,
+      "rating": 7.5,
+      "region": "韩国",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "people": [
+        "赵善浩",
+        "红炅",
+        "卢允瑞"
+      ],
+      "source": "https://movie.douban.com/subject/36409554/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35606216",
+      "title": "宠爱",
+      "original": "",
+      "year": 2024,
+      "rating": 7.5,
+      "region": "韩国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "金德敏",
+        "尹汝贞",
+        "柳海真"
+      ],
+      "source": "https://movie.douban.com/subject/35606216/",
+      "hasTorrent": false
+    },
+    {
       "id": "35722688",
       "title": "盟约",
       "original": "The Covenant",
@@ -2822,6 +3147,26 @@
         "达尔·萨利姆"
       ],
       "source": "https://movie.douban.com/subject/35722688/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35983210",
+      "title": "第八感",
+      "original": "",
+      "year": 2023,
+      "rating": 7.5,
+      "region": "韩国",
+      "genres": [
+        "爱情",
+        "同性"
+      ],
+      "people": [
+        "白仁宇",
+        "维尔纳·杜·普莱西斯",
+        "林志燮",
+        "吴俊泽"
+      ],
+      "source": "https://movie.douban.com/subject/35983210/",
       "hasTorrent": false
     },
     {
@@ -2862,6 +3207,79 @@
         "查尔比·迪恩·科里克"
       ],
       "source": "https://movie.douban.com/subject/27066152/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35743103",
+      "title": "小说家的电影",
+      "original": "",
+      "year": 2022,
+      "rating": 7.5,
+      "region": "韩国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "洪常秀",
+        "李慧英",
+        "金敏喜"
+      ],
+      "source": "https://movie.douban.com/subject/35743103/",
+      "hasTorrent": false
+    },
+    {
+      "id": "27601500",
+      "title": "王者制造",
+      "original": "",
+      "year": 2022,
+      "rating": 7.5,
+      "region": "韩国",
+      "genres": [
+        "剧情",
+        "犯罪"
+      ],
+      "people": [
+        "卞成贤",
+        "薛景求",
+        "李善均"
+      ],
+      "source": "https://movie.douban.com/subject/27601500/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35498550",
+      "title": "仙后座",
+      "original": "",
+      "year": 2022,
+      "rating": 7.5,
+      "region": "韩国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "申渊植",
+        "安圣基",
+        "徐玄振"
+      ],
+      "source": "https://movie.douban.com/subject/35498550/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35693374",
+      "title": "SMTOWN LIVE 2022 : SMCU EXPRESS",
+      "original": "SMTOWN LIVE 2022 : SMCU EXPRESS",
+      "year": 2022,
+      "rating": 7.5,
+      "region": "韩国",
+      "genres": [
+        "音乐",
+        "真人秀"
+      ],
+      "people": [
+        "安七炫",
+        "宝儿"
+      ],
+      "source": "https://movie.douban.com/subject/35693374/",
       "hasTorrent": false
     },
     {
@@ -4518,6 +4936,26 @@
       ],
       "people": [],
       "source": "https://movie.douban.com/subject/36615512/",
+      "hasTorrent": false
+    },
+    {
+      "id": "34825559",
+      "title": "神奇",
+      "original": "4侠：初露锋芒 The Fantastic Four: First Steps",
+      "year": 2025,
+      "rating": 5.7,
+      "region": "英国",
+      "genres": [
+        "动作",
+        "科幻",
+        "冒险"
+      ],
+      "people": [
+        "马特·沙克曼",
+        "佩德罗·帕斯卡",
+        "凡妮莎·柯比"
+      ],
+      "source": "https://movie.douban.com/subject/34825559/",
       "hasTorrent": false
     },
     {
