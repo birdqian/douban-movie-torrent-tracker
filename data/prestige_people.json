@@ -1,6 +1,6 @@
 {
  "version": 4,
- "count": 99,
+ "count": 104,
  "people": [
   {
    "name": "巴勃罗·贝格尔",
@@ -892,6 +892,51 @@
    "film_year": 2026,
    "douban_rating": 8.1,
    "rt_score": 98
+  },
+  {
+   "name": "维姆·文德斯",
+   "via": "crew",
+   "film_zh": "完美的日子",
+   "film_en": "Perfect Days",
+   "film_year": 2023,
+   "douban_rating": 8.5,
+   "rt_score": 96
+  },
+  {
+   "name": "役所广司",
+   "via": "crew",
+   "film_zh": "完美的日子",
+   "film_en": "Perfect Days",
+   "film_year": 2023,
+   "douban_rating": 8.5,
+   "rt_score": 96
+  },
+  {
+   "name": "柄本时生",
+   "via": "crew",
+   "film_zh": "完美的日子",
+   "film_en": "Perfect Days",
+   "film_year": 2023,
+   "douban_rating": 8.5,
+   "rt_score": 96
+  },
+  {
+   "name": "中野有纱",
+   "via": "crew",
+   "film_zh": "完美的日子",
+   "film_en": "Perfect Days",
+   "film_year": 2023,
+   "douban_rating": 8.5,
+   "rt_score": 96
+  },
+  {
+   "name": "山田葵 ",
+   "via": "crew",
+   "film_zh": "完美的日子",
+   "film_en": "Perfect Days",
+   "film_year": 2023,
+   "douban_rating": 8.5,
+   "rt_score": 96
   }
  ]
 }
