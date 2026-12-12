@@ -47,10 +47,22 @@ jobs:
           git add docs/weekly.json docs/douban.json docs/collections.json docs/creators.json docs/posters.json docs/source_status.json docs/.nojekyll docs/bird-cinema-offline.html
           if ! git diff --cached --quiet; then
             git commit -m "site: refresh published movie data"
+            pushed=false
             for i in 1 2 3; do
-              git pull --rebase origin main && git push origin main && break
+              if git pull --rebase origin main && git push origin main; then
+                pushed=true
+                break
+              fi
+              if test -d .git/rebase-merge || test -d .git/rebase-apply; then
+                echo "Rebase conflict: stopping without publishing."
+                exit 1
+              fi
               sleep 8
             done
+            if [ "$pushed" != true ]; then
+              echo "Could not push updated site data; stopping without publishing."
+              exit 1
+            fi
           fi
       - uses: actions/upload-pages-artifact@v3
         with:
