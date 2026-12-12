@@ -341,9 +341,57 @@
       "year": 2025,
       "url": "https://www.impawards.com/2025/posters/mission_impossible__the_final_reckoning_ver2_xxlg.jpg",
       "source": "IMP Awards 2025《碟中谍：最终清算》院线正式海报"
+    },
+    "clayface|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMjNlMjM4NTAtYjE5YS00ZGYyLWEyMTYtNjFlMmIxZDEzYjhhXkEyXkFqcGc@._V1_.jpg",
+      "title": "Clayface",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "how to rob a bank|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYzMzZGQ1MDQtOWI1Ny00YTE3LTg0ZmQtZTM0MTcxOTZlZjY2XkEyXkFqcGc@._V1_.jpg",
+      "title": "How to Rob a Bank",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "wildwood|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+      "title": "Wildwood",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "in waves|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNDEzNDA1ZGUtYzE4Mi00ZTk2LWJlN2MtMGUzZTMxMzE0MjNmXkEyXkFqcGc@._V1_.jpg",
+      "title": "In Waves",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "batman: knightfall part 1|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNTY3YWIzYzYtZDk2My00YjFjLWE2OTctNWVhOTU3ZDQ2YTU0XkEyXkFqcGc@._V1_.jpg",
+      "title": "Batman: Knightfall Part 1",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "maddie’s secret|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYjg0ODRhYzctODVjZC00Y2VlLThlNjItM2ZlZDM5NzU5ODFkXkEyXkFqcGc@._V1_.jpg",
+      "title": "Maddie’s Secret",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "naza|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZGE2YjliNTMtODY0NC00ZTA1LTk1ZjMtY2Y1MGRiOWE0YWRiXkEyXkFqcGc@._V1_.jpg",
+      "title": "NAZA",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "bad day|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOGJhZjdjYzUtNTk0NS00MDlhLTk5M2QtNjBmODYxMDQ4YWQxXkEyXkFqcGc@._V1_.jpg",
+      "title": "Bad Day",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
     }
   },
-  "total_candidates": 453,
-  "verified_count": 57,
+  "total_candidates": 460,
+  "verified_count": 65,
   "lookup_attempts": 10
 }
