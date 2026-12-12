@@ -1,6 +1,117 @@
 {
   "issues": [
     {
+      "issue_date": "2026-12-12",
+      "timezone": "Asia/Shanghai",
+      "editorial_status": "独立查证；地区与渠道以平台为准",
+      "films": [
+        {
+          "title": "泥面人",
+          "original": "Clayface",
+          "genre": "美国 / 身体恐怖",
+          "director": "James Watkins",
+          "cast": "Tom Rhys Harries、Naomi Ackie",
+          "summary": "一名好莱坞演员试图挽回事业，却在危险实验后陷入身份危机。",
+          "why": "将超级英雄题材转化为身体恐怖，压迫感强，含血腥画面。",
+          "status": "美国数字租售；其他地区待确认",
+          "link": "https://tv.apple.com/us/movie/clayface/umc.cmc.56mz6mpp2rr4knrdvkv2xinxh",
+          "source": "https://whentostream.com/whats-streaming-this-week-12-6-12-13/",
+          "year": 2026
+        },
+        {
+          "title": "如何抢银行",
+          "original": "How to Rob a Bank",
+          "genre": "美国 / 犯罪动作",
+          "director": "David Leitch",
+          "cast": "Nicholas Hoult、Zoë Kravitz、Anna Sawai",
+          "summary": "一伙劫匪在社交媒体直播行动，引来联邦探员与技术专家追捕。",
+          "why": "《疾速追杀》系列动作导演的新作；动作与犯罪结合，影评存在分歧。",
+          "status": "美国数字租售；Apple TV 页面可查询",
+          "link": "https://tv.apple.com/us/movie/how-to-rob-a-bank/umc.cmc.ky3du3gccwzw430kmq7p8mrs",
+          "source": "https://imagine-entertainment.com/film/how-to-rob-a-bank/",
+          "year": 2026
+        },
+        {
+          "title": "野林",
+          "original": "Wildwood",
+          "genre": "美国 / 定格动画、奇幻",
+          "director": "Travis Knight",
+          "cast": "Peyton Elizabeth Lee、Jacob Tremblay、Carey Mulligan（配音）",
+          "summary": "少女为救被乌鸦带走的弟弟，进入危险的魔法森林。",
+          "why": "LAIKA 手工定格动画，视觉与奇幻冒险受到肯定；部分画面较暗黑。",
+          "status": "美国 12 月 8 日数字租售；其他地区待确认",
+          "link": "https://tv.apple.com/us/movie/wildwood/umc.cmc.5bjftusuenktvslrkplp07th8",
+          "source": "https://radialentertainment.com/press/laikas-handcrafted-epic-comes-home-on-digital-on-december-8-2026",
+          "year": 2026
+        },
+        {
+          "title": "逐浪",
+          "original": "In Waves",
+          "genre": "美国 / 动画、爱情",
+          "director": "Phuong Mai Nguyen",
+          "cast": "Will Sharpe、Stephanie Hsu（配音）",
+          "summary": "南加州的两个年轻人因冲浪相识，面对生活中的考验。",
+          "why": "根据自传漫画改编，以手绘动画呈现亲密关系和冲浪文化。",
+          "status": "Netflix 12 月 11 日上线，地区依账号而异",
+          "link": "https://www.netflix.com/title/82946622",
+          "source": "https://www.netflix.com/tudum/articles/in-waves-release-date-cast-photos",
+          "year": 2026
+        },
+        {
+          "title": "蝙蝠侠：骑士陨落 第一部",
+          "original": "Batman: Knightfall Part 1",
+          "genre": "美国 / 动画、动作",
+          "director": "Jeff Wamester",
+          "cast": "Anson Mount、Michael Mando（配音）",
+          "summary": "阿卡姆的囚犯逃脱后，蝙蝠侠面对接连不断的追捕任务和强敌。",
+          "why": "节奏紧凑的成人向漫画改编动画；画面含暴力。",
+          "status": "美国 HBO Max 12 月 7 日上线；具体地区待确认",
+          "link": "https://www.directv.com/insider/top-movies-now/",
+          "source": "https://www.directv.com/insider/top-movies-now/",
+          "year": 2026
+        },
+        {
+          "title": "麦迪的秘密",
+          "original": "Maddie’s Secret",
+          "genre": "美国 / 喜剧、剧情",
+          "director": "John Early",
+          "cast": "John Early、Kate Berlant",
+          "summary": "一名洗碗工因做饭视频走红，进入洛杉矶美食媒体公司。",
+          "why": "用荒诞讽刺探讨网络名声与个人困扰；风格较小众。",
+          "status": "美国 Netflix 11 月 27 日上线；直接播放入口待确认",
+          "link": "https://www.rottentomatoes.com/m/maddies_secret",
+          "source": "https://www.whats-on-netflix.com/news/john-earlys-cult-comedy-maddies-secret-sets-netflix-streaming-debut/",
+          "year": 2026
+        },
+        {
+          "title": "NAZA",
+          "original": "NAZA",
+          "genre": "英国 / 调查纪录片",
+          "director": "Yuval Abraham、Rachel Szor",
+          "cast": "",
+          "summary": "影片通过采访和调查，呈现以色列军事行动及加沙平民伤亡背后的决策机制。",
+          "why": "威尼斯电影节获奖调查纪录片；涉及战争和平民伤亡。",
+          "status": "卫报官网免费上线；地区限制以页面为准",
+          "link": "https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary",
+          "source": "https://www.theguardian.com/gnm-press-office/2026/dec/02/guardian-to-release-naza-documentary-globally-for-free-on-7-december-in-more-than-20-languages",
+          "year": 2026
+        },
+        {
+          "title": "糟糕的一天",
+          "original": "Bad Day",
+          "genre": "美国 / 动作喜剧",
+          "director": "Jake Szymanski",
+          "cast": "Cameron Diaz、Danielle Brooks、Ed O’Neill",
+          "summary": "单亲妈妈试图赶上女儿的足球比赛，却遭遇接二连三的意外。",
+          "why": "适合想看轻松快节奏喜剧时选择；评价不一。",
+          "status": "Netflix 12 月 11 日上线，地区依账号而异",
+          "link": "https://www.netflix.com/title/81481306",
+          "source": "https://www.directv.com/insider/top-movies-now/",
+          "year": 2026
+        }
+      ]
+    },
+    {
       "issue_date": "2026-12-05",
       "timezone": "Asia/Shanghai",
       "editorial_status": "人工核实，非自动生成",
