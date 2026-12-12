@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T16:53:18+00:00",
-  "count": 401,
+  "updated_at": "2026-12-12T16:06:50+00:00",
+  "count": 403,
   "movies": [
     {
       "id": "36787730",
@@ -644,6 +644,23 @@
       "hasTorrent": false
     },
     {
+      "id": "35587964",
+      "title": "BLACKPINK的夏日日记 in 爱宝乐园 BLACKPINK - SUMMER DIARY IN EVERLAND 2021",
+      "original": "BLACKPINK的夏日日记 in 爱宝乐园 BLACKPINK - SUMMER DIARY IN EVERLAND 2021",
+      "year": 2021,
+      "rating": 8.6,
+      "region": "韩国",
+      "genres": [
+        "真人秀"
+      ],
+      "people": [
+        "金智秀",
+        "金珍妮"
+      ],
+      "source": "https://movie.douban.com/subject/35587964/",
+      "hasTorrent": false
+    },
+    {
       "id": "33432655",
       "title": "困在时间里的父亲",
       "original": "The Father",
@@ -659,6 +676,23 @@
         "奥利维娅·科尔曼"
       ],
       "source": "https://movie.douban.com/subject/33432655/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35062245",
+      "title": "NCT DREAM - Beyond the Dream Show",
+      "original": "NCT DREAM - Beyond the Dream Show",
+      "year": 2020,
+      "rating": 8.6,
+      "region": "韩国",
+      "genres": [
+        "音乐"
+      ],
+      "people": [
+        "钟辰乐",
+        "黄仁俊"
+      ],
+      "source": "https://movie.douban.com/subject/35062245/",
       "hasTorrent": false
     },
     {
