@@ -1,6 +1,6 @@
 {
  "version": 4,
- "count": 104,
+ "count": 109,
  "people": [
   {
    "name": "巴勃罗·贝格尔",
@@ -937,6 +937,51 @@
    "film_year": 2023,
    "douban_rating": 8.5,
    "rt_score": 96
+  },
+  {
+   "name": "是枝裕和",
+   "via": "crew",
+   "film_zh": "怪物",
+   "film_en": "Monster",
+   "film_year": 2023,
+   "douban_rating": 8.6,
+   "rt_score": 97
+  },
+  {
+   "name": "安藤樱",
+   "via": "crew",
+   "film_zh": "怪物",
+   "film_en": "Monster",
+   "film_year": 2023,
+   "douban_rating": 8.6,
+   "rt_score": 97
+  },
+  {
+   "name": "永山瑛太",
+   "via": "crew",
+   "film_zh": "怪物",
+   "film_en": "Monster",
+   "film_year": 2023,
+   "douban_rating": 8.6,
+   "rt_score": 97
+  },
+  {
+   "name": "黑川想矢",
+   "via": "crew",
+   "film_zh": "怪物",
+   "film_en": "Monster",
+   "film_year": 2023,
+   "douban_rating": 8.6,
+   "rt_score": 97
+  },
+  {
+   "name": "柊木阳太",
+   "via": "crew",
+   "film_zh": "怪物",
+   "film_en": "Monster",
+   "film_year": 2023,
+   "douban_rating": 8.6,
+   "rt_score": 97
   }
  ]
 }
