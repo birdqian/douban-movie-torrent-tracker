@@ -389,9 +389,15 @@
       "title": "Bad Day",
       "year": 2026,
       "source": "IMDb suggestion; matched title and year"
+    },
+    "kaguya-sama: love is war|2022": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMzE5ZWNiMWYtZmFhYy00ZTdhLWE5NGMtNjczM2I5Y2RmMGRhXkEyXkFqcGc@._V1_.jpg",
+      "title": "Kaguya-sama: Love Is War",
+      "year": 2022,
+      "source": "IMDb suggestion; matched title and year"
     }
   },
-  "total_candidates": 462,
-  "verified_count": 65,
+  "total_candidates": 542,
+  "verified_count": 66,
   "lookup_attempts": 10
 }

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T16:06:50+00:00",
-  "count": 403,
+  "updated_at": "2026-12-19T06:41:11+00:00",
+  "count": 484,
   "movies": [
     {
       "id": "36787730",
@@ -67,6 +67,26 @@
       "hasTorrent": false
     },
     {
+      "id": "37014543",
+      "title": "进击的巨人剧场版",
+      "original": "：完结篇·最后的进击 劇場版「進撃の巨人」完結編 THE LAST ATTACK",
+      "year": 2024,
+      "rating": 9.3,
+      "region": "日本",
+      "genres": [
+        "动作",
+        "动画",
+        "奇幻"
+      ],
+      "people": [
+        "林祐一郎",
+        "梶裕贵",
+        "石川由依"
+      ],
+      "source": "https://movie.douban.com/subject/37014543/",
+      "hasTorrent": false
+    },
+    {
       "id": "36445098",
       "title": "还有明天",
       "original": "C'è ancora domani",
@@ -122,6 +142,46 @@
         "蕾切尔·申顿"
       ],
       "source": "https://movie.douban.com/subject/35729996/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35952098",
+      "title": "辉夜大小姐想让我告白",
+      "original": "Kaguya-sama: Love Is War",
+      "year": 2022,
+      "rating": 9.2,
+      "region": "日本",
+      "genres": [
+        "喜剧",
+        "爱情",
+        "动画"
+      ],
+      "people": [
+        "畠山守",
+        "古贺葵",
+        "古川慎"
+      ],
+      "source": "https://movie.douban.com/subject/35952098/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35587923",
+      "title": "擅长捉弄的高木同学 剧场版",
+      "original": "",
+      "year": 2022,
+      "rating": 9.2,
+      "region": "日本",
+      "genres": [
+        "喜剧",
+        "爱情",
+        "动画"
+      ],
+      "people": [
+        "赤城博昭",
+        "高桥李依",
+        "梶裕贵"
+      ],
+      "source": "https://movie.douban.com/subject/35587923/",
       "hasTorrent": false
     },
     {
@@ -332,6 +392,60 @@
       "hasTorrent": false
     },
     {
+      "id": "35315950",
+      "title": "灌篮高手",
+      "original": "The First Slam Dunk",
+      "year": 2022,
+      "rating": 8.9,
+      "region": "日本",
+      "genres": [
+        "动画",
+        "运动"
+      ],
+      "people": [
+        "井上雄彦",
+        "仲村宗悟",
+        "笠间淳"
+      ],
+      "source": "https://movie.douban.com/subject/35315950/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37200150",
+      "title": "六个皇后",
+      "original": "Six the Musical Live!",
+      "year": 2025,
+      "rating": 8.8,
+      "region": "英国",
+      "genres": [
+        "歌舞"
+      ],
+      "people": [
+        "莉兹·克莱尔",
+        "贾奈娅·理查德-诺埃尔",
+        "米莉·奥康奈尔"
+      ],
+      "source": "https://movie.douban.com/subject/37200150/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36642389",
+      "title": "万尼亚",
+      "original": "National Theatre Live: Vanya",
+      "year": 2024,
+      "rating": 8.8,
+      "region": "英国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "山姆·耶茨",
+        "安德鲁·斯科特"
+      ],
+      "source": "https://movie.douban.com/subject/36642389/",
+      "hasTorrent": false
+    },
+    {
       "id": "35712804",
       "title": "首尔之春",
       "original": "",
@@ -363,6 +477,21 @@
         "克里斯托弗·诺兰"
       ],
       "source": "https://movie.douban.com/subject/35593344/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36184353",
+      "title": "我的妈啊",
+      "original": "：2022圣诞特辑 Motherland: Last Christmas",
+      "year": 2022,
+      "rating": 8.8,
+      "region": "英国",
+      "genres": [],
+      "people": [
+        "安娜·麦克西维尔·马丁",
+        "路易斯·德拉米尔"
+      ],
+      "source": "https://movie.douban.com/subject/36184353/",
       "hasTorrent": false
     },
     {
@@ -612,6 +741,24 @@
       "hasTorrent": false
     },
     {
+      "id": "35797709",
+      "title": "怪物",
+      "original": "Monster",
+      "year": 2023,
+      "rating": 8.6,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "是枝裕和",
+        "安藤樱",
+        "永山瑛太"
+      ],
+      "source": "https://movie.douban.com/subject/35797709/",
+      "hasTorrent": false
+    },
+    {
       "id": "35360564",
       "title": "巴赫曼先生和他的学生",
       "original": "Herr Bachmann und seine Klasse",
@@ -705,6 +852,48 @@
       "genres": [],
       "people": [],
       "source": "https://movie.douban.com/subject/2133323/",
+      "hasTorrent": false
+    },
+    {
+      "id": "38405371",
+      "title": "电影 假面骑士",
+      "original": "Zeztz 告别的任务 仮面ライダーゼッツ さよならのミッション",
+      "year": 2026,
+      "rating": 8.5,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "动作",
+        "科幻"
+      ],
+      "people": [
+        "上堀内佳寿也",
+        "今井龙太郎",
+        "古川雄辉"
+      ],
+      "source": "https://movie.douban.com/subject/38405371/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36524559",
+      "title": "鬼灭之刃",
+      "original": "",
+      "year": 2025,
+      "rating": 8.5,
+      "region": "日本",
+      "genres": [
+        "动作",
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "近藤光",
+        "外崎春雄",
+        "花江夏树",
+        "鬼头明里"
+      ],
+      "source": "https://movie.douban.com/subject/36524559/",
       "hasTorrent": false
     },
     {
@@ -824,6 +1013,44 @@
       "hasTorrent": false
     },
     {
+      "id": "35700910",
+      "title": "鲭鱼罐头",
+      "original": "サバカン SABAKAN",
+      "year": 2022,
+      "rating": 8.5,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "金泽知树",
+        "番家一路",
+        "原田琥之佑"
+      ],
+      "source": "https://movie.douban.com/subject/35700910/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35775699",
+      "title": "无职转生",
+      "original": "：到了异世界就拿出真本事 OVA 無職転生～異世界行ったら本気だす～ OVA",
+      "year": 2022,
+      "rating": 8.5,
+      "region": "日本",
+      "genres": [
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "冈本学",
+        "加隈亚衣",
+        "浪川大辅"
+      ],
+      "source": "https://movie.douban.com/subject/35775699/",
+      "hasTorrent": false
+    },
+    {
       "id": "35451044",
       "title": "邻居",
       "original": "Neighbours",
@@ -837,6 +1064,27 @@
         "马诺·哈利勒"
       ],
       "source": "https://movie.douban.com/subject/35451044/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37854570",
+      "title": "以他人之名",
+      "original": "En nombre de otro",
+      "year": 2026,
+      "rating": 8.4,
+      "region": "西班牙",
+      "genres": [
+        "剧情",
+        "犯罪",
+        "悬疑",
+        "惊悚"
+      ],
+      "people": [
+        "奥里奥尔·保罗",
+        "爱德华·费尔南德斯",
+        "马里奥·卡萨斯"
+      ],
+      "source": "https://movie.douban.com/subject/37854570/",
       "hasTorrent": false
     },
     {
@@ -871,6 +1119,27 @@
         "柯克·琼斯"
       ],
       "source": "https://movie.douban.com/subject/36860441/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37018194",
+      "title": "咒术回战 怀玉·玉折 总集篇 劇場版総集編 呪術廻戦 懐玉",
+      "original": "",
+      "year": 2025,
+      "rating": 8.4,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "动作",
+        "动画",
+        "奇幻"
+      ],
+      "people": [
+        "御所园翔太",
+        "中村悠一",
+        "樱井孝宏"
+      ],
+      "source": "https://movie.douban.com/subject/37018194/",
       "hasTorrent": false
     },
     {
@@ -915,6 +1184,26 @@
       "hasTorrent": false
     },
     {
+      "id": "36613553",
+      "title": "孤独摇滚",
+      "original": "(下) 劇場総集編ぼっち・ざ・ろっく！ Re:Re:",
+      "year": 2024,
+      "rating": 8.4,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "动画",
+        "音乐"
+      ],
+      "people": [
+        "斋藤圭一郎",
+        "青山吉能",
+        "铃代纱弓"
+      ],
+      "source": "https://movie.douban.com/subject/36613553/",
+      "hasTorrent": false
+    },
+    {
       "id": "36587123",
       "title": "古宅老友记",
       "original": "：2023圣诞特别集 Ghosts: 2023 Christmas Special",
@@ -952,6 +1241,47 @@
       "hasTorrent": false
     },
     {
+      "id": "36188879",
+      "title": "鬼灭之刃",
+      "original": "",
+      "year": 2023,
+      "rating": 8.4,
+      "region": "日本",
+      "genres": [
+        "动作",
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "外崎春雄",
+        "花江夏树",
+        "鬼头明里"
+      ],
+      "source": "https://movie.douban.com/subject/36188879/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36099457",
+      "title": "命运",
+      "original": "/奇异赝品 黎明低语 Fate/strange Fake Whispers of Dawn",
+      "year": 2023,
+      "rating": 8.4,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "动画",
+        "奇幻"
+      ],
+      "people": [
+        "榎户骏",
+        "花泽香菜",
+        "小野友树"
+      ],
+      "source": "https://movie.douban.com/subject/36099457/",
+      "hasTorrent": false
+    },
+    {
       "id": "36088979",
       "title": "梦之歌",
       "original": "",
@@ -967,6 +1297,28 @@
         "金时恩"
       ],
       "source": "https://movie.douban.com/subject/36088979/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35693381",
+      "title": "蜡笔小新",
+      "original": "",
+      "year": 2022,
+      "rating": 8.4,
+      "region": "日本",
+      "genres": [
+        "喜剧",
+        "动作",
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "桥本昌和",
+        "小林由美子",
+        "楢桥美纪"
+      ],
+      "source": "https://movie.douban.com/subject/35693381/",
       "hasTorrent": false
     },
     {
@@ -1085,6 +1437,46 @@
       "hasTorrent": false
     },
     {
+      "id": "37825206",
+      "title": "超时空辉夜姬",
+      "original": "",
+      "year": 2026,
+      "rating": 8.3,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "科幻",
+        "动画",
+        "奇幻",
+        "音乐"
+      ],
+      "people": [
+        "山下清悟",
+        "夏吉优子",
+        "永濑安奈"
+      ],
+      "source": "https://movie.douban.com/subject/37825206/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37868459",
+      "title": "吉伊卡哇",
+      "original": "",
+      "year": 2026,
+      "rating": 8.3,
+      "region": "日本",
+      "genres": [
+        "动画"
+      ],
+      "people": [
+        "及川启",
+        "青木遥",
+        "田中诚人"
+      ],
+      "source": "https://movie.douban.com/subject/37868459/",
+      "hasTorrent": false
+    },
+    {
       "id": "26817136",
       "title": "疯狂动物城",
       "original": "2 Zootopia 2",
@@ -1170,6 +1562,24 @@
         "马克斯·布朗"
       ],
       "source": "https://movie.douban.com/subject/37173590/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36680624",
+      "title": "鬼灭之刃",
+      "original": "",
+      "year": 2024,
+      "rating": 8.3,
+      "region": "日本",
+      "genres": [
+        "动画"
+      ],
+      "people": [
+        "外崎春雄",
+        "花江夏树",
+        "鬼头明里"
+      ],
+      "source": "https://movie.douban.com/subject/36680624/",
       "hasTorrent": false
     },
     {
@@ -1318,6 +1728,49 @@
       "hasTorrent": false
     },
     {
+      "id": "36809928",
+      "title": "哆啦",
+      "original": "",
+      "year": 2025,
+      "rating": 8.2,
+      "region": "日本",
+      "genres": [
+        "喜剧",
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "寺本幸代",
+        "水田山葵",
+        "大原惠美"
+      ],
+      "source": "https://movie.douban.com/subject/36809928/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37517140",
+      "title": "藤本树",
+      "original": "",
+      "year": 2025,
+      "rating": 8.2,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "科幻",
+        "动画",
+        "奇幻"
+      ],
+      "people": [
+        "长屋诚志郎",
+        "木村延景",
+        "小野贤章",
+        "樱井诗音"
+      ],
+      "source": "https://movie.douban.com/subject/37517140/",
+      "hasTorrent": false
+    },
+    {
       "id": "36744087",
       "title": "当我的指尖触碰到你的温度时",
       "original": "",
@@ -1372,6 +1825,44 @@
         "吴祉昊"
       ],
       "source": "https://movie.douban.com/subject/36766358/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36060209",
+      "title": "排球少年",
+      "original": "",
+      "year": 2024,
+      "rating": 8.2,
+      "region": "日本",
+      "genres": [
+        "动画",
+        "运动"
+      ],
+      "people": [
+        "满仲劝",
+        "村濑步",
+        "石川界人"
+      ],
+      "source": "https://movie.douban.com/subject/36060209/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36415357",
+      "title": "孤独摇滚",
+      "original": "(上) 劇場総集編ぼっち・ざ・ろっく！ Re:",
+      "year": 2024,
+      "rating": 8.2,
+      "region": "日本",
+      "genres": [
+        "动画",
+        "音乐"
+      ],
+      "people": [
+        "斋藤圭一郎",
+        "青山吉能",
+        "铃代纱弓"
+      ],
+      "source": "https://movie.douban.com/subject/36415357/",
       "hasTorrent": false
     },
     {
@@ -1460,6 +1951,26 @@
         "维玛拉·庞斯"
       ],
       "source": "https://movie.douban.com/subject/36552175/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36319595",
+      "title": "窗边的小豆豆 窓",
+      "original": "",
+      "year": 2023,
+      "rating": 8.2,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "动画"
+      ],
+      "people": [
+        "八锹新之介",
+        "大野莉莉亚",
+        "役所广司"
+      ],
+      "source": "https://movie.douban.com/subject/36319595/",
       "hasTorrent": false
     },
     {
@@ -1761,6 +2272,25 @@
       "hasTorrent": false
     },
     {
+      "id": "36765646",
+      "title": "蓦然回首",
+      "original": "",
+      "year": 2024,
+      "rating": 8.1,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "动画"
+      ],
+      "people": [
+        "押山清高",
+        "河合优实",
+        "吉田美月喜"
+      ],
+      "source": "https://movie.douban.com/subject/36765646/",
+      "hasTorrent": false
+    },
+    {
       "id": "35579911",
       "title": "挑战",
       "original": "",
@@ -1794,6 +2324,26 @@
         "克里斯托弗·邓汉"
       ],
       "source": "https://movie.douban.com/subject/35736202/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35973112",
+      "title": "我们最后一次做孩子",
+      "original": "L'Ultima Volta Che Siamo Stati Bambini",
+      "year": 2023,
+      "rating": 8.1,
+      "region": "意大利",
+      "genres": [
+        "剧情",
+        "儿童",
+        "喜剧"
+      ],
+      "people": [
+        "克劳迪奥·比西奥",
+        "阿莱西奥·迪·多梅尼卡尼奥",
+        "Vincenzo Sebastiani"
+      ],
+      "source": "https://movie.douban.com/subject/35973112/",
       "hasTorrent": false
     },
     {
@@ -1858,6 +2408,24 @@
         "约翰尼斯·艾麦亚"
       ],
       "source": "https://movie.douban.com/subject/35769174/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35797506",
+      "title": "鱼之子",
+      "original": "",
+      "year": 2022,
+      "rating": 8.1,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "冲田修一",
+        "能年玲奈",
+        "柳乐优弥"
+      ],
+      "source": "https://movie.douban.com/subject/35797506/",
       "hasTorrent": false
     },
     {
@@ -2035,6 +2603,45 @@
       "hasTorrent": false
     },
     {
+      "id": "38532820",
+      "title": "死神 千年血战篇",
+      "original": "-祸进谭- BLEACH 千年血戦篇 -禍進譚-",
+      "year": 2026,
+      "rating": 8.0,
+      "region": "日本",
+      "genres": [
+        "动作",
+        "动画",
+        "奇幻"
+      ],
+      "people": [
+        "田口智久",
+        "速水奖",
+        "伊藤健太郎"
+      ],
+      "source": "https://movie.douban.com/subject/38532820/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36575404",
+      "title": "沧海琴声",
+      "original": "The Violinist",
+      "year": 2026,
+      "rating": 8.0,
+      "region": "新加坡",
+      "genres": [
+        "动画"
+      ],
+      "people": [
+        "韩蕴光",
+        "劳尔·加西亚",
+        "符芳榕",
+        "孙政"
+      ],
+      "source": "https://movie.douban.com/subject/36575404/",
+      "hasTorrent": false
+    },
+    {
       "id": "36176155",
       "title": "一战再战",
       "original": "One Battle After Another",
@@ -2108,6 +2715,43 @@
         "Lotta Herzog"
       ],
       "source": "https://movie.douban.com/subject/38615701/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36894170",
+      "title": "初吻",
+      "original": "",
+      "year": 2025,
+      "rating": 8.0,
+      "region": "日本",
+      "genres": [
+        "爱情",
+        "奇幻"
+      ],
+      "people": [
+        "冢原亚由子",
+        "松隆子",
+        "松村北斗"
+      ],
+      "source": "https://movie.douban.com/subject/36894170/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37213104",
+      "title": "东京出租车",
+      "original": "TOKYOタクシー",
+      "year": 2025,
+      "rating": 8.0,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "山田洋次",
+        "倍赏千惠子",
+        "木村拓哉"
+      ],
+      "source": "https://movie.douban.com/subject/37213104/",
       "hasTorrent": false
     },
     {
@@ -2189,6 +2833,25 @@
       "hasTorrent": false
     },
     {
+      "id": "36613599",
+      "title": "辣妹刺客",
+      "original": "",
+      "year": 2024,
+      "rating": 8.0,
+      "region": "日本",
+      "genres": [
+        "喜剧",
+        "动作"
+      ],
+      "people": [
+        "阪元裕吾",
+        "高石明里",
+        "伊泽彩织"
+      ],
+      "source": "https://movie.douban.com/subject/36613599/",
+      "hasTorrent": false
+    },
+    {
       "id": "4058939",
       "title": "芭比",
       "original": "Barbie",
@@ -2227,6 +2890,46 @@
         "尼基塔·叶甫列莫夫"
       ],
       "source": "https://movie.douban.com/subject/26087471/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35907236",
+      "title": "美丽的他 电影版 劇場版 美",
+      "original": "しい彼〜eternal〜",
+      "year": 2023,
+      "rating": 8.0,
+      "region": "日本",
+      "genres": [
+        "爱情",
+        "同性"
+      ],
+      "people": [
+        "酒井麻衣",
+        "萩原利久",
+        "八木勇征"
+      ],
+      "source": "https://movie.douban.com/subject/35907236/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35432330",
+      "title": "琳达想吃鸡肉",
+      "original": "！ Linda veut du poulet !",
+      "year": 2023,
+      "rating": 8.0,
+      "region": "法国",
+      "genres": [
+        "喜剧",
+        "动画",
+        "家庭"
+      ],
+      "people": [
+        "塞巴斯蒂安·劳德巴克",
+        "奇娅拉·马尔塔",
+        "梅利妮·勒克莱尔",
+        "克洛蒂尔德·埃斯姆"
+      ],
+      "source": "https://movie.douban.com/subject/35432330/",
       "hasTorrent": false
     },
     {
@@ -2289,6 +2992,43 @@
       "hasTorrent": false
     },
     {
+      "id": "35316486",
+      "title": "萍水相腐檐廊下",
+      "original": "",
+      "year": 2022,
+      "rating": 8.0,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "people": [
+        "狩山俊辅",
+        "芦田爱菜",
+        "宫本信子"
+      ],
+      "source": "https://movie.douban.com/subject/35316486/",
+      "hasTorrent": false
+    },
+    {
+      "id": "34953755",
+      "title": "关于我家的一切",
+      "original": "Interdit aux chiens et aux italiens",
+      "year": 2022,
+      "rating": 8.0,
+      "region": "法国",
+      "genres": [
+        "动画"
+      ],
+      "people": [
+        "阿兰·乌盖托",
+        "阿丽亚娜·阿斯卡里德",
+        "阿兰·乌盖托"
+      ],
+      "source": "https://movie.douban.com/subject/34953755/",
+      "hasTorrent": false
+    },
+    {
       "id": "34982759",
       "title": "玫瑰岛的不可思议的历史",
       "original": "L'incredibile storia dell'Isola delle Rose",
@@ -2342,6 +3082,62 @@
       "hasTorrent": false
     },
     {
+      "id": "37269723",
+      "title": "蓦然回首",
+      "original": "",
+      "year": 2026,
+      "rating": 7.9,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "是枝裕和",
+        "出口夏希",
+        "莳田彩珠"
+      ],
+      "source": "https://movie.douban.com/subject/37269723/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36117593",
+      "title": "机动战士高达 闪光的哈萨维 喀耳刻的魔女 機動戦士",
+      "original": "",
+      "year": 2026,
+      "rating": 7.9,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "战争",
+        "科幻",
+        "动画"
+      ],
+      "people": [
+        "村濑修功",
+        "小野贤章",
+        "上田丽奈"
+      ],
+      "source": "https://movie.douban.com/subject/36117593/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36085488",
+      "title": "2026年米兰·科尔蒂纳丹佩佐冬季奥运会开幕式 Milan Nadampezo 2026：XXV Winter Olympic Opening Ceremony",
+      "original": "2026年米兰·科尔蒂纳丹佩佐冬季奥运会开幕式 Milan Nadampezo 2026：XXV Winter Olympic Opening Ceremony",
+      "year": 2026,
+      "rating": 7.9,
+      "region": "意大利",
+      "genres": [
+        "运动"
+      ],
+      "people": [
+        "徐梦桃",
+        "林孝埈"
+      ],
+      "source": "https://movie.douban.com/subject/36085488/",
+      "hasTorrent": false
+    },
+    {
       "id": "37234857",
       "title": "无界之环",
       "original": "Straight Circle",
@@ -2376,6 +3172,45 @@
         "拉斯·艾丁格"
       ],
       "source": "https://movie.douban.com/subject/37203218/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36907263",
+      "title": "百米",
+      "original": "",
+      "year": 2025,
+      "rating": 7.9,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "动画",
+        "运动"
+      ],
+      "people": [
+        "岩井泽健治",
+        "松坂桃李",
+        "染谷将太"
+      ],
+      "source": "https://movie.douban.com/subject/36907263/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36245712",
+      "title": "三级警戒",
+      "original": "Code 3",
+      "year": 2025,
+      "rating": 7.9,
+      "region": "美国",
+      "genres": [
+        "喜剧",
+        "动作"
+      ],
+      "people": [
+        "克里斯托弗·莱昂内",
+        "雷恩·威尔森",
+        "里尔·莱尔·哈瓦瑞"
+      ],
+      "source": "https://movie.douban.com/subject/36245712/",
       "hasTorrent": false
     },
     {
@@ -2460,6 +3295,42 @@
       "hasTorrent": false
     },
     {
+      "id": "36959346",
+      "title": "孤独的美食家 剧场版 劇映画 孤独",
+      "original": "",
+      "year": 2024,
+      "rating": 7.9,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "松重丰",
+        "松重丰",
+        "内田有纪"
+      ],
+      "source": "https://movie.douban.com/subject/36959346/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36948465",
+      "title": "互帮互助",
+      "original": "",
+      "year": 2024,
+      "rating": 7.9,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "草野翔吾",
+        "黑木华",
+        "中村苍"
+      ],
+      "source": "https://movie.douban.com/subject/36948465/",
+      "hasTorrent": false
+    },
+    {
       "id": "34795100",
       "title": "网络谜踪",
       "original": "2 Missing",
@@ -2521,6 +3392,25 @@
       "hasTorrent": false
     },
     {
+      "id": "36171564",
+      "title": "你在光影阑珊处",
+      "original": "Nuovo Olimpo",
+      "year": 2023,
+      "rating": 7.9,
+      "region": "意大利",
+      "genres": [
+        "爱情",
+        "同性"
+      ],
+      "people": [
+        "弗森·欧兹派特",
+        "路易莎·拉涅瑞",
+        "葛丽泰·斯卡拉诺"
+      ],
+      "source": "https://movie.douban.com/subject/36171564/",
+      "hasTorrent": false
+    },
+    {
       "id": "35284237",
       "title": "银河护卫队",
       "original": "：假日特辑 The Guardians of the Galaxy Holiday Special",
@@ -2558,6 +3448,44 @@
         "布莱丹·格里森"
       ],
       "source": "https://movie.douban.com/subject/34969348/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35727254",
+      "title": "惠子",
+      "original": "",
+      "year": 2022,
+      "rating": 7.9,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "运动"
+      ],
+      "people": [
+        "三宅唱",
+        "岸井雪乃",
+        "三浦友和"
+      ],
+      "source": "https://movie.douban.com/subject/35727254/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36025410",
+      "title": "水与茴香",
+      "original": "Acqua e anice",
+      "year": 2022,
+      "rating": 7.9,
+      "region": "意大利",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "people": [
+        "科拉多·切隆",
+        "斯特法尼娅·桑德雷莉",
+        "西尔维娅·达米科"
+      ],
+      "source": "https://movie.douban.com/subject/36025410/",
       "hasTorrent": false
     },
     {
@@ -2820,6 +3748,24 @@
       "hasTorrent": false
     },
     {
+      "id": "37233382",
+      "title": "三声再见",
+      "original": "Tre Ciotole",
+      "year": 2025,
+      "rating": 7.8,
+      "region": "意大利",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "伊莎贝尔·科赛特",
+        "阿尔芭·罗尔瓦赫尔",
+        "埃利奥·杰曼诺"
+      ],
+      "source": "https://movie.douban.com/subject/37233382/",
+      "hasTorrent": false
+    },
+    {
       "id": "36399569",
       "title": "查克的一生",
       "original": "The Life of Chuck",
@@ -2876,6 +3822,24 @@
         "彼得·凯"
       ],
       "source": "https://movie.douban.com/subject/35936983/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36135198",
+      "title": "黎明的一切 夜明",
+      "original": "",
+      "year": 2024,
+      "rating": 7.8,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "三宅唱",
+        "松村北斗",
+        "上白石萌音"
+      ],
+      "source": "https://movie.douban.com/subject/36135198/",
       "hasTorrent": false
     },
     {
@@ -2980,6 +3944,43 @@
       "hasTorrent": false
     },
     {
+      "id": "35791966",
+      "title": "千寻小姐",
+      "original": "",
+      "year": 2023,
+      "rating": 7.8,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "今泉力哉",
+        "有村架纯",
+        "丰岛花"
+      ],
+      "source": "https://movie.douban.com/subject/35791966/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35981848",
+      "title": "谢谢大家",
+      "original": "Grazie ragazzi",
+      "year": 2023,
+      "rating": 7.8,
+      "region": "意大利",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "people": [
+        "瑞卡多·米拉尼",
+        "安东尼奥·阿尔巴内斯",
+        "Alessia Amendola"
+      ],
+      "source": "https://movie.douban.com/subject/35981848/",
+      "hasTorrent": false
+    },
+    {
       "id": "4811774",
       "title": "阿凡达",
       "original": "：水之道 Avatar: The Way of Water",
@@ -3036,6 +4037,25 @@
         "郑雨盛"
       ],
       "source": "https://movie.douban.com/subject/35160926/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35772573",
+      "title": "今夜",
+      "original": "",
+      "year": 2022,
+      "rating": 7.8,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "people": [
+        "三木孝浩",
+        "道枝骏佑",
+        "福本莉子"
+      ],
+      "source": "https://movie.douban.com/subject/35772573/",
       "hasTorrent": false
     },
     {
@@ -3118,6 +4138,25 @@
         "西蒙·拉塞尔·比尔"
       ],
       "source": "https://movie.douban.com/subject/35524329/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36885904",
+      "title": "我演洛奇",
+      "original": "I Play Rocky",
+      "year": 2026,
+      "rating": 7.7,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "传记"
+      ],
+      "people": [
+        "彼得·法雷里",
+        "安东尼·伊波利托",
+        "安娜索菲亚·罗伯"
+      ],
+      "source": "https://movie.douban.com/subject/36885904/",
       "hasTorrent": false
     },
     {
@@ -3210,6 +4249,24 @@
       "hasTorrent": false
     },
     {
+      "id": "36766190",
+      "title": "国宝",
+      "original": "",
+      "year": 2025,
+      "rating": 7.7,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "李相日",
+        "吉泽亮",
+        "横滨流星"
+      ],
+      "source": "https://movie.douban.com/subject/36766190/",
+      "hasTorrent": false
+    },
+    {
       "id": "36413483",
       "title": "盐之路",
       "original": "The Salt Path",
@@ -3263,6 +4320,24 @@
         "乔尔·利万"
       ],
       "source": "https://movie.douban.com/subject/37041472/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37037753",
+      "title": "在长椅上 剧场版",
+      "original": "",
+      "year": 2024,
+      "rating": 7.7,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "奥山由之",
+        "广濑铃",
+        "仲野太贺"
+      ],
+      "source": "https://movie.douban.com/subject/37037753/",
       "hasTorrent": false
     },
     {
@@ -3397,6 +4472,65 @@
       "hasTorrent": false
     },
     {
+      "id": "35863319",
+      "title": "去唱卡拉",
+      "original": "OK吧！ カラオケ行こ!",
+      "year": 2023,
+      "rating": 7.7,
+      "region": "日本",
+      "genres": [
+        "喜剧",
+        "音乐"
+      ],
+      "people": [
+        "山下敦弘",
+        "绫野刚",
+        "斋藤润"
+      ],
+      "source": "https://movie.douban.com/subject/35863319/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35448539",
+      "title": "奇美拉",
+      "original": "La Chimera",
+      "year": 2023,
+      "rating": 7.7,
+      "region": "意大利",
+      "genres": [
+        "喜剧",
+        "爱情",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "阿莉切·罗尔瓦赫尔",
+        "乔什·奥康纳",
+        "卡罗尔·杜阿尔特"
+      ],
+      "source": "https://movie.douban.com/subject/35448539/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36178164",
+      "title": "爱是一场烟火",
+      "original": "Stranizza d’amuri",
+      "year": 2023,
+      "rating": 7.7,
+      "region": "意大利",
+      "genres": [
+        "剧情",
+        "同性"
+      ],
+      "people": [
+        "贝佩·费奥雷罗",
+        "Simone Raffaele Cordiano",
+        "安东尼奥·德马提奥"
+      ],
+      "source": "https://movie.douban.com/subject/36178164/",
+      "hasTorrent": false
+    },
+    {
       "id": "35801819",
       "title": "珀尔",
       "original": "Pearl",
@@ -3476,6 +4610,24 @@
       "hasTorrent": false
     },
     {
+      "id": "35418659",
+      "title": "姐妹",
+      "original": "Māsas",
+      "year": 2022,
+      "rating": 7.7,
+      "region": "拉脱维亚",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "琳达·奥尔特",
+        "艾玛·斯基曼特",
+        "格尔达·阿尔耶纳"
+      ],
+      "source": "https://movie.douban.com/subject/35418659/",
+      "hasTorrent": false
+    },
+    {
       "id": "37487816",
       "title": "故土",
       "original": "Fatherland",
@@ -3528,6 +4680,45 @@
         "郑秀文"
       ],
       "source": "https://movie.douban.com/subject/37375594/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37482099",
+      "title": "银魂剧场版",
+      "original": "",
+      "year": 2026,
+      "rating": 7.6,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "动作",
+        "动画"
+      ],
+      "people": [
+        "安藤尚也",
+        "杉田智和",
+        "阪口大助"
+      ],
+      "source": "https://movie.douban.com/subject/37482099/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36778280",
+      "title": "夏日红炎",
+      "original": "Les Roches Rouges",
+      "year": 2026,
+      "rating": 7.6,
+      "region": "葡萄牙",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "布鲁诺·杜蒙",
+        "Kaylon Lancel",
+        "Kelsie Verdeilles"
+      ],
+      "source": "https://movie.douban.com/subject/36778280/",
       "hasTorrent": false
     },
     {
@@ -3642,6 +4833,24 @@
       "hasTorrent": false
     },
     {
+      "id": "37134889",
+      "title": "人偶之家",
+      "original": "",
+      "year": 2025,
+      "rating": 7.6,
+      "region": "日本",
+      "genres": [
+        "恐怖"
+      ],
+      "people": [
+        "矢口史靖",
+        "长泽雅美",
+        "濑户康史"
+      ],
+      "source": "https://movie.douban.com/subject/37134889/",
+      "hasTorrent": false
+    },
+    {
       "id": "35882838",
       "title": "某种物质",
       "original": "The Substance",
@@ -3713,6 +4922,82 @@
         "卢镇业"
       ],
       "source": "https://movie.douban.com/subject/35211944/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36901661",
+      "title": "那个人消失了",
+      "original": "",
+      "year": 2024,
+      "rating": 7.6,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "悬疑"
+      ],
+      "people": [
+        "水野格",
+        "高桥文哉",
+        "田中圭"
+      ],
+      "source": "https://movie.douban.com/subject/36901661/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36593404",
+      "title": "入侵者们的晚餐 侵入者",
+      "original": "",
+      "year": 2024,
+      "rating": 7.6,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "悬疑"
+      ],
+      "people": [
+        "水野格",
+        "菊地凛子",
+        "平岩纸"
+      ],
+      "source": "https://movie.douban.com/subject/36593404/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37040125",
+      "title": "敌 敵",
+      "original": "",
+      "year": 2024,
+      "rating": 7.6,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "吉田大八",
+        "长塚京三",
+        "泷内公美"
+      ],
+      "source": "https://movie.douban.com/subject/37040125/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36578173",
+      "title": "童心列车",
+      "original": "Il Treno dei Bambini",
+      "year": 2024,
+      "rating": 7.6,
+      "region": "意大利",
+      "genres": [
+        "剧情",
+        "历史"
+      ],
+      "people": [
+        "克里斯蒂娜·科门奇尼",
+        "克里斯蒂安·切尔沃内",
+        "芭芭拉·朗奇"
+      ],
+      "source": "https://movie.douban.com/subject/36578173/",
       "hasTorrent": false
     },
     {
@@ -3928,6 +5213,44 @@
         "玛丽娜·贝拉蒂"
       ],
       "source": "https://movie.douban.com/subject/36226179/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36381756",
+      "title": "北极百货店的接待员 北極百貨店",
+      "original": "",
+      "year": 2023,
+      "rating": 7.6,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "动画"
+      ],
+      "people": [
+        "板津匡览",
+        "川井田夏海",
+        "大冢刚央"
+      ],
+      "source": "https://movie.douban.com/subject/36381756/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36107720",
+      "title": "青春猪头少年不会梦到娇怜外出妹 青春",
+      "original": "",
+      "year": 2023,
+      "rating": 7.6,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "动画"
+      ],
+      "people": [
+        "增井壮一",
+        "石川界人",
+        "濑户麻沙美"
+      ],
+      "source": "https://movie.douban.com/subject/36107720/",
       "hasTorrent": false
     },
     {
@@ -4237,6 +5560,97 @@
       "hasTorrent": false
     },
     {
+      "id": "36689647",
+      "title": "遇见世界",
+      "original": "",
+      "year": 2025,
+      "rating": 7.5,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "松居大悟",
+        "杉咲花",
+        "南琴奈"
+      ],
+      "source": "https://movie.douban.com/subject/36689647/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37069578",
+      "title": "万事顺利 万事快調",
+      "original": "",
+      "year": 2025,
+      "rating": 7.5,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "儿山隆",
+        "南沙良",
+        "出口夏希"
+      ],
+      "source": "https://movie.douban.com/subject/37069578/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37045926",
+      "title": "睡觉的笨蛋",
+      "original": "",
+      "year": 2025,
+      "rating": 7.5,
+      "region": "日本",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "阪元裕吾",
+        "久保史绪里",
+        "平祐奈"
+      ],
+      "source": "https://movie.douban.com/subject/37045926/",
+      "hasTorrent": false
+    },
+    {
+      "id": "34930810",
+      "title": "平场之月 平場",
+      "original": "",
+      "year": 2025,
+      "rating": 7.5,
+      "region": "日本",
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "people": [
+        "土井裕泰",
+        "堺雅人",
+        "井川遥"
+      ],
+      "source": "https://movie.douban.com/subject/34930810/",
+      "hasTorrent": false
+    },
+    {
+      "id": "37143216",
+      "title": "恩典",
+      "original": "La grazia",
+      "year": 2025,
+      "rating": 7.5,
+      "region": "意大利",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "保罗·索伦蒂诺",
+        "托尼·塞尔维洛",
+        "安娜·费泽蒂"
+      ],
+      "source": "https://movie.douban.com/subject/37143216/",
+      "hasTorrent": false
+    },
+    {
       "id": "36890035",
       "title": "在溪边",
       "original": "",
@@ -4363,6 +5777,80 @@
         "克拉拉·库里"
       ],
       "source": "https://movie.douban.com/subject/36473150/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35965772",
+      "title": "想象之光",
+      "original": "All We Imagine as Light",
+      "year": 2024,
+      "rating": 7.5,
+      "region": "法国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "帕亚尔·卡帕迪亚",
+        "卡尼·库斯鲁蒂",
+        "迪维亚·普拉巴"
+      ],
+      "source": "https://movie.douban.com/subject/35965772/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36440120",
+      "title": "贝林格",
+      "original": "：宏图大志 La grande ambizione",
+      "year": 2024,
+      "rating": 7.5,
+      "region": "意大利",
+      "genres": [
+        "剧情",
+        "传记",
+        "历史"
+      ],
+      "people": [
+        "安德烈·赛格亚",
+        "埃利奥·杰曼诺",
+        "斯特凡诺·阿伯蒂"
+      ],
+      "source": "https://movie.douban.com/subject/36440120/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36395349",
+      "title": "在德黑兰读洛丽塔",
+      "original": "Reading Lolita in Tehran",
+      "year": 2024,
+      "rating": 7.5,
+      "region": "伊朗",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "伊安·瑞克利斯",
+        "格什菲·法拉哈尼",
+        "扎拉·阿米尔·阿布拉希米"
+      ],
+      "source": "https://movie.douban.com/subject/36395349/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36442498",
+      "title": "不受欢迎的人",
+      "original": "Persona Non Grata",
+      "year": 2024,
+      "rating": 7.5,
+      "region": "奥地利",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "安东宁·斯沃博达",
+        "杰尔蒂·德拉斯尔",
+        "安娜·贝恩"
+      ],
+      "source": "https://movie.douban.com/subject/36442498/",
       "hasTorrent": false
     },
     {
@@ -4498,6 +5986,26 @@
         "塞西利奥·安德尔森"
       ],
       "source": "https://movie.douban.com/subject/36413489/",
+      "hasTorrent": false
+    },
+    {
+      "id": "26925611",
+      "title": "你想活出怎样的人生 君",
+      "original": "",
+      "year": 2023,
+      "rating": 7.5,
+      "region": "日本",
+      "genres": [
+        "动画",
+        "奇幻",
+        "冒险"
+      ],
+      "people": [
+        "宫崎骏",
+        "山时聪真",
+        "菅田将晖"
+      ],
+      "source": "https://movie.douban.com/subject/26925611/",
       "hasTorrent": false
     },
     {
@@ -4689,6 +6197,26 @@
         "Ezequiel Pierri"
       ],
       "source": "https://movie.douban.com/subject/36021614/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35700386",
+      "title": "爱的千丝万缕",
+      "original": "Il filo invisibile",
+      "year": 2022,
+      "rating": 7.5,
+      "region": "意大利",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "同性"
+      ],
+      "people": [
+        "马克·普西奥尼",
+        "菲利波·蒂米",
+        "弗兰切斯科·夏纳"
+      ],
+      "source": "https://movie.douban.com/subject/35700386/",
       "hasTorrent": false
     },
     {
@@ -6243,6 +7771,27 @@
         "朴奎泰"
       ],
       "source": "https://movie.douban.com/subject/37249352/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36011202",
+      "title": "复仇者联盟",
+      "original": "5 Avengers: Doomsday",
+      "year": 2026,
+      "rating": 6.0,
+      "region": "美国",
+      "genres": [
+        "动作",
+        "科幻",
+        "冒险"
+      ],
+      "people": [
+        "安东尼·罗素",
+        "乔·罗素",
+        "小罗伯特·唐尼",
+        "克里斯·埃文斯"
+      ],
+      "source": "https://movie.douban.com/subject/36011202/",
       "hasTorrent": false
     },
     {
