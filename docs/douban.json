@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T06:41:11+00:00",
-  "count": 484,
+  "updated_at": "2026-12-20T06:46:44+00:00",
+  "count": 498,
   "movies": [
     {
       "id": "36787730",
@@ -389,6 +389,24 @@
       ],
       "people": [],
       "source": "https://movie.douban.com/subject/37647517/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36347915",
+      "title": "好人赫德",
+      "original": "National Theatre Live: Good",
+      "year": 2023,
+      "rating": 8.9,
+      "region": "英国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "多米尼克·库克",
+        "大卫·田纳特",
+        "艾略特·利维"
+      ],
+      "source": "https://movie.douban.com/subject/36347915/",
       "hasTorrent": false
     },
     {
@@ -1583,6 +1601,24 @@
       "hasTorrent": false
     },
     {
+      "id": "36909720",
+      "title": "一间自己的浴室",
+      "original": "Un Bany Propi",
+      "year": 2024,
+      "rating": 8.3,
+      "region": "西班牙",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "露西娅·卡萨尔·罗德里格斯",
+        "努丽雅·冈萨雷斯",
+        "卡莱斯·桑贾伊梅"
+      ],
+      "source": "https://movie.douban.com/subject/36909720/",
+      "hasTorrent": false
+    },
+    {
       "id": "26258779",
       "title": "银河护卫队",
       "original": "3 Guardians of the Galaxy Vol. 3",
@@ -2288,6 +2324,25 @@
         "吉田美月喜"
       ],
       "source": "https://movie.douban.com/subject/36765646/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36129710",
+      "title": "宇航员恋人",
+      "original": "Los amantes astronautas",
+      "year": 2024,
+      "rating": 8.1,
+      "region": "阿根廷",
+      "genres": [
+        "喜剧",
+        "同性"
+      ],
+      "people": [
+        "马可·伯格",
+        "爱林·萨拉斯",
+        "哈维尔·奥兰"
+      ],
+      "source": "https://movie.douban.com/subject/36129710/",
       "hasTorrent": false
     },
     {
@@ -3843,6 +3898,24 @@
       "hasTorrent": false
     },
     {
+      "id": "36687720",
+      "title": "隔壁房间",
+      "original": "The Room Next Door",
+      "year": 2024,
+      "rating": 7.8,
+      "region": "西班牙",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "佩德罗·阿莫多瓦",
+        "蒂尔达·斯文顿",
+        "朱丽安·摩尔"
+      ],
+      "source": "https://movie.douban.com/subject/36687720/",
+      "hasTorrent": false
+    },
+    {
       "id": "27199894",
       "title": "超级马力欧兄弟大电影",
       "original": "The Super Mario Bros. Movie",
@@ -4722,6 +4795,26 @@
       "hasTorrent": false
     },
     {
+      "id": "36907232",
+      "title": "首演",
+      "original": "The Debut",
+      "year": 2026,
+      "rating": 7.6,
+      "region": "美国",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "歌舞"
+      ],
+      "people": [
+        "杰西·艾森伯格",
+        "朱丽安·摩尔",
+        "保罗·吉亚玛提"
+      ],
+      "source": "https://movie.douban.com/subject/36907232/",
+      "hasTorrent": false
+    },
+    {
       "id": "37450627",
       "title": "痴迷",
       "original": "Obsession",
@@ -5001,6 +5094,25 @@
       "hasTorrent": false
     },
     {
+      "id": "36271304",
+      "title": "企鹅与渔夫",
+      "original": "My Penguin Friend",
+      "year": 2024,
+      "rating": 7.6,
+      "region": "巴西",
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "people": [
+        "大卫·舒尔曼",
+        "让·雷诺",
+        "阿德里安娜·巴拉萨"
+      ],
+      "source": "https://movie.douban.com/subject/36271304/",
+      "hasTorrent": false
+    },
+    {
       "id": "30433455",
       "title": "碟中谍",
       "original": "7：致命清算 Mission: Impossible – Dead Reckoning Part One",
@@ -5254,6 +5366,63 @@
       "hasTorrent": false
     },
     {
+      "id": "35681146",
+      "title": "中国女孩",
+      "original": "Chinas",
+      "year": 2023,
+      "rating": 7.6,
+      "region": "西班牙",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "阿兰查·艾奇瓦莉亚",
+        "杨诗曼",
+        "叶心怡"
+      ],
+      "source": "https://movie.douban.com/subject/35681146/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36043343",
+      "title": "女孩们都很好",
+      "original": "Las chicas están bien",
+      "year": 2023,
+      "rating": 7.6,
+      "region": "西班牙",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "伊萨索·阿拉纳",
+        "巴巴拉·莱涅",
+        "伊琳娜·埃斯柯拉"
+      ],
+      "source": "https://movie.douban.com/subject/36043343/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35693512",
+      "title": "绝境盟约",
+      "original": "La sociedad de la nieve",
+      "year": 2023,
+      "rating": 7.6,
+      "region": "西班牙",
+      "genres": [
+        "剧情",
+        "历史",
+        "惊悚",
+        "冒险"
+      ],
+      "people": [
+        "J·A·巴亚纳",
+        "恩佐·沃格里西奇",
+        "奥古斯汀·帕德拉"
+      ],
+      "source": "https://movie.douban.com/subject/35693512/",
+      "hasTorrent": false
+    },
+    {
       "id": "35230876",
       "title": "沼泽深处的女孩",
       "original": "Where the Crawdads Sing",
@@ -5310,6 +5479,30 @@
         "孙锡求"
       ],
       "source": "https://movie.douban.com/subject/30267287/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35109889",
+      "title": "独角兽战争",
+      "original": "Unicorn Wars",
+      "year": 2022,
+      "rating": 7.6,
+      "region": "西班牙",
+      "genres": [
+        "剧情",
+        "喜剧",
+        "动作",
+        "战争",
+        "动画",
+        "奇幻",
+        "恐怖"
+      ],
+      "people": [
+        "阿尔贝托·巴斯克斯",
+        "乔恩·戈里",
+        "乔恩·因索斯蒂"
+      ],
+      "source": "https://movie.douban.com/subject/35109889/",
       "hasTorrent": false
     },
     {
@@ -5408,6 +5601,28 @@
         "斯派克·费恩"
       ],
       "source": "https://movie.douban.com/subject/36912404/",
+      "hasTorrent": false
+    },
+    {
+      "id": "35807331",
+      "title": "雷·古恩",
+      "original": "：黑暗星城 Ray Gunn",
+      "year": 2026,
+      "rating": 7.5,
+      "region": "美国",
+      "genres": [
+        "喜剧",
+        "科幻",
+        "犯罪",
+        "动画",
+        "冒险"
+      ],
+      "people": [
+        "布拉德·伯德",
+        "山姆·洛克威尔",
+        "斯嘉丽·约翰逊"
+      ],
+      "source": "https://movie.douban.com/subject/35807331/",
       "hasTorrent": false
     },
     {
@@ -5651,6 +5866,24 @@
       "hasTorrent": false
     },
     {
+      "id": "36809707",
+      "title": "对不起",
+      "original": "，宝贝 Sorry, Baby",
+      "year": 2025,
+      "rating": 7.5,
+      "region": "美国",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "伊娃·维克托",
+        "伊娃·维克托",
+        "娜奥米·阿基"
+      ],
+      "source": "https://movie.douban.com/subject/36809707/",
+      "hasTorrent": false
+    },
+    {
       "id": "36890035",
       "title": "在溪边",
       "original": "",
@@ -5851,6 +6084,25 @@
         "安娜·贝恩"
       ],
       "source": "https://movie.douban.com/subject/36442498/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36414704",
+      "title": "47路巴士 El 47",
+      "original": "47路巴士 El 47",
+      "year": 2024,
+      "rating": 7.5,
+      "region": "西班牙",
+      "genres": [
+        "剧情",
+        "传记"
+      ],
+      "people": [
+        "马塞尔·巴雷纳",
+        "爱德华·费尔南德斯",
+        "克拉拉·塞古拉"
+      ],
+      "source": "https://movie.douban.com/subject/36414704/",
       "hasTorrent": false
     },
     {
@@ -6217,6 +6469,25 @@
         "弗兰切斯科·夏纳"
       ],
       "source": "https://movie.douban.com/subject/35700386/",
+      "hasTorrent": false
+    },
+    {
+      "id": "36125819",
+      "title": "入境时分",
+      "original": "Upon Entry",
+      "year": 2022,
+      "rating": 7.5,
+      "region": "西班牙",
+      "genres": [
+        "剧情"
+      ],
+      "people": [
+        "亚历杭德罗·罗哈斯",
+        "胡安·塞巴斯蒂安·巴斯克斯",
+        "阿尔维托·阿曼",
+        "布鲁娜·库希"
+      ],
+      "source": "https://movie.douban.com/subject/36125819/",
       "hasTorrent": false
     },
     {

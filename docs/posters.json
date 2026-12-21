@@ -395,9 +395,57 @@
       "title": "Kaguya-sama: Love Is War",
       "year": 2022,
       "source": "IMDb suggestion; matched title and year"
+    },
+    "victorian psycho|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNjdmNmYwMzEtMzJmYS00MDkxLThiNGItZjA0MGJlMjU4MTNmXkEyXkFqcGc@._V1_.jpg",
+      "title": "Victorian Psycho",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "dune: part three|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_.jpg",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "i love boosters|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BODQwZDU4ZmQtOWE4Yy00ZWZmLTgzZjItNWUxOThmMzcxM2FiXkEyXkFqcGc@._V1_.jpg",
+      "title": "I Love Boosters",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "coyote vs. acme|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDg5NDFkNTctZWE2ZC00MDYzLThlYjItZTljZDY3NTcwNjA3XkEyXkFqcGc@._V1_.jpg",
+      "title": "Coyote vs. Acme",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "the sun never sets|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYmM1N2EwOGMtOTdlOC00ZGY2LTkzNDEtZjFhYWY1NTBmOTM3XkEyXkFqcGc@._V1_.jpg",
+      "title": "The Sun Never Sets",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "fatherland|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BY2M5ZmVkMWMtOTNjZS00MjM3LTg3ODYtYjJmMDJjMjU0ODU5XkEyXkFqcGc@._V1_.jpg",
+      "title": "Fatherland",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "nimrods|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOTFhZDQxMzgtZmI5Mi00ZTBjLWFiNjEtMzQ0M2RkNmMyNDUzXkEyXkFqcGc@._V1_.jpg",
+      "title": "Nimrods",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "mouse|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNzVjNzY1ZDAtZjk5NS00OTRjLTkzYjktZjk3NDMyZmRlNmNjXkEyXkFqcGc@._V1_.jpg",
+      "title": "Mouse",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
     }
   },
-  "total_candidates": 542,
-  "verified_count": 66,
+  "total_candidates": 562,
+  "verified_count": 74,
   "lookup_attempts": 10
 }

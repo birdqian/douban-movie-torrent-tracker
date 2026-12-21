@@ -1,6 +1,117 @@
 {
   "issues": [
     {
+      "issue_date": "2026-12-19",
+      "timezone": "Asia/Shanghai",
+      "editorial_status": "依 12 月 19 日推荐整理；去重并补充影片，2026-12-21 核查",
+      "films": [
+        {
+          "title": "维多利亚精神病人",
+          "original": "Victorian Psycho",
+          "genre": "英美 / 心理惊悚",
+          "director": "Zachary Wigon",
+          "cast": "Maika Monroe、Ruth Wilson、Jason Isaacs",
+          "summary": "1858 年，一名古怪的家庭教师来到偏僻庄园，庄园里接连出现令人不安的事件。",
+          "why": "哥特庄园与心理压迫感结合，含血腥暴力。",
+          "status": "美国已提供数字租售；其他地区待核实",
+          "link": "https://play.google.com/store/movies/details/Victorian_Psycho?id=OvkDLuTyhxA.P",
+          "source": "https://tv.apple.com/us/movie/victorian-psycho/umc.cmc.1qyybam3vszqyqz2y37145c76",
+          "year": 2026
+        },
+        {
+          "title": "沙丘3",
+          "original": "Dune: Part Three",
+          "genre": "美国 / 科幻、剧情",
+          "director": "Denis Villeneuve",
+          "cast": "Timothée Chalamet、Zendaya、Robert Pattinson",
+          "summary": "保罗掌权多年后，必须面对统治的后果和新的威胁。",
+          "why": "史诗视听与政治权力主题相结合，前两部的观看经历有助于理解。",
+          "status": "12 月 18 日北美院线上映；线上观看待确认",
+          "link": "https://www.dunemovie.com/ownitnow/",
+          "source": "https://www.dunemovie.com/ownitnow/",
+          "year": 2026
+        },
+        {
+          "title": "我爱扒手",
+          "original": "I Love Boosters",
+          "genre": "美国 / 犯罪、讽刺喜剧",
+          "director": "Boots Riley",
+          "cast": "Keke Palmer、Naomi Ackie、Demi Moore",
+          "summary": "一群职业扒手盯上了一位时尚界巨头，计划让局势不断升级。",
+          "why": "犯罪故事融入对时尚和消费文化的荒诞讽刺，风格并非写实动作。",
+          "status": "美国 Hulu 订阅，12 月 18 日上线；地区受限",
+          "link": "https://www.hulu.com/movie/996eba5f-663c-4d57-b434-04210c9c1860",
+          "source": "https://www.disneyplus.com/explore/articles/new-to-disney-plus",
+          "year": 2026
+        },
+        {
+          "title": "郊狼大战 ACME",
+          "original": "Coyote vs. Acme",
+          "genre": "美国 / 真人动画、喜剧",
+          "director": "Dave Green",
+          "cast": "Will Forte、John Cena、Lana Condor",
+          "summary": "屡受故障产品伤害的郊狼聘请律师，决定起诉制造商。",
+          "why": "真人与动画结合的法庭喜剧，作为轻松类型补充。",
+          "status": "美国 Paramount+ 订阅，12 月 18 日上线；地区受限",
+          "link": "https://www.paramountplus.com/movies/video/ALVE01M5FZ5WBRE3Q8J7N5S9D862EG/",
+          "source": "https://www.paramountplus.com/movies/video/ALVE01M5FZ5WBRE3Q8J7N5S9D862EG/",
+          "year": 2026
+        },
+        {
+          "title": "太阳永不落",
+          "original": "The Sun Never Sets",
+          "genre": "美国 / 爱情、剧情",
+          "director": "Joe Swanberg",
+          "cast": "Dakota Fanning、Jake Johnson、Cory Michael Smith",
+          "summary": "一段关系陷入停顿时，女子与旧情人的重逢使局面更加复杂。",
+          "why": "聚焦人物关系与情感困境，节奏和口味偏向现实主义。",
+          "status": "美国 AMC+ 上线，其他地区待核实；链接为影片资料",
+          "link": "https://www.independentfilmco.com/films/the-sun-never-sets",
+          "source": "https://whentostream.com/the-sun-never-sets-2026/",
+          "year": 2026
+        },
+        {
+          "title": "祖国",
+          "original": "Fatherland",
+          "genre": "波兰、德国 / 历史剧情",
+          "director": "Paweł Pawlikowski",
+          "cast": "Hanns Zischler、Sandra Hüller",
+          "summary": "冷战时期，托马斯·曼与女儿穿行于战后分裂的德国。",
+          "why": "《冷战》导演以家庭关系切入历史，适合愿意观看慢节奏作品时选择。",
+          "status": "尚未上线；加拿大 MUBI 页面显示 12 月 25 日，地区以平台为准",
+          "link": "https://mubi.com/en/ca/films/fatherland-2026",
+          "source": "https://mubi.com/en/ca/films/fatherland-2026",
+          "year": 2026
+        },
+        {
+          "title": "Nimrods",
+          "original": "Nimrods",
+          "genre": "美国 / 音乐、公路喜剧",
+          "director": "Lee Kirk",
+          "cast": "Mason Thames、Kylr Coffman、Ryan Foust",
+          "summary": "一支年轻乐队误信演出邀请，驱车跨越美国前往洛杉矶。",
+          "why": "Green Day 早期巡演经历启发的公路片，适合音乐与成长喜剧爱好者。",
+          "status": "美国 Peacock 订阅；其他地区待核实",
+          "link": "https://www.peacocktv.com/watch-online/movies/nimrods/feaec7e7-6277-339c-96b7-7d0974de1801",
+          "source": "https://nimrodsmovie.com/",
+          "year": 2026
+        },
+        {
+          "title": "Mouse",
+          "original": "Mouse",
+          "genre": "美国 / 成长、剧情",
+          "director": "Kelly O’Sullivan、Alex Thompson",
+          "cast": "Sophie Okonedo、Katherine Mallen Kupferer、Chloe Coleman",
+          "summary": "一名内向的高中生遭遇生活巨变后，在哀伤中建立新的联系。",
+          "why": "关注失去与成长的独立电影，电影节及影评反馈积极。",
+          "status": "已上映；数字观看状态及地区待核实，链接为影片资料",
+          "link": "https://tv.apple.com/us/movie/mouse/umc.cmc.6u3osxmlxovwtvvckuvg65iv6",
+          "source": "https://www.berlinale.de/en/2026/programme/202603480.html",
+          "year": 2026
+        }
+      ]
+    },
+    {
       "issue_date": "2026-12-12",
       "timezone": "Asia/Shanghai",
       "editorial_status": "独立查证；地区与渠道以平台为准",
