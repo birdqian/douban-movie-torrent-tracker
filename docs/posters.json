@@ -443,9 +443,15 @@
       "title": "Mouse",
       "year": 2026,
       "source": "IMDb suggestion; matched title and year"
+    },
+    "dear you|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYzc5NTM4ZjEtNjIxOC00YzE0LWFiNTAtNGUyNWNlZWEwN2Y2XkEyXkFqcGc@._V1_.jpg",
+      "title": "Dear You",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
     }
   },
-  "total_candidates": 562,
-  "verified_count": 74,
+  "total_candidates": 621,
+  "verified_count": 75,
   "lookup_attempts": 10
 }
