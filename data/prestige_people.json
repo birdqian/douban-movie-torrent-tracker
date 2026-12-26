@@ -1,6 +1,6 @@
 {
  "version": 4,
- "count": 109,
+ "count": 114,
  "people": [
   {
    "name": "巴勃罗·贝格尔",
@@ -982,6 +982,51 @@
    "film_year": 2023,
    "douban_rating": 8.6,
    "rt_score": 97
+  },
+  {
+   "name": "文牧野",
+   "via": "crew",
+   "film_zh": "欢迎来龙餐馆",
+   "film_en": "Once Upon a Time in the Middle East",
+   "film_year": 2026,
+   "douban_rating": 8.7,
+   "rt_score": 100
+  },
+  {
+   "name": "沈腾",
+   "via": "crew",
+   "film_zh": "欢迎来龙餐馆",
+   "film_en": "Once Upon a Time in the Middle East",
+   "film_year": 2026,
+   "douban_rating": 8.7,
+   "rt_score": 100
+  },
+  {
+   "name": "蒋奇明",
+   "via": "crew",
+   "film_zh": "欢迎来龙餐馆",
+   "film_en": "Once Upon a Time in the Middle East",
+   "film_year": 2026,
+   "douban_rating": 8.7,
+   "rt_score": 100
+  },
+  {
+   "name": "奥马尔·谢里夫",
+   "via": "crew",
+   "film_zh": "欢迎来龙餐馆",
+   "film_en": "Once Upon a Time in the Middle East",
+   "film_year": 2026,
+   "douban_rating": 8.7,
+   "rt_score": 100
+  },
+  {
+   "name": "李治廷",
+   "via": "crew",
+   "film_zh": "欢迎来龙餐馆",
+   "film_en": "Once Upon a Time in the Middle East",
+   "film_year": 2026,
+   "douban_rating": 8.7,
+   "rt_score": 100
   }
  ]
 }
