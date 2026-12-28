@@ -1,6 +1,117 @@
 {
   "issues": [
     {
+      "issue_date": "2026-12-26",
+      "timezone": "Asia/Shanghai",
+      "editorial_status": "根据 12 月 26 日推荐并核实片源，2026-12-28 发布",
+      "films": [
+        {
+          "title": "克里夫·布斯的进一步冒险",
+          "original": "The Further Mis-Adventures of Cliff Booth",
+          "genre": "犯罪 / 剧情",
+          "director": "David Fincher",
+          "cast": "Brad Pitt、Elizabeth Debicki",
+          "summary": "1977 年洛杉矶，克里夫为好莱坞人物处理棘手事务，卷入危险的犯罪世界。",
+          "why": "芬奇执导、塔伦蒂诺编剧，将人物塑造与犯罪故事结合。",
+          "status": "美国 Netflix 已上线；其他地区视版权而定",
+          "link": "https://www.netflix.com/title/82054606",
+          "source": "https://media.netflix.com/en/only-on-netflix/82054606",
+          "year": 2026
+        },
+        {
+          "title": "野兽之心",
+          "original": "Heart of the Beast",
+          "genre": "冒险 / 生存惊悚",
+          "director": "David Ayer",
+          "cast": "Brad Pitt、J.K. Simmons",
+          "summary": "一名前特种部队成员与军犬在阿拉斯加荒野相互依靠，寻找生路。",
+          "why": "荒野生存压力与人与犬之间的关系相结合。",
+          "status": "美国 Paramount+ 已上线；其他地区待核实",
+          "link": "https://www.paramountplus.com/movies/video/ALVE01M5FZ8JBXENYB77WHG8KT107F/",
+          "source": "https://www.paramountplus.com/sneak-peak/where-to-watch-heart-of-the-beast/",
+          "year": 2026
+        },
+        {
+          "title": "鲸落",
+          "original": "Whalefall",
+          "genre": "生存 / 惊悚",
+          "director": "Brian Duffield",
+          "cast": "Austin Abrams、Josh Brolin",
+          "summary": "潜水员意外被抹香鲸吞入，在有限的氧气中寻找生机。",
+          "why": "封闭空间与倒计时制造紧迫感，同时涉及父子关系。",
+          "status": "美国 Prime Video 提供数字租售；地区受限",
+          "link": "https://www.primevideo.com/detail/0NN3RRJYKW1B3BYWOTIJ6OI2P4",
+          "source": "https://www.20thcenturystudios.com/movies/whalefall",
+          "year": 2026
+        },
+        {
+          "title": "阿姆齐亚·金的对手",
+          "original": "The Rivals of Amziah King",
+          "genre": "犯罪 / 剧情",
+          "director": "Andrew Patterson",
+          "cast": "Matthew McConaughey、Angelina LookingGlass",
+          "summary": "俄克拉何马州的养蜂人与久别的养女重逢，生意竞争带来新的危险。",
+          "why": "乡村犯罪故事融合人物关系与地域氛围。",
+          "status": "美国 Hulu 提供订阅观看；其他地区待核实",
+          "link": "https://www.hulu.com/movie/the-rivals-of-amziah-king-30f00c7c-4ac6-4171-aa12-bb3c63e0996d",
+          "source": "https://www.hulu.com/movie/the-rivals-of-amziah-king-30f00c7c-4ac6-4171-aa12-bb3c63e0996d",
+          "year": 2025
+        },
+        {
+          "title": "柳条人",
+          "original": "Wicker",
+          "genre": "奇幻 / 剧情",
+          "director": "Alex Huston Fischer、Eleanor Wilson",
+          "cast": "Olivia Colman、Alexander Skarsgård、Peter Dinklage",
+          "summary": "一名遭村民排斥的渔妇委托工匠编织一个柳条丈夫。",
+          "why": "荒诞寓言探讨孤独、亲密关系和社会偏见。",
+          "status": "美国 Prime Video 提供数字租售；其他地区待核实",
+          "link": "https://www.primevideo.com/detail/0LT8UTSSVF9M6CH6JYI7K732P5",
+          "source": "https://wicker.movie/home",
+          "year": 2026
+        },
+        {
+          "title": "假死",
+          "original": "Just Play Dead",
+          "genre": "犯罪 / 惊悚",
+          "director": "Martin Campbell",
+          "cast": "Samuel L. Jackson、Eva Green",
+          "summary": "一名罪犯策划假死骗保，而妻子也在盘算自己的计划。",
+          "why": "犯罪骗局与人物之间的相互算计带来悬念。",
+          "status": "Disney+ 提供影片页面；具体地区以平台为准",
+          "link": "https://www.disneyplus.com/browse/entity-00b5ff48-0cb5-4148-9086-634d0f3333d8",
+          "source": "https://highlandfilmgroup.com/movies/just-play-dead",
+          "year": 2026
+        },
+        {
+          "title": "猛攻",
+          "original": "Onslaught",
+          "genre": "动作 / 恐怖",
+          "director": "Adam Wingard",
+          "cast": "Adria Arjona、Dan Stevens",
+          "summary": "失控的基因改造士兵逃出后，一名军队狙击手必须保护女儿。",
+          "why": "快节奏动作与恐怖元素结合，暴力内容较多。",
+          "status": "美国 HBO Max 上线；其他地区受限",
+          "link": "https://www.hbomax.com/movie/55844cf7-a1a7-4834-8ee8-dc3a83965e16",
+          "source": "https://a24films.com/films/onslaught",
+          "year": 2026
+        },
+        {
+          "title": "真相",
+          "original": "Verity",
+          "genre": "心理 / 悬疑",
+          "director": "Michael Showalter",
+          "cast": "Dakota Johnson、Anne Hathaway、Josh Hartnett",
+          "summary": "代笔作家接手知名小说家的工作后，发现令人不安的私人笔记。",
+          "why": "围绕真假难辨的叙述展开心理悬念，适合想看人物谜团时选择。",
+          "status": "美国 Prime Video 提供订阅及租售；其他地区待核实",
+          "link": "https://www.primevideo.com/region/na/detail/0M1QP2ZSCW1HZOHASFENK2P9ZM",
+          "source": "https://www.primevideo.com/region/na/detail/0M1QP2ZSCW1HZOHASFENK2P9ZM",
+          "year": 2026
+        }
+      ]
+    },
+    {
       "issue_date": "2026-12-19",
       "timezone": "Asia/Shanghai",
       "editorial_status": "依 12 月 19 日推荐整理；去重并补充影片，2026-12-21 核查",
