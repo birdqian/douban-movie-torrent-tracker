@@ -449,9 +449,57 @@
       "title": "Dear You",
       "year": 2026,
       "source": "IMDb suggestion; matched title and year"
+    },
+    "the further mis-adventures of cliff booth|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_.jpg",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "heart of the beast|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BMDVlMTRhMjgtMjdmZi00NjJhLWExMmYtODExNWJkZGZjNjdhXkEyXkFqcGc@._V1_.jpg",
+      "title": "Heart of the Beast",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "whalefall|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BN2FjZmNjYzctNDEzNC00YTNmLWFmOTItMjAyMDUxNWY1NmFkXkEyXkFqcGc@._V1_.jpg",
+      "title": "Whalefall",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "the rivals of amziah king|2025": {
+      "url": "https://m.media-amazon.com/images/M/MV5BOGVkMTY3OTMtMjEwOC00MGVmLTlmNmItZmZhNDNhYTEzOTQ0XkEyXkFqcGc@._V1_.jpg",
+      "title": "The Rivals of Amziah King",
+      "year": 2025,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "wicker|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BODliMTEzMTUtOGFlZS00NTgxLThjODEtMzcwNTE1OWE5Mzg2XkEyXkFqcGc@._V1_.jpg",
+      "title": "Wicker",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "just play dead|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZDQ4MWYzZjEtM2RkNy00ZWFjLTkzOWMtN2I4MWM3YjBmMTg0XkEyXkFqcGc@._V1_.jpg",
+      "title": "Just Play Dead",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "onslaught|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYTNkNGZjOWItNTQ1Yy00ZGE4LWFhOTUtNmQyNDk1OTNkMTljXkEyXkFqcGc@._V1_.jpg",
+      "title": "Onslaught",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
+    },
+    "verity|2026": {
+      "url": "https://m.media-amazon.com/images/M/MV5BZmE0OWRiNzktY2MwMy00YzQ5LWFkMzctNjI1ZWQ1NTRiZGM3XkEyXkFqcGc@._V1_.jpg",
+      "title": "Verity",
+      "year": 2026,
+      "source": "IMDb suggestion; matched title and year"
     }
   },
-  "total_candidates": 621,
-  "verified_count": 75,
+  "total_candidates": 627,
+  "verified_count": 83,
   "lookup_attempts": 10
 }
