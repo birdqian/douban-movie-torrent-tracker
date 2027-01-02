@@ -1,6 +1,6 @@
 {
  "version": 4,
- "count": 114,
+ "count": 115,
  "people": [
   {
    "name": "巴勃罗·贝格尔",
@@ -1027,6 +1027,15 @@
    "film_year": 2026,
    "douban_rating": 8.7,
    "rt_score": 100
+  },
+  {
+   "name": "本杰明·西番雅",
+   "via": "crew",
+   "film_zh": "浴血黑帮",
+   "film_en": "：托马斯·谢尔比的救赎 Peaky Blinders: Rambert’s The Redemption of Thomas Shelby",
+   "film_year": 2024,
+   "douban_rating": 8.5,
+   "rt_score": 93
   }
  ]
 }
