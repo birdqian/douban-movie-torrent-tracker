@@ -1,6 +1,6 @@
 {
   "site": "https://thepiratebay10.info/",
-  "checked_at_utc": "2026-12-28T04:08:14.719211+00:00",
+  "checked_at_utc": "2027-01-02T09:06:30.704150+00:00",
   "scope": "reachability and search page structure, not safety or title-specific results",
   "search_path_template": "/search/{query}/0/7/0",
   "checks": {
